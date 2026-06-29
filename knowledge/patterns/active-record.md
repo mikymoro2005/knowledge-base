@@ -303,3 +303,17 @@ public class Order {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 10: Data Source Architectural Patterns (pp. 160-165). ISBN: 978-0321127426.
 - Ruby, Sam et al. *Agile Web Development with Rails 7*. Pragmatic Bookshelf, 2023. (Implementazione di riferimento del pattern Active Record.)
 - Gamma, Erich et al. *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley, 1994.
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | active-record incapsula la logica di persistenza in una classe con responsabilità unica |
+| [[data-mapper|Data Mapper]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[identity-map|Identity Map]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[lazy-load|Lazy Load]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[row-data-gateway|Row Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[table-data-gateway|Table Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[domain-model|Domain Model]] | RELATED_TO | Active Record accoppia il modello al database, a differenza di Data Mapper |
+| [[data-mapper|Data Mapper]] | ALTERNATIVE_TO | Active Record vs Data Mapper: due approcci opposti alla persistenza |
+

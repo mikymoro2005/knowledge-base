@@ -177,10 +177,12 @@ Le dipendenze sono create internamente, impossibile testare con mock, accoppiame
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[separation-of-main|Separation of Main]] | prerequisite | Separare costruzione da uso |
-| [[srp|Single Responsibility Principle]] | correlato | Classi con troppe dipendenze violano SRP |
-| [[inversion-of-control|Inversion of Control]] | prerequisite | Principio alla base della DI |
-| [[testability|Testabilità]] | beneficio | La DI migliora la testabilità |
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | dependency-injection inietta dipendenze come astrazioni, invertendo il flusso di controllo |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | dependency-injection separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale |
+| Separation of Main | prerequisite | Separare costruzione da uso |
+| [[single-responsibility-principle|Single Responsibility Principle]] | correlato | Classi con troppe dipendenze violano SRP |
+| Inversion of Control | prerequisite | Principio alla base della DI |
+| Testabilità | beneficio | La DI migliora la testabilità |
 
 ## Fonti
 

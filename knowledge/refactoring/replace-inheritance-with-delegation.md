@@ -148,9 +148,9 @@ Spiegazione: Estendendo `Vector`, `Stack` eredita metodi che violano il contratt
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[replace-subclass-with-delegate|Replace Subclass with Delegate]] | related | Variante che usa Strategy/State invece di semplice delega |
-| [[extract-interface|Extract Interface]] | complements | Creare interfaccia condivisa tra delegante e delegato |
-| [[composition-over-inheritance|Composition Over Inheritance]] | parent | Principio fondamentale alla base di questo refactoring |
+| Replace Subclass with Delegate | related | Variante che usa Strategy/State invece di semplice delega |
+| Extract Interface | complements | Creare interfaccia condivisa tra delegante e delegato |
+| Composition Over Inheritance | parent | Principio fondamentale alla base di questo refactoring |
 | [[liskov-substitution-principle|Liskov Substitution Principle]] | related | Principio violato quando l'ereditarieta e inappropriata |
 
 ## Fonti

@@ -166,9 +166,9 @@ Spiegazione: Tre metodi diversi duplicano lo stesso switch sul type code. Aggiun
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[replace-type-code-with-subclasses|Replace Type Code with Subclasses]] | prerequisite | Crea la gerarchia necessaria per il polimorfismo |
-| [[replace-type-code-with-state-strategy|Replace Type Code with State/Strategy]] | alternative | Alternativa quando l'oggetto può cambiare tipo |
-| [[extract-hierarchy|Extract Hierarchy]] | related | Crea una gerarchia da una classe con troppi condizionali |
+| Replace Type Code with Subclasses | prerequisite | Crea la gerarchia necessaria per il polimorfismo |
+| Replace Type Code with State/Strategy | alternative | Alternativa quando l'oggetto può cambiare tipo |
+| Extract Hierarchy | related | Crea una gerarchia da una classe con troppi condizionali |
 | [[form-template-method|Form Template Method]] | complements | Combina polimorfismo con algoritmo scheletro nella superclasse |
 | [Replace Conditional with Polymorphism (Martin Fowler)](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html) | reference | Voce ufficiale nel catalogo di Fowler |
 

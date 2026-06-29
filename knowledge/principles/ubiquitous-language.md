@@ -202,7 +202,7 @@ public class BookingManager {   // "Manager" non è un termine del dominio
 | [[context-map|Context Map]] | relazionato | I nomi dei BC nel Context Map fanno parte dell'Ubiquitous Language |
 | [[domain-model|Domain Model]] | complementare | Il Domain Model è l'espressione dell'Ubiquitous Language nel codice |
 | [[model-driven-design|Model-Driven Design]] | dipende da | Model-Driven Design richiede Ubiquitous Language per funzionare |
-| [[domain-event|Domain Event]] | relazionato | I nomi degli eventi devono usare il linguaggio del dominio |
+| Domain Event | relazionato | I nomi degli eventi devono usare il linguaggio del dominio |
 
 ## Fonti
 

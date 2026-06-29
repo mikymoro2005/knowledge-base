@@ -153,8 +153,8 @@ Nessuna riga vuota tra metodi, righe troppo lunghe, nessuna separazione vertical
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
 | [[naming|Nomi Significativi]] | complementare | Nomi chiari migliorano la leggibilità come la formattazione |
-| [[functions|Funzioni]] | correlato | Funzioni piccole migliorano la formattazione verticale |
-| [[refactoring|Refactoring]] | correlato | Il refactoring mantiene la formattazione pulita |
+| [[small-functions|Funzioni]] | correlato | Funzioni piccole migliorano la formattazione verticale |
+| [[refactoring-definition|Refactoring]] | correlato | Il refactoring mantiene la formattazione pulita |
 
 ## Fonti
 

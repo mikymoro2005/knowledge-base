@@ -149,7 +149,7 @@ Spiegazione: `calc()`, `dsc()`, `genInfo()` non comunicano nulla. Chi legge il c
 | [[extract-method|Extract Method]] | prerequisite | Estrarre prima se il metodo fa troppe cose |
 | [[separate-query-from-modifier|Separate Query From Modifier]] | related | Spesso rinominare dopo aver separato query e modifier |
 | [[rename-variable|Rename Variable]] | related | Lo stesso principio applicato alle variabili |
-| [[self-documenting-code|Self-Documenting Code]] | parent | Il naming e il fondamento del codice auto-documentante |
+| Self-Documenting Code | parent | Il naming e il fondamento del codice auto-documentante |
 
 ## Fonti
 

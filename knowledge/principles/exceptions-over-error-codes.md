@@ -228,7 +228,7 @@ Le eccezioni sono usate per controllo di flusso invece che per condizioni anomal
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[single-responsibility|SRP]] | correlato | Try/catch functions rispettano SRP separando error handling |
+| [[single-responsibility-principle|SRP]] | correlato | Try/catch functions rispettano SRP separando error handling |
 | [[function-arguments|Function Arguments]] | correlato | Funzioni compatte con pochi argomenti e eccezioni |
 | [[law-of-demeter|Law of Demeter]] | correlato | Le eccezioni non violano Law of Demeter |
 | [[switch-polymorphism|Switch/Polymorphism]] | correlato | Error code enum sostituito con eccezioni polimorfiche |

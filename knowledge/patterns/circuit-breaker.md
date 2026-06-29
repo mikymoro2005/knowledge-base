@@ -196,6 +196,10 @@ Spiegazione: Questa implementazione manuale ha quattro problemi: (1) accumula fa
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | circuit-breaker incapsula una responsabilità infrastrutturale specifica |
+| [[service-discovery|Service Discovery]] | RELATED_TO | circuit-breaker e service-discovery sono pattern infrastrutturali per microservizi |
+| [[strangler-fig|Strangler Fig Pattern]] | RELATED_TO | circuit-breaker e strangler-fig sono pattern infrastrutturali per microservizi |
+| [[api-gateway|API Gateway]] | RELATED_TO | api-gateway e circuit-breaker sono pattern infrastrutturali per microservizi |
 | [Microservice Architecture](../architecture/microservice-architecture.md) | implementa | Circuit Breaker e pattern fondamentale per la resilienza nei microservizi |
 | [API Gateway](../patterns/api-gateway.md) | utilizza | API Gateway usa Circuit Breaker per proteggere le route verso i servizi |
 | [Service Discovery](../patterns/service-discovery.md) | complementare | Service Discovery rimuove istanze non sane, Circuit Breaker protegge da istanze lente |

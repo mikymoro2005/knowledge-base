@@ -320,6 +320,9 @@ Questo è un cattivo esempio perché il telescoping constructor rende il codice 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | builder incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | builder permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente |
+| [[composite|Composite]] | RELATED_TO | Builder costruisce strutture complesse come Composite |
 | [Abstract Factory](abstract-factory.md) | confronto | Builder costruisce passo-passo; Abstract Factory crea famiglie di oggetti |
 | [Factory Method](factory-method.md) | complementare | I metodi buildPart possono usare Factory Method |
 | [Composite](composite.md) | spesso combinato | Builder può costruire strutture Composite complesse |

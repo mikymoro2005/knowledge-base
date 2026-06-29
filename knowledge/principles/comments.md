@@ -138,8 +138,8 @@ Ogni commento è ridondante — ripete esattamente ciò che il codice già comun
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
 | [[naming|Nomi Significativi]] | complementare | Nomi espressivi riducono la necessità di commenti |
-| [[clean-code|Codice Pulito]] | complementare | Principi generali di codice pulito |
-| [[refactoring|Refactoring]] | correlato | Refactoring per rimuovere commenti inutili |
+| Codice Pulito | complementare | Principi generali di codice pulito |
+| [[refactoring-definition|Refactoring]] | correlato | Refactoring per rimuovere commenti inutili |
 
 ## Fonti
 

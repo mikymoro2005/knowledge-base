@@ -309,6 +309,8 @@ Questo è un cattivo esempio perché `super.clone()` in Java esegue una shallow 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | prototype incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | prototype permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente |
 | [Abstract Factory](abstract-factory.md) | alternativa | Prototype può sostituire Abstract Factory in certi contesti |
 | [Factory Method](factory-method.md) | confronto | Prototype usa clonazione invece di ereditarietà per creare oggetti |
 | [Singleton](singleton.md) | confronto | Singleton gestisce una singola istanza; Prototype crea copie |

@@ -205,7 +205,7 @@ public class OrderProcessor {
 | [[data-abstraction|Data Abstraction]] | correlato | Oggetti nascondono dati, strutture dati espongono |
 | [[data-object-anti-symmetry|Data Object Anti-Symmetry]] | correlato | Distinzione tra oggetti (comportamento) e strutture dati |
 | [[function-arguments|Function Arguments]] | correlato | Train wreck e anche un problema di troppi argomenti impliciti |
-| [[single-responsibility|SRP]] | correlato | Law of Demeter aiuta a mantenere SRP |
+| [[single-responsibility-principle|SRP]] | correlato | Law of Demeter aiuta a mantenere SRP |
 
 ## Fonti
 

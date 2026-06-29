@@ -367,3 +367,15 @@ public class OrderService {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 11: Object-Relational Behavioral Patterns (pp. 200-214). ISBN: 978-0321127426.
 - Bauer, Christian & King, Gavin. *Java Persistence with Hibernate*. Manning, 2015. (Capitolo sul fetching strategies e proxy patterns.)
 - Gamma, Erich et al. *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley, 1994. (Proxy pattern, base del Virtual Proxy.)
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[active-record|Active Record]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[data-mapper|Data Mapper]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[identity-map|Identity Map]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | lazy-load incapsula la logica di persistenza in una classe con responsabilità unica |
+| [[row-data-gateway|Row Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[table-data-gateway|Table Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+

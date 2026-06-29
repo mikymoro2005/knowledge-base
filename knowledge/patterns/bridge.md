@@ -326,8 +326,11 @@ Questo è un cattivo esempio perché ogni combinazione di tipo di finestra e pia
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | bridge separa le responsabilità in classi distinte con interfacce chiare |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | bridge permette di aggiungere comportamenti senza modificare il codice cliente |
+| [[adapter-pattern|Adapter Pattern]] | RELATED_TO | Adapter e Bridge sono entrambi pattern strutturali che disaccoppiano interfacce |
 | [Strategy](strategy.md) | confronto | Bridge separa astrazione da implementazione; Strategy incapsula algoritmi intercambiabili |
-| [Adapter](adapter.md) | confronto | Adapter fa funzionare classi incompatibili; Bridge separa astrazione e implementazione |
+| [Adapter](adapter-pattern.md) | confronto | Adapter fa funzionare classi incompatibili; Bridge separa astrazione e implementazione |
 | [Abstract Factory](abstract-factory.md) | utilizzato con | Abstract Factory può creare e configurare un Bridge specifico per una piattaforma |
 | [Favor Composition](gof-principles.md) | fondamento | Bridge è un'applicazione diretta del principio "favor object composition over class inheritance" |
 

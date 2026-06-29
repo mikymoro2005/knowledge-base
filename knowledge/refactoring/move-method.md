@@ -173,7 +173,7 @@ Lo spostamento di `sendOrderConfirmation` in `Customer` crea una dipendenza circ
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
 | [[extract-method|Extract Method]] | propedeutico | Spesso si estrae un metodo prima di spostarlo |
-| [[move-field|Move Field]] | complementare | Spostare anche i campi correlati al metodo |
+| Move Field | complementare | Spostare anche i campi correlati al metodo |
 | [[extract-class|Extract Class]] | alternativa | Se un gruppo di metodi ha Feature Envy verso la stessa classe |
 | [[hide-delegate|Hide Delegate]] | complementare | Dopo lo spostamento, nascondere la delega ai client |
 

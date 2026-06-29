@@ -192,7 +192,7 @@ public class NotificaEmail implements AggregateRoot {
 | [[core-domain|Core Domain]] | complementare | Il Generic Subdomain è l'opposto del Core Domain — ciò che non è differenziante |
 | [[domain-vision-statement|Domain Vision Statement]] | dipende da | Aiuta a distinguere tra Core Domain e Generic Subdomain |
 | [[bounded-context|Bounded Context]] | relazionato | Generic Subdomain può essere un Bounded Context separato |
-| [[hexagonal-architecture|Hexagonal Architecture]] | relazionato | Le porte e adapter sono ideali per Generic Subdomain |
+| Hexagonal Architecture | relazionato | Le porte e adapter sono ideali per Generic Subdomain |
 
 ## Fonti
 

@@ -247,7 +247,7 @@ Il consumatore conosce troppi dettagli: sa che c'e un `BigDecimal`, che c'e una 
 | [[data-object-anti-symmetry|Data Object Anti-Symmetry]] | correlato | Oggetti nascondono dati, strutture dati espongono |
 | [[law-of-demeter|Law of Demeter]] | correlato | Getter che espongono oggetti interni violano Demeter |
 | [[function-arguments|Function Arguments]] | correlato | Buona astrazione riduce necessita di argomenti |
-| [[single-responsibility|SRP]] | correlato | Astrazione aiuta a mantenere singola responsabilita |
+| [[single-responsibility-principle|SRP]] | correlato | Astrazione aiuta a mantenere singola responsabilita |
 
 ## Fonti
 

@@ -337,6 +337,9 @@ Cattivo esempio: Il comportamento dipendente dallo stato e distribuito in ogni m
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | state incapsula comportamenti variabili, permettendo estensioni senza modifiche |
+| [[switch-polymorphism|Switch Statements / Polymorphism]] | IMPLEMENTS | state sostituisce logiche condizionali con polimorfismo |
+| [[strategy|Strategy]] | ALTERNATIVE_TO | Strategy cambia algoritmo dall'esterno, State cambia comportamento in base allo stato interno |
 | [Strategy](strategy.md) | simile | State e simile a Strategy ma gli stati conoscono le transizioni, mentre Strategy no |
 | [Flyweight](../structural/flyweight.md) | si combina | Flyweight permette di condividere oggetti State senza stato tra piu Context |
 | [Singleton](../creational/singleton.md) | si combina | I ConcreteState sono spesso implementati come Singleton perche non hanno stato |

@@ -345,3 +345,12 @@ public class OrderService {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 11: Object-Relational Behavioral Patterns (pp. 184-191). ISBN: 978-0321127426.
 - Bauer, Christian & King, Gavin. *Java Persistence with Hibernate*. Manning, 2015. (Capitolo sull'EntityManager e Session come Unit of Work.)
 - Gamma, Erich et al. *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley, 1994.
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | unit-of-work inietta dipendenze come astrazioni, invertendo il flusso di controllo |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | unit-of-work separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale |
+| [[repository|Repository (DDD)]] | RELATED_TO | Unit of Work coordina le operazioni su più Repository |
+

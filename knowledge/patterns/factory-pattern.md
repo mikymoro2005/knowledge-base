@@ -188,6 +188,9 @@ Lo switch per discriminare il tipo e duplicato in ogni metodo. Aggiungere un nuo
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | factory-pattern incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | factory-pattern permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente |
+| [[factory-method|Factory Method]] | RELATED_TO | Factory Method è una specializzazione del Factory Pattern |
 | [[open-closed-principle|Open-Closed Principle]] | supporta | Factory aiuta a rispettare OCP centralizzando la creazione |
 | [[dependency-inversion-principle|Dependency Inversion Principle]] | supporta | Factory permette al client di dipendere da astrazioni |
 | [[single-responsibility-principle|Single Responsibility Principle]] | supporta | La factory ha la singola responsabilita di creare oggetti |

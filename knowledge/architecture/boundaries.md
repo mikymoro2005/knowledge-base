@@ -188,10 +188,10 @@ Il dominio dipende direttamente da tipi SendGrid (`Email`, `SendGridClient`, `Se
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[adapter|Adapter Pattern]] | implementazione | Pattern per tradurre tra interfacce |
-| [[anti-corruption-layer|Anti-Corruption Layer]] | correlato | Layer per isolare il dominio da contesti esterni |
-| [[hexagonal-architecture|Hexagonal Architecture]] | correlato | Architettura che usa boundaries come concetto centrale |
-| [[learning-test|Learning Test]] | correlato | Test per capire API di terze parti |
+| [[adapter-pattern|Adapter Pattern]] | implementazione | Pattern per tradurre tra interfacce |
+| Anti-Corruption Layer | correlato | Layer per isolare il dominio da contesti esterni |
+| Hexagonal Architecture | correlato | Architettura che usa boundaries come concetto centrale |
+| Learning Test | correlato | Test per capire API di terze parti |
 
 ## Fonti
 

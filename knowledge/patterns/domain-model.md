@@ -291,3 +291,16 @@ public class OrderService {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 9: Domain Logic Patterns (pp. 87-95, 116-123). ISBN: 978-0321127426.
 - Evans, Eric. *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Addison-Wesley, 2003.
 - Vernon, Vaughn. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[repository|Repository (DDD)]] | SUPPORTED_BY | Repository (DDD) lavora con il Domain Model per mantenere il dominio isolato |
+| [[factory|Factory (DDD)]] | SUPPORTED_BY | Factory (DDD) lavora con il Domain Model per mantenere il dominio isolato |
+| [[specification|Specification]] | SUPPORTED_BY | Specification lavora con il Domain Model per mantenere il dominio isolato |
+| [[transaction-script|Transaction Script]] | ALTERNATIVE_TO | domain-model e transaction-script sono pattern architetturali alternativi per la business logic |
+| [[table-module|Table Module]] | ALTERNATIVE_TO | domain-model e table-module sono pattern architetturali alternativi per la business logic |
+| [[active-record|Active Record]] | RELATED_TO | Active Record accoppia il modello al database, a differenza di Data Mapper |
+| [[service-layer|Service Layer]] | SUPPORTED_BY | Service Layer definisce il confine dell'applicazione sopra il Domain Model |
+

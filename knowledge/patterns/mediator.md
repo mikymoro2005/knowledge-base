@@ -302,8 +302,11 @@ Cattivo esempio: Ogni widget ha riferimenti diretti agli altri widget, creando u
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | mediator incapsula comportamenti variabili, permettendo estensioni senza modifiche |
+| [[switch-polymorphism|Switch Statements / Polymorphism]] | IMPLEMENTS | mediator sostituisce logiche condizionali con polimorfismo |
+| [[observer|Observer]] | RELATED_TO | Mediator può usare Observer per notificare i Colleague |
 | [Observer](observer.md) | implementa | Mediator puo usare Observer internamente per gestire le notifiche dai Colleague |
-| [Facade](../structural/facade.md) | simile | Facade semplifica l'interfaccia di un sottosistema, Mediator coordina le interazioni tra oggetti |
+| Facade | simile | Facade semplifica l'interfaccia di un sottosistema, Mediator coordina le interazioni tra oggetti |
 | [Command](command.md) | si combina | Command puo incapsulare le richieste che il Mediator invia ai Colleague |
 
 ## Fonti

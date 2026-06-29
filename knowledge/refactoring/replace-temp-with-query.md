@@ -169,7 +169,7 @@ L'esempio errato mostra perche Replace Temp with Query non funziona su accumulat
 |----------|-----------|-------------|
 | [[extract-method|Extract Method]] | dipendente | Replace Temp with Query abilita Extract Method eliminando variabili locali |
 | [[introduce-explaining-variable|Introduce Explaining Variable]] | alternativo | Usare quando la variabile serve solo per chiarezza e non per abilitare estrazione |
-| [[split-temporary-variable|Split Temporary Variable]] | propedeutico | Se la variabile e riassegnata, prima dividerla poi applicare Replace Temp with Query |
+| Split Temporary Variable | propedeutico | Se la variabile e riassegnata, prima dividerla poi applicare Replace Temp with Query |
 
 ## Fonti
 

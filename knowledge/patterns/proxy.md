@@ -309,9 +309,12 @@ Questo è un cattivo esempio perché tutte le immagini sono caricate al momento 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | proxy separa le responsabilità in classi distinte con interfacce chiare |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | proxy permette di aggiungere comportamenti senza modificare il codice cliente |
+| [[decorator|Decorator]] | RELATED_TO | Decorator e Proxy hanno struttura simile ma intenti diversi |
 | [Decorator](decorator.md) | confronto | Proxy controlla l'accesso; Decorator aggiunge comportamento. Entrambi wrappano lo stesso Subject |
-| [Adapter](adapter.md) | confronto | Proxy ha la stessa interfaccia; Adapter converte interfacce diverse |
-| [Virtual Proxy](virtual-proxy.md) | specializzazione | Sottotipo di Proxy per lazy initialization |
+| [Adapter](adapter-pattern.md) | confronto | Proxy ha la stessa interfaccia; Adapter converte interfacce diverse |
+| Virtual Proxy | specializzazione | Sottotipo di Proxy per lazy initialization |
 | [Factory Method](factory-method.md) | combinato | Factory Method può creare il Proxy appropriato per un dato contesto |
 
 ## Fonti

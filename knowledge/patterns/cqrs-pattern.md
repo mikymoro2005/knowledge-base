@@ -219,6 +219,8 @@ Spiegazione: Questo modello unico esegue una query massiccia con 5 JOIN ogni vol
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | cqrs-pattern separa nettamente read e write / eventi / transazioni distribuite |
+| [[microservice-architecture|Microservice Architecture]] | RELATED_TO | cqrs-pattern è un pattern comune nelle architetture a microservizi |
 | [Saga Pattern](../patterns/saga-pattern.md) | complementare | CQRS e saghe collaborano per transazioni distribuite |
 | [Microservice Architecture](../architecture/microservice-architecture.md) | contesto | CQRS si applica spesso in contesto microservizi |
 | [API Gateway](../patterns/api-gateway.md) | indipendente | API Gateway puo instradare comandi e query a servizi diversi |

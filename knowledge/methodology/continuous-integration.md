@@ -118,7 +118,7 @@ Hook di commit che non esegue verifiche locali. Lo sviluppatore scoprira solo do
 | [Continuous Delivery](continuous-delivery.md) | prerequisite | La CI e prerequisito fondamentale per la CD |
 | [Deployment Pipeline](deployment-pipeline.md) | parte di | La CI alimenta il primo stage (commit) della pipeline |
 | [Configuration Management](configuration-management.md) | prerequisite | CM fornisce il setup riproducibile per i build CI |
-| [Trunk-Based Development](/root/knowledge-base/knowledge/methodology/trunk-based-development.md) | implementa | La CI richiede commit frequenti sul trunk |
+| Trunk-Based Development | implementa | La CI richiede commit frequenti sul trunk |
 
 ## Fonti
 

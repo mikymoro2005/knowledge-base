@@ -295,6 +295,9 @@ Spiegazione: L'approccio CRUD tradizionale sovrascrive lo stato corrente. La sto
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | event-sourcing separa nettamente read e write / eventi / transazioni distribuite |
+| [[microservice-architecture|Microservice Architecture]] | RELATED_TO | event-sourcing è un pattern comune nelle architetture a microservizi |
+| [[saga-pattern|Saga Pattern]] | RELATED_TO | Saga può usare eventi per coordinare transazioni distribuite |
 | [[boundary-anatomy|Boundary Anatomy]] | correlazione | Confini architetturali in sistemi event-driven |
 | [[test-boundary|Test Boundary]] | correlazione | Testare sistemi event-sourcing con replay di eventi |
 | [[partial-boundaries|Partial Boundaries]] | correlazione | Confini parziali in architetture event-sourcing |

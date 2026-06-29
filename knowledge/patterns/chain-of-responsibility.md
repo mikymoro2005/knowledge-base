@@ -219,6 +219,7 @@ Cattivo esempio: La classe MonolithicHelpSystem viola il principio Open-Closed p
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[switch-polymorphism|Switch Statements / Polymorphism]] | IMPLEMENTS | chain-of-responsibility sostituisce logiche condizionali con polimorfismo |
 | [Composite](composite.md) | utilizza | Composite puo essere usato con Chain of Responsibility per far passare le richieste attraverso la gerarchia di componenti padre-figlio |
 | [Observer](observer.md) | alternativa | Observer notifica tutti gli observer, mentre Chain of Responsibility passa la richiesta fino al primo handler che la gestisce |
 | [Command](command.md) | si combina | Command puo incapsulare le richieste passate lungo la catena di responsabilita |

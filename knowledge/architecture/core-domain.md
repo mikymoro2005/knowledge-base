@@ -215,7 +215,7 @@ public class GestioneHotelService {
 | [[generic-subdomain|Generic Subdomain]] | complementare | Le aree non differenzianti che supportano il Core Domain |
 | [[domain-vision-statement|Domain Vision Statement]] | dipende da | Documenta il Core Domain e la sua value proposition |
 | [[bounded-context|Bounded Context]] | relazionato | Il Core Domain può risiedere in uno o più Bounded Context |
-| [[subdomain|Subdomain]] | relazionato | Il Core Domain è un tipo di subdomain (core, supporting, generic) |
+| [[generic-subdomain|Subdomain]] | relazionato | Il Core Domain è un tipo di subdomain (core, supporting, generic) |
 
 ## Fonti
 

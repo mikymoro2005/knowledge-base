@@ -273,6 +273,8 @@ Cattivo esempio: La struttura dell'algoritmo (apertura documento) e duplicata in
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[switch-polymorphism|Switch Statements / Polymorphism]] | IMPLEMENTS | template-method sostituisce logiche condizionali con polimorfismo |
+| [[strategy|Strategy]] | ALTERNATIVE_TO | Template Method usa ereditarietà, Strategy usa composizione per variare il comportamento |
 | [Strategy](strategy.md) | alternativa | Template Method usa ereditarieta, Strategy usa composizione per variare l'algoritmo |
 | [Factory Method](../creational/factory-method.md) | specializzazione | Factory Method e un Template Method specializzato per la creazione di oggetti |
 | [Interpreter](interpreter.md) | si combina | Interpreter puo usare Template Method per definire la struttura dell'interpretazione |

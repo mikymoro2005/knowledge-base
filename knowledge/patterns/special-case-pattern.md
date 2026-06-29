@@ -190,6 +190,8 @@ Ogni metodo che usa `Customer` deve ripetere il null check e la logica di defaul
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[exceptions-over-error-codes|Exceptions Over Error Codes]] | IMPLEMENTS | Special Case restituisce un oggetto neutro invece di lanciare eccezioni o restituire null |
+| [[error-handling|Error Handling]] | RELATED_TO | Special Case è una strategia alternativa di gestione degli errori |
 | [[factory-pattern|Factory Pattern]] | correlato | Factory decide quando restituire una Special Case |
 | [[single-responsibility-principle|Single Responsibility Principle]] | supporta | Special Case incapsula la responsabilita del caso limite |
 

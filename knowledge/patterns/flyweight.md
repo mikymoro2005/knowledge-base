@@ -269,6 +269,7 @@ Questo è un cattivo esempio perché ogni carattere nel documento è un oggetto 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | flyweight isola responsabilità specifiche in classi separate |
 | [Composite](composite.md) | combinato | Flyweight può condividere foglie in strutture Composite |
 | [Singleton](singleton.md) | simile | La FlyweightFactory è spesso un Singleton |
 | [Factory Method](factory-method.md) | utilizzato in | Factory Method può essere usato per implementare la creazione nel FlyweightFactory |

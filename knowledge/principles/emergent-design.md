@@ -150,8 +150,8 @@ Duplicazione logica tra `DiscountManager` e `DiscountHelper`, nomi non espressiv
 | [[tdd|TDD]] | prerequisite | I test sono il fondamento dell'emergent design |
 | [[dry|DRY]] | correlato | Regola 2 — nessuna duplicazione |
 | [[kiss|KISS]] | correlato | Regola 4 — minimizzare complessità |
-| [[refactoring|Refactoring]] | prerequisite | Meccanismo per far emergere il design |
-| [[yagni|YAGNI]] | correlato | Non aggiungere ciò che non serve ora |
+| [[refactoring-definition|Refactoring]] | prerequisite | Meccanismo per far emergere il design |
+| YAGNI | correlato | Non aggiungere ciò che non serve ora |
 
 ## Fonti
 

@@ -179,6 +179,9 @@ Spiegazione: Questo esempio ha tre problemi fatali: (1) la chiamata HTTP diretta
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | saga-pattern separa nettamente read e write / eventi / transazioni distribuite |
+| [[microservice-architecture|Microservice Architecture]] | RELATED_TO | saga-pattern è un pattern comune nelle architetture a microservizi |
+| [[event-sourcing|Event Sourcing]] | RELATED_TO | Saga può usare eventi per coordinare transazioni distribuite |
 | [Microservice Architecture](../architecture/microservice-architecture.md) | contesto | Le saghe risolvono transazioni distribuite in microservizi |
 | [CQRS](../patterns/cqrs-pattern.md) | complementare | CQRS + Event Sourcing si integrano con le saghe per auditing |
 | [API Gateway](../patterns/api-gateway.md) | indipendente | API Gateway non partecipa alla saga ma e l'entry point |

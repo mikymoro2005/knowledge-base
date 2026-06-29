@@ -1,0 +1,3304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.3" xmlns:viz="http://www.gexf.net/1.3/viz" version="1.3">
+  <meta lastmodifieddate="2026-06-29">
+    <creator>Knowledge Base Graphify</creator>
+    <description>Software Engineering Knowledge Graph — 241 nodi, 13 libri</description>
+  </meta>
+  <graph mode="static" defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="0" title="category" type="string"/>
+      <attribute id="1" title="description" type="string"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="0" title="relation" type="string"/>
+    </attributes>
+    <nodes>
+      <node id="clean-code" label="Clean Code">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Code that is elegant, efficient, straightforward, minimal in dependencies, complete in error handling, close to optimal in performance, and does one thing well. It is simple and direct, reads like wel"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="23"/>
+      </node>
+      <node id="bad-code" label="Bad Code">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="Code that has muddled intent, ambiguity of purpose, tries to do too much, and slows development to a crawl. It's characterized by tangled dependencies, unclear naming, and unclear structure."/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="boy-scout-rule" label="Boy Scout Rule">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="A practice of continuous code improvement: every time you touch code, leave it better than you found it. Changes can be small — rename a variable, break up a large function, eliminate one bit of dupli"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="broken-windows-theory" label="Broken Windows Theory">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="The theory that visible signs of disorder and neglect encourage further disorder. In code: when developers see messy code, they feel less inclined to maintain quality, leading to accelerating degradat"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="professionalism" label="Professionalism">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="The professional attitude that says: 'I will not write bad code even under pressure. I will not compromise quality. I will communicate honestly about estimates and risks. I am responsible for the code"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="code-sense" label="Code Sense">
+        <attvalues>
+          <attvalue for="0" value="concept"/>
+          <attvalue for="1" value="A programmer's acquired intuition that enables them to recognize code quality and apply disciplined techniques to transform messy code into clean code. A programmer with code-sense sees options and va"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+        <viz:size value="8"/>
+      </node>
+      <node id="readability" label="Readability">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="The quality of code that makes it easy for another developer to understand. Readable code tells a clear story, uses meaningful names, has consistent formatting, and expresses intent without requiring "/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="naming" label="Meaningful Names">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="The practice of choosing clear, intention-revealing identifiers for all programming constructs. Good names eliminate the need for comments by making the code self-documenting."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="small-functions" label="Small Functions">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Functions should be very small: rarely more than 20 lines, ideally 2-4 lines. Each block within if/else/while statements should be exactly one line long — a function call that has a nicely descriptive"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="do-one-thing" label="Do One Thing">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="A function that does one thing has statements that are all at the same level of abstraction and cannot be further meaningfully extracted into sub-functions whose names are not merely restatements of t"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="one-level-of-abstraction" label="One Level of Abstraction per Function">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Within a single function, every statement should operate at a consistent level of abstraction. High-level function calls should not be interleaved with low-level implementation details."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="command-query-separation" label="Command Query Separation">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="A command changes the state of the system and returns nothing. A query returns information about the system's state without changing it. They should never be mixed in the same function."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="8"/>
+      </node>
+      <node id="dry" label="Don't Repeat Yourself (DRY)">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="DRY states that information should not be duplicated. When a change requires modifying multiple places, duplication is the enemy. Duplication creates multiple opportunities for omission errors."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="duplication" label="Duplication">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="The presence of the same logic, knowledge, or algorithm in multiple places. When one copy changes, the others often don't, leading to bugs. Duplication is the root cause of most code quality issues."/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="function-arguments" label="Function Arguments">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Ideal: 0 args (niladic), then 1 (monadic), then 2 (dyadic). 3 (triadic) should be avoided. &gt;3 requires special justification. Flag arguments are ugly. Argument objects group related params. Verbs and "/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="no-side-effects" label="No Side Effects">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Functions should not have hidden side effects. Side effects create temporal couplings and order dependencies. Output arguments should be avoided."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="exceptions-over-error-codes" label="Exceptions Over Error Codes">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Prefer exceptions to returning error codes. Error codes create deeply nested structures. Exceptions separate happy path from error path. Error handling is one thing. The Error enum is a dependency mag"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="8"/>
+      </node>
+      <node id="switch-polymorphism" label="Switch Statements / Polymorphism">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Switch statements always do N things and violate SRP/OCP. Bury switch in Abstract Factory behind inheritance. Tolerable only when: appear once, create polymorphic objects, hidden behind inheritance."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="26"/>
+      </node>
+      <node id="comments" label="Comments">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Comments are at best a necessary evil — they compensate for failure to express intent in code. Comments lie over time. Good: legal, informative, intent, TODO, amplification. Bad: mumbling, redundant, "/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="formatting" label="Formatting">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Formatting is about communication. Vertical: newspaper metaphor, openness between concepts, density, distance, ordering. Horizontal: short lines (max 120), no alignment. Team rules: one style, all com"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="data-abstraction" label="Data Abstraction">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Hide implementation, not just put getters/setters. Expose abstract interfaces that manipulate essence of data. Abstract: getPercentFuelRemaining() vs concrete: getFuelTankCapacityInGallons()."/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="data-object-anti-symmetry" label="Data/Object Anti-Symmetry">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Objects hide data behind abstractions and expose behavior. Data structures expose data and have no behavior. Procedural: easy to add functions, hard to add types. OO: easy to add types, hard to add fu"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="law-of-demeter" label="Law of Demeter">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="A method should only call methods of: itself, its parameters, objects it creates, its direct components. Avoid train wrecks. Tell, Don't Ask."/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="error-handling" label="Error Handling">
+        <attvalues>
+          <attvalue for="0" value="security"/>
+          <attvalue for="1" value="Use exceptions not return codes. Write try-catch-finally first. Use unchecked exceptions. Provide context. Define exceptions by caller needs. Don't return null. Don't pass null. Special Case Pattern."/>
+        </attvalues>
+        <viz:color r="255" g="0" b="0"/>
+        <viz:size value="8"/>
+      </node>
+      <node id="boundaries" label="Boundaries">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Encapsulate third-party code behind clean boundaries. Use learning tests. Adapter pattern. Define your own interface when code doesn't exist yet."/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="unit-tests" label="Unit Tests">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Three Laws of TDD. Test code is just as important as production code. Tests enable maintainability, flexibility, reusability. Dirty tests are worse than no tests."/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="clean-tests" label="Clean Tests">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="BUILD-OPERATE-CHECK pattern. Domain-Specific Testing Language. Dual Standard: test code can be less efficient but equally readable. One assert per test. Single concept per test."/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="first-principles" label="F.I.R.S.T. Principles">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Fast (run quickly), Independent (no order dependency), Repeatable (any environment), Self-Validating (boolean output), Timely (written before production code)."/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="tdd" label="Test-Driven Development">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Red-Green-Refactor cycle. Write test first, see it fail, write minimal code to pass, refactor. Produces testable code and enables confident refactoring."/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="classes" label="Classes">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Organization: public constants, private statics, private instance vars, public functions, private utilities. Classes should be small (measured by responsibilities). SRP for classes. High cohesion."/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="single-responsibility-principle" label="Single Responsibility Principle">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="A class or module should have one and only one reason to change. SRP is about people/actors. Violating SRP couples methods serving different actors."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="95"/>
+      </node>
+      <node id="open-closed-principle" label="Open Closed Principle">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Classes open for extension, closed for modification. Extend behavior without modifying existing code. Achieved through abstraction and polymorphism."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="50"/>
+      </node>
+      <node id="dependency-inversion-principle" label="Dependency Inversion Principle">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Depend on abstractions, not concretions. High-level modules should not depend on low-level modules. Both should depend on abstractions."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="41"/>
+      </node>
+      <node id="cohesion" label="Cohesion">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Classes should have high cohesion — small number of instance variables, each method manipulates one or more. When cohesion breaks, split the class. Maintaining cohesion results in many small classes."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="dependency-injection" label="Dependency Injection">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Separate constructing from using. Dependencies injected not created. Separation of Main, Factories, DI containers. Improves testability and loose coupling."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="systems" label="Systems">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Separate construction from use. Optimize decision making. Use standards only when demonstrable value. Systems need DSLs. Test-drive architecture."/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="emergent-design" label="Emergent Design">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Kent Beck's 4 rules (priority order): 1) Runs all tests, 2) No duplication, 3) Expresses all design ideas, 4) Minimizes classes and methods. Clean code emerges from these rules."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="cross-cutting-concerns" label="Cross-Cutting Concerns">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Logging, security, transactions should be handled through AOP or decorators/proxies, not scattered in business logic. Keep concerns modular."/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="kiss" label="KISS Principle">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Keep It Simple, Stupid. Simplicity is a key design goal. The simplest solution that works is usually the best. Avoid unnecessary complexity."/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="code-smells" label="Code Smells and Heuristics">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="Comprehensive list from Clean Code Ch.17: Comments (C1-C5), Environment (E1-E2), Functions (F1-F4), General (G1-G36), Java (J1-J3), Names (N1-N7), Tests (T1-T9)."/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="god-object" label="God Object">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="A class that knows too much or does too much. Violates SRP. Many responsibilities, many dependencies, enormous size. Solution: break into smaller focused classes."/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="spaghetti-code" label="Spaghetti Code">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="Code with no discernible structure, tangled control flow, complex dependencies. Deeply nested if/else chains, goto-like jumps. Solution: extract functions, use early returns, apply SRP."/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="factory-pattern" label="Factory Pattern">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Creates objects without exposing creation logic. Hides switch/if-else chains for polymorphic creation. The switch is buried in the factory and never repeated."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="adapter-pattern" label="Adapter Pattern">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Wraps third-party code or incompatible interfaces. Define your own interface and map third-party code to it. Protects from external library changes."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="special-case-pattern" label="Special Case Pattern">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Create a class handling the special/default/null case instead of returning null. Encapsulates exceptional behavior in a class implementing the same interface."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="extract-method" label="Extract Method">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Fragment of code turned into a method with descriptive name. Use when function is too long, has multiple abstraction levels, or needs a comment to explain what it does."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="extract-class" label="Extract Class">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Split a class that violates SRP. Extract related variables and methods into a new, more cohesive class. Maintaining cohesion results in many small focused classes."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="rename-variable" label="Rename Variable">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Change names to reveal intent. Don't be afraid to rename — modern IDEs make it trivial. Names should evolve as understanding deepens."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="concurrency" label="Concurrency">
+        <attvalues>
+          <attvalue for="0" value="performance"/>
+          <attvalue for="1" value="Decouples what from when. Defense: SRP for threads, limit shared data scope, use copies, threads independent. Know library, know execution models. Keep synchronized sections small."/>
+        </attvalues>
+        <viz:color r="153" g="153" b="0"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="clean-architecture" label="Clean Architecture">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Layered architecture: Entities, Use Cases, Interface Adapters, Frameworks &amp; Drivers. The Dependency Rule: source code dependencies must point only inward toward higher-level policies. Independent of f"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="dependency-rule" label="Dependency Rule">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Nothing in an inner circle can know anything about something in an outer circle. Source code dependencies must point inward toward higher-level policies. Applied through Dependency Inversion Principle"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="entities" label="Entities">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Encapsulate enterprise-wide Critical Business Rules and Critical Business Data. Pure business objects with no dependencies on frameworks, databases, or UIs. Most general and highest-level rules. Ch.20"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="use-cases" label="Use Cases">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Application-specific business rules. Orchestrate the flow of data to and from Entities. Depend on Entities (not vice versa). Use simple request/response DTOs (no framework dependencies). Ch.20, Ch.22"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="interface-adapters" label="Interface Adapters">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Adapters that convert data between use cases/entities format and external formats. Contains MVC (Presenters, Views, Controllers), database gateways, service listeners. Ch.22"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="screaming-architecture" label="Screaming Architecture">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Architecture should scream the use cases of the system, not the framework. Looking at directory structure should tell you it is a health care system or accounting system, not Rails or Spring. Ch.21"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="plugin-architecture" label="Plugin Architecture">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Low-level components should be plugins to higher-level components. IO devices became plugins via polymorphism. OO allows plugin architecture anywhere. Ch.5, Ch.17"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="framework-details" label="Frameworks Are Details">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Don't marry the framework. Keep it at arm's length behind boundaries. Framework authors don't know your problems. Derive proxies, not business objects. Use Spring only in Main. Ch.32"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="database-details" label="Database Is a Detail">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Database is a detail — just a mechanism for storing data. Business rules should not know about it. Data models that look like DB schemas are an architectural error. Ch.30"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="web-details" label="Web Is a Detail">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="The Web is an IO device — a delivery mechanism. Web should be treated as a detail behind boundaries. Business rules should not know about HTTP, HTML, or JS. Ch.31"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="humble-object-pattern" label="Humble Object Pattern">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Split hard-to-test behaviors (Humble) from easy-to-test behaviors. Presenter/View is archetypal example. Used at every architectural boundary. Testability is an attribute of good architectures. Ch.23"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="presenter-view" label="Presenter and View">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Presenter formats application data for display into ViewModel (strings, booleans). View is humble: just loads ViewModel into screen. Enables testing without GUI framework. Ch.23"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="database-gateway" label="Database Gateway">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Polymorphic interfaces for every CRUD operation. Implementation in database layer is humble (just SQL). Interactors use gateways, not SQL. Enables testing without real DB. Ch.23"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="partial-boundaries" label="Partial Boundaries">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="When full boundaries are too expensive: Skip the Last Step (keep components together), One-Dimensional (Strategy pattern), Facade pattern. Placeholders for future boundaries. Ch.24"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="component-principles" label="Component Principles">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="REP (Reuse/Release), CCP (Common Closure), CRP (Common Reuse) for cohesion. ADP (Acyclic Dependencies), SDP (Stable Dependencies), SAP (Stable Abstractions) for coupling. Ch.13-14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="liskov-substitution-principle" label="Liskov Substitution Principle">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Subtypes must be substitutable for their base types. Square/Rectangle is canonical violation. LSP violation at architecture level: REST services that fail when URI changes. Ch.9"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="interface-segregation-principle" label="Interface Segregation Principle">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Avoid depending on things you don't use. ISP at architecture level: avoid depending on modules with more than you need. Source code recompilation overhead from unnecessary dependencies. Ch.10"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="event-sourcing" label="Event Sourcing">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Store transactions, not state. State computed by replaying all transactions. Enables complete immutability. No concurrent updates. Snapshots used for performance. Like source control for data. Ch.6"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="policy-level" label="Policy and Level">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Policies that change for same reasons and at same times are at same level. Higher-level policies change less frequently for more important reasons. Lower-level = closer to IO. Ch.19"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="immutability-architecture" label="Immutability and Architecture">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="All race conditions, deadlocks, and concurrent update problems are due to mutable variables. Segregate mutable and immutable components. Push processing into immutable zone. Ch.6"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="architecture-goal" label="Goal of Architecture">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Minimize human resources required to build and maintain the system. Quality measured by effort needed to meet customer needs. Good architecture keeps effort low throughout system lifetime. Ch.1"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="polymorphism-power" label="Polymorphism as Dependency Inversion">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Polymorphism allows any source code dependency to be inverted. OO gives absolute control over dependency direction. Business rules can be independent of UI, DB, and everything. Ch.5"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="test-boundary" label="Test Boundary">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Tests are system components — part of architecture. Tests follow Dependency Rule: depend on system code, but system should be designed for testability. Testing API isolates tests from volatile things."/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="refactoring" label="Refactoring">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="The process of changing a software system in such a way that it does not alter the external behavior of the code yet improves its internal structure. A disciplined way to clean up code that minimizes "/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="code-smells-fowler" label="Code Smells (Bad Smells)">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="22 indicators that code needs refactoring. Duplicated Code, Long Method, Large Class, Long Parameter List, Divergent Change, Shotgun Surgery, Feature Envy, Data Clumps, Primitive Obsession, Switch Sta"/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="rule-of-three" label="Rule of Three">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="The first time you do something, just do it. The second time you do something similar, you wince at the duplication but do it anyway. The third time you do something similar, you refactor. Three strik"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="two-hats" label="Two Hats Metaphor">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="When developing, you swap between two hats: adding function (dont change existing code, just add new capabilities) and refactoring (restructure code without adding function, dont add new tests). Alway"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="self-testing-code" label="Self-Testing Code">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Every class should contain its own tests. The essential precondition for refactoring is solid tests. Tests should be fully automatic and self-checking. Run tests frequently — after every compile. A su"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="technical-debt" label="Technical Debt">
+        <attvalues>
+          <attvalue for="0" value="concept"/>
+          <attvalue for="1" value="Unfinished refactoring is like going into debt. Most companies need some debt to function, but debt requires interest payments — extra cost of maintenance and extension. If payments become too great, "/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="inline-method" label="Inline Method">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="When a methods body is as clear as its name, put the body into callers and remove the method. Opposite of Extract Method. Used when indirection isnt earning its keep. Ch.6"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="replace-temp-with-query" label="Replace Temp With Query">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Replace temporary variables with queries (method calls). Allows the query to be reused. Often a stepping stone to Extract Method. Ch.6"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="introduce-explaining-variable" label="Introduce Explaining Variable">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Put the result of a complex expression into a temporary variable with a name that explains the purpose. Ch.6"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="move-method" label="Move Method">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Move a method to the class where it is most used. The method uses more features of another class than its own — move it there. Ch.7"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="move-field" label="Move Field">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Move a field to another class when it is used more by that other class than its owning class. Ch.7"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="hide-delegate" label="Hide Delegate">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="A client calls a delegate class of an object. Create methods on the server to hide the delegate. Encapsulation principle applied to method chains (Law of Demeter). Ch.7"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="replace-conditional-with-polymorphism" label="Replace Conditional With Polymorphism">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Replace a conditional (switch/if-else) that chooses different behavior based on type with polymorphic classes. Each branch becomes a subclass method. Original conditional removed or buried in factory."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="replace-nested-conditional-with-guard-clauses" label="Replace Nested Conditional With Guard Clauses">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Replace deeply nested if-then-else with guard clauses (early returns for exceptional conditions). Each guard clause checks a condition and returns. Ch.9"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="introduce-null-object" label="Introduce Null Object">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Replace null checks with a Null Object that implements the same interface and provides default (do-nothing) behavior. Eliminates null-check duplication. Ch.9"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="separate-query-from-modifier" label="Separate Query From Modifier">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="A method returns a value AND changes state. Split into query method (returns value) and modifier method (changes state). Fowler equivalent of CQS. Ch.10"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="rename-method" label="Rename Method">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Change the name of a method to better reveal its purpose. Most common refactoring. If a methods name doesnt clearly communicate what it does, rename it. Ch.10"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="form-template-method" label="Form Template Method">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Two methods in subclasses perform similar steps in same order. Move the algorithm structure to superclass, let subclasses override specific steps. Template Method pattern. Ch.11"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="replace-inheritance-with-delegation" label="Replace Inheritance With Delegation">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Subclass uses only part of superclass interface or refuses to inherit data. Replace inheritance with composition: create field of superclass type, delegate. Composition over inheritance in practice. C"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="tease-apart-inheritance" label="Tease Apart Inheritance">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="An inheritance hierarchy does two jobs at once. Create two hierarchies and use delegation to invoke one from the other. Big refactoring. Ch.12"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="convert-procedural-design-to-objects" label="Convert Procedural Design To Objects">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Transform procedural code (separated data and behavior) into object-oriented design (data and behavior together). Big refactoring for legacy procedural systems. Ch.12"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="replace-type-code-with-state-strategy" label="Replace Type Code With State/Strategy">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="You have a type code that affects behavior. Replace with a state object (if behavior changes at runtime) or strategy object (if one-off). State/Strategy pattern. Ch.8"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="preserve-whole-object" label="Preserve Whole Object">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="You take several values from an object and pass them as parameters. Instead, pass the whole object. Reduces parameter list, increases encapsulation. Ch.10"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="domain-driven-design" label="Domain-Driven Design">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Focus on the domain and domain logic. Complex domain designs based on a model. Model is distilled knowledge, backbone of language, heart of software. Ch.1-3"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="ubiquitous-language" label="Ubiquitous Language">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="A language structured around the domain model, used by all team members (developers and domain experts). The model is the backbone of the language. No translation between developer-speak and expert-sp"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="model-driven-design" label="Model-Driven Design">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="The model and implementation are intimately linked. Code mirrors model concepts. Analysis model separated from design is abandoned. Developers responsible for both model and code. Ch.3"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="entity" label="Entity (DDD)">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Object defined by its identity thread, not its attributes. Identity stays same through state changes. Has continuity and lifecycle. Example: Customer, Bank Account. Contrast with Value Object. Ch.5"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="value-object" label="Value Object">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Object that describes a characteristic with no conceptual identity. Equality based on all attributes, not identity. Immutable or managed as immutable. Example: Money, DateRange, Color. Ch.5"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="domain-service" label="Domain Service">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Domain operation that does not naturally belong to an Entity or Value Object. Stateless. Named as activity (verb). Declares interface in terms of domain model elements. Example: FundsTransferService, "/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="aggregate" label="Aggregate">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Cluster of associated objects treated as a unit for data changes. Root Entity with global identity, other objects have local identity. External objects reference root only. Consistency boundary. Invar"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="factory" label="Factory (DDD)">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Encapsulates complex object creation. Used when constructor is insufficient: aggregates with internal structure, complex invariants. Creates whole aggregate at once. Does not add identity to existing "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="repository" label="Repository (DDD)">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Encapsulates storage, retrieval, and search. Looks like an in-memory collection. Reconstructs objects from persistence. Only for Aggregate roots needing direct access. Shields domain from persistence "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="specification" label="Specification">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Predicate-like value object that determines if another object satisfies some criteria. Can be combined (AND, OR, NOT). Three uses: validate object, select from collection, specify creation requirement"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="bounded-context" label="Bounded Context">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Explicit boundary within which a domain model applies. Each context has its own Ubiquitous Language. Same term means different things in different contexts (e.g. Charge in billing vs shipping). Contex"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="context-map" label="Context Map">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Global view of all Bounded Contexts and their relationships. Shows points of contact, translation maps, shared/separated models. Names each context. Shared and understood by entire team. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="shared-kernel" label="Shared Kernel">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Two teams share a subset of the domain model. Both must agree on changes. Requires joint tests. Reduces duplication overhead but increases coordination cost. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="anticorruption-layer" label="Anticorruption Layer">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Isolation layer between two Bounded Contexts. Translates concepts bidirectionally. Prevents foreign model from leaking into your context. Uses Facade + Adapter. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="customer-supplier" label="Customer/Supplier Teams">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Relationship between upstream (supplier) and downstream (customer) contexts. Supplier plans to meet customer needs. Customer participates in planning. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="conformist" label="Conformist">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="When upstream has no motivation to support downstream, downstream conforms to upstream model. Eliminates translation complexity. Simplifies integration at cost of model purity. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="separate-ways" label="Separate Ways">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Bounded Contexts with no significant relationship. Model independently, no integration. When integration benefit doesnt justify cost. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="open-host-service" label="Open Host Service">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Protocol/API giving access to a subsystem as a set of Services. Public, versioned. Decouples implementation from integration. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="published-language" label="Published Language">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Well-documented shared language for integration between Bounded Contexts. XML schema, JSON API, etc. Enables independent evolution on both sides. Ch.14"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="core-domain" label="Core Domain">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="The unique, valuable part of the model. The business differentiator. Highest priority for effort and talent. Not generic, makes the business competitive. Ch.15"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="generic-subdomain" label="Generic Subdomain">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Peripheral capabilities supporting Core Domain. Not distinctive. Can be bought off-the-shelf or outsourced. Every business needs them but no business differentiator. Ch.15"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="intention-revealing-interface" label="Intention Revealing Interface">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Name classes, methods, and operations to describe their effect and purpose. Client developer can guess what it does without reading code. Ubiquitous Language naming. Ch.10"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="side-effect-free-function" label="Side-Effect-Free Function">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Function that returns a result without observable side effects. Can be called any number of times. Safe to combine. Foundation of Supple Design. Ch.10"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="assertion-ddd" label="Assertions (DDD)">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Make side effects explicit through post-conditions and invariants. Declare what operation guarantees. State pre/post conditions even if not automated. Ch.10"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="conceptual-contours" label="Conceptual Contours">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Decompose design along natural fault lines of the domain. Classes/operations fit together intuitively. Domain changes stay localized. Consistency within contour, boundaries between. Ch.10"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="abstract-factory" label="Abstract Factory">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Provide interface for creating families of related/dependent objects without specifying concrete classes. Creates product objects in a family. Client uses factory interface. Concrete factories impleme"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="20"/>
+      </node>
+      <node id="builder" label="Builder">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Separate construction of complex object from its representation. Same construction process creates different representations. Director calls Builder steps. ConcreteBuilder assembles parts. Product is "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="factory-method" label="Factory Method">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Define interface for creating an object, let subclasses decide which class to instantiate. Defer instantiation to subclasses. Creator has abstract factoryMethod(). ConcreteCreator overrides to return "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="prototype" label="Prototype">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Specify kinds of objects using prototypical instance. Create new objects by copying this prototype. Clone() operation. Deep vs shallow copy. Useful when construction is expensive."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="singleton" label="Singleton">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Ensure class only has one instance. Provide global point of access. Private constructor, static getInstance() method. Lazy initialization. Considered anti-pattern by some (global state)."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="bridge" label="Bridge">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Decouple abstraction from implementation so both can vary independently. Abstraction delegates to Implementor interface. RefinedAbstraction extends Abstraction. ConcreteImplementor provides implementa"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="composite" label="Composite">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Compose objects into tree structures representing part-whole hierarchies. Clients treat individual objects and compositions uniformly. Component interface. Leaf and Composite both implement Component."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="decorator" label="Decorator">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Attach additional responsibilities to object dynamically. Flexible alternative to subclassing. Decorator implements same interface as component. Wraps component and adds behavior before/after delegati"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="facade" label="Facade">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Provide unified interface to set of interfaces in subsystem. Higher-level interface makes subsystem easier to use. Facade delegates client requests to appropriate subsystem objects."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="flyweight" label="Flyweight">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Use sharing to support large numbers of fine-grained objects efficiently. Intrinsic state (shared) vs extrinsic state (context-dependent). FlyweightFactory manages shared objects."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="8"/>
+      </node>
+      <node id="proxy" label="Proxy">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Provide surrogate/placeholder for another object to control access. Types: Remote, Virtual (lazy loading), Protection (access control), Smart Reference. Proxy implements same interface as RealSubject."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="chain-of-responsibility" label="Chain of Responsibility">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Avoid coupling sender to receiver. Give multiple objects chance to handle request. Chain receivers, pass request along chain until handled. Handler defines successor link."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="8"/>
+      </node>
+      <node id="command" label="Command">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Encapsulate request as object. Parameterize clients with different requests. Support queue/log/undo. Command interface with execute(). ConcreteCommand binds action to receiver. Invoker calls execute()"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="interpreter" label="Interpreter">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Define representation for grammar. Interpret sentences in the language. AbstractExpression with interpret(). TerminalExpression for grammar terminals. NonterminalExpression for composition rules."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="8"/>
+      </node>
+      <node id="iterator" label="Iterator">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Access elements of aggregate sequentially without exposing underlying representation. Iterator interface: first(), next(), isDone(), currentItem(). ConcreteIterator tracks position."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="mediator" label="Mediator">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Define object encapsulating how set of objects interact. Promotes loose coupling — objects dont refer to each other explicitly. Colleague classes communicate through Mediator."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="memento" label="Memento">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Capture and externalize objects internal state without violating encapsulation. Object can be restored later. Originator creates Memento. Caretaker stores Memento. Only Originator reads Memento intern"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="observer" label="Observer">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Define one-to-many dependency. When one object changes state, all dependents notified/updated. Subject maintains observer list. Observer defines update(). Push vs pull notifications."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="state" label="State">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Allow object to alter behavior when internal state changes. Object appears to change class. State interface with state-specific behavior. ConcreteState implements each state. Context delegates to curr"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="strategy" label="Strategy">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Define family of algorithms. Encapsulate each one. Make them interchangeable. Strategy interface. ConcreteStrategy implements algorithm. Context holds reference to Strategy."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="template-method" label="Template Method">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Define skeleton of algorithm in operation. Defer some steps to subclasses. Subclasses redefine certain steps without changing algorithm structure. Template method calls abstract primitive operations."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="visitor" label="Visitor">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Represent operation on elements of object structure. Define new operation without changing element classes. Visitor has visitConcreteElement() for each element type. Element accepts visitor via accept"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="gof-principles" label="GoF Design Principles">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Program to an interface, not an implementation. Favor object composition over class inheritance. Consider what should be variable in your design — encapsulate the concept that varies. These principles"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="legacy-code" label="Working with Legacy Code">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Legacy code is code without tests. The key insight: to change code safely, you need tests in place first. Legacy Code Change Algorithm: identify change points → find test points → break dependencies →"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="seam-model" label="Seam Model">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="A seam is a place where you can alter behavior without editing in that place. Types: Object Seam (subclass and override), Preprocessing Seam (#ifdef), Link Seam (swap library at link time). Every seam"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="characterization-tests" label="Characterization Tests">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Tests that document the ACTUAL current behavior of code (not desired behavior). Write them before changing legacy code. They are the safety net. If characterization tests pass after changes, you haven"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="sprout-method" label="Sprout Method">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Add new feature by writing it in a NEW method, then call it from old code. Dont modify existing tangled code. The new method is clean and testable. Old code just gets one line: newMethodCall(). Minima"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="sprout-class" label="Sprout Class">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Add new feature by creating a NEW class with clean tested code, then instantiate from legacy code. For features too complex for a single method. Old code creates SproutClass, calls its methods."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="wrap-method" label="Wrap Method">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Add behavior before/after existing method without changing it. Rename old method, create new method with old name that calls renamed old method + new behavior. Good for adding logging, validation, tim"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="wrap-class" label="Wrap Class">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Wrap existing class with new class implementing same interface (Decorator pattern). Add new behavior in wrapper. Existing callers can use wrapper or original. Also called &quot;Decorator&quot; in GoF."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="effect-analysis" label="Effect Analysis">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Technique to understand what code does and what it affects. Effect sketch: draw method calls and state changes. Identify effect propagation. Find pinch points (narrow places in effect graph) and inter"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="pinch-point" label="Pinch Point">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="A narrow place in an effect graph where you can write tests to cover many code paths. Encapsulation boundaries are natural pinch points. Testing at pinch points gives high coverage with few tests."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="interception-point" label="Interception Point">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Place in code where you can detect effects of a change without invasive testing. Where to insert sensing variables. Usually just after change point, before effects propagate too far."/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="legacy-change-algorithm" label="Legacy Code Change Algorithm">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="1. Identify change points. 2. Find test points (where to put tests). 3. Break dependencies (make code testable). 4. Write characterization tests. 5. Make the change + refactor. Core mantra: &quot;When I ne"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="dependency-breaking" label="Dependency Breaking Techniques">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="24 techniques from Ch.25: Adapt Parameter, Break Out Method Object, Definition Completion, Encapsulate Global References, Expose Static Method, Extract and Override (Call/FactoryMethod/Getter), Extrac"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="sensing-separation" label="Sensing and Separation">
+        <attvalues>
+          <attvalue for="0" value="refactoring"/>
+          <attvalue for="1" value="Two reasons to break dependencies: Sensing (get observations out of code — detect effects through return values, state changes, or mock objects) and Separation (get pieces of code into test harness by"/>
+        </attvalues>
+        <viz:color r="233" g="79" b="55"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="test-double" label="Test Double">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Generic term for any object stood in for a real dependency during testing. Like a stunt double. Four main types: Test Stub, Test Spy, Mock Object, Fake Object (+ Dummy). Key distinction: control point"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="test-stub" label="Test Stub">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Returns canned answers to calls made during test. Control point: provides indirect inputs to SUT. Does not fail test directly. Just helps SUT run. Example: Stub database returning hardcoded list. Ch.1"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="test-spy" label="Test Spy">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Records calls made to it for later verification. Observation point: captures indirect outputs of SUT. You ask the spy what happened. Example: LoggerSpy recording all log messages for assertion. Ch.11"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="mock-object" label="Mock Object">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Expects specific method calls with specific arguments. Fails test if wrong call made. Behavior Verification. Configured in setup phase. Self-validating — verifies expectations during teardown. Example"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="fake-object" label="Fake Object">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Working but simplified implementation. Lighter-weight than real dependency. Example: InMemoryDatabase instead of real Oracle. Can be reused across many tests. More complex than stubs but more realisti"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="dummy-object" label="Dummy Object">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Object passed but never used. Only exists to satisfy parameter list. No behavior, no state. Example: null or empty object passed to fill method signature. Ch.11"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="four-phase-test" label="Four-Phase Test">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Structure: 1) Setup (prepare fixture), 2) Exercise (act on SUT), 3) Verify (check outcome), 4) Teardown (cleanup). BUILD-OPERATE-CHECK is simplified version. Clear separation between phases. Each phas"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="state-verification" label="State Verification">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Verify SUTs final state after exercise. Check return values and SUT state via getters. Most common verification style. Simple and intuitive. Paired with Test Stubs. Contrast with Behavior Verification"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="behavior-verification" label="Behavior Verification">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Verify that SUT called depended-on components correctly. Capture indirect outputs via Mock Objects or Test Spies. Verify call sequence, arguments, count. Stronger coupling to implementation. Ch.11"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="fresh-fixture" label="Fresh Fixture">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Each test constructs its own test fixture from scratch. No shared state between tests. Tests are fully independent. Simplest to understand. Slower for complex fixtures. Contrast with Shared Fixture. C"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="shared-fixture" label="Shared Fixture">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Multiple tests share same fixture setup via setUp(). Faster for complex setup. Risk: test interdependence (if one test modifies fixture). Prebuilt Fixture: loaded from file/database. Ch.8"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="creation-method" label="Creation Method">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Factory methods that build ready-to-use test objects. Hide object construction complexity. Intent-Revealing Names: createCustomerWithOverdueInvoice(). Delegated Setup: each test calls creation methods"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="custom-assertion" label="Custom Assertion">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Domain-specific assertion method. Asserts only relevant attributes. Uses test-specific equality. Example: assertCustomerEquals(expected, actual). Reduces duplication in test assertions. Ch.17"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="delta-assertion" label="Delta Assertion">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Assert based on difference between pre- and post-exercise state. Useful when: exact final state hard to predict, or SUT modifies existing data. Compute delta = post - pre, assert on delta. Ch.17"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="guard-assertion" label="Guard Assertion">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Assert that prerequisite is met before exercising SUT. Defensive testing. If guard fails, test is Invalid (not Failed). Example: assertNotNull(customer) before using customer. Prevents debugging wrong"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="database-sandbox" label="Database Sandbox">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Separate test database per developer/tester. Prevents test interference. Each developer has own schema. Tests run in parallel safely. Alternative to mocking database entirely. Ch.21"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="data-driven-test" label="Data-Driven Test">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Store test cases in external data file. Single test method interprets data and runs each case. Test runner iterates rows. Separates test logic from test data. Example: CSV with inputs + expected outpu"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="pragmatic-programmer" label="The Pragmatic Programmer">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Personal responsibility, continuous improvement, and pragmatic thinking. &quot;Be a catalyst for change.&quot; Care about your craft. Think about your work. Invest in your knowledge portfolio."/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="knowledge-portfolio" label="Knowledge Portfolio">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Invest regularly (learn new language, book, tech). Diversify (different areas). Manage risk (dont bet on one tech). Buy low/sell high (learn emerging tech early). Review periodically. Like a financial"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="orthogonality" label="Orthogonality">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Components should be independent. Change in one does not affect others. Like helicopter controls: one stick per axis. Decoupling. If two things are orthogonal, you can change one without touching the "/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="reversibility" label="Reversibility">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="There are no final decisions. Every decision should be reversible. Design so you can change your mind: database, UI framework, architecture. Dont marry a technology. Keep options open. Flexibility bea"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="tracer-bullets" label="Tracer Bullets">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Build a thin but complete slice of functionality end-to-end. Like tracer bullets: visible, immediate feedback. Get the system working from UI to DB early. Then flesh out. Contrast: prototype (throwawa"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="design-by-contract" label="Design by Contract">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Preconditions (what caller must guarantee), Postconditions (what method guarantees), Invariants (what never changes). Document rights and responsibilities. If preconditions met, postconditions guarant"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="programming-by-coincidence" label="Programming by Coincidence">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="Code &quot;works&quot; but you dont know WHY. You got lucky. Trial and error programming. Symptoms: &quot;I changed X and Y broke but I dont know why.&quot; Solution: understand the code deeply. Dont rely on accidents. &quot;"/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="temporal-coupling" label="Temporal Coupling">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="Code that depends on order of execution. Method A must be called before B, but nothing enforces this. Hidden assumptions about time. Solution: make temporal dependencies explicit (pass data, use state"/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="software-entropy" label="Software Entropy (Broken Windows)">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Disorder increases over time if not fought. One broken window (bad code, hack, quick fix) signals nobody cares → more broken windows → system decays. Fight entropy: fix broken windows immediately. Don"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="good-enough-software" label="Good-Enough Software">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Know when to stop. Perfect is enemy of good. Involve users to define &quot;good enough&quot;. Quality is a process, not a product. Trade-offs: better UI might not matter if nobody uses it. Scope, time, quality "/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="stone-soup" label="Stone Soup">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Start with something small but intriguing. Show progress. People join in and contribute. Be the catalyst: &quot;Look what we COULD have if we added X.&quot; Dont ask permission — show value first, then ask for "/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="rubber-duck-debugging" label="Rubber Duck Debugging">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Explain your problem to someone (or a rubber duck) step by step. The act of explaining reveals the flaw in your thinking. Formalized code review. Very effective debugging technique."/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="ubiquitous-automation" label="Ubiquitous Automation">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Automate everything repeatable. Build, test, deploy, documentation, admin tasks. &quot;Dont let a human do what a computer can do better.&quot; CI/CD. Script everything. Cron jobs for recurring tasks."/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="ruthless-testing" label="Ruthless Testing">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Test ruthlessly and effectively. &quot;Find bugs once.&quot; State coverage not line coverage. Test contracts (Design by Contract). Property-based testing. Fuzzing. Test for both expected AND unexpected inputs."/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="evil-wizards" label="Evil Wizards">
+        <attvalues>
+          <attvalue for="0" value="anti-pattern"/>
+          <attvalue for="1" value="Using code/tools you dont understand. Copy-pasting from StackOverflow without comprehension. &quot;But the wizard generated it!&quot; If you cant explain what the code does, you cant maintain it. Understand you"/>
+        </attvalues>
+        <viz:color r="200" g="40" b="40"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="circles-and-arrows" label="Circles and Arrows">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Design tools (UML, diagrams) are aids to communication, not the design itself. &quot;Dont be a slave to formal methods.&quot; Diagrams should clarify, not replace, thinking. Whiteboard over CASE tool."/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="transaction-script" label="Transaction Script">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Organize business logic by procedures where each procedure handles a single request from presentation. Simple, direct. Input → processing → output. Like a script for a use case. Best for simple busine"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="domain-model" label="Domain Model">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Object model incorporating both behavior and data. Rich with business rules. Complex web of interconnected objects. Each object handles part of the logic. Best for complex evolving business logic. Map"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="26"/>
+      </node>
+      <node id="table-module" label="Table Module">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Single instance handling business logic for all rows in a database table/view. One object per table, not per row. Good middle ground between Transaction Script and Domain Model. Common in .NET DataSet"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="service-layer" label="Service Layer">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Defines application boundary with layer of services. Service Layer acts as facade over domain logic. Transaction control, security at this layer. Can be thin (just facade) or thick (contains business "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="table-data-gateway" label="Table Data Gateway">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Object acting as gateway to a database table. One instance handles all rows. SQL in this object. CRUD methods: find(id), insert(), update(), delete(). Simple, clear separation. Like DAO pattern. Used "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="23"/>
+      </node>
+      <node id="row-data-gateway" label="Row Data Gateway">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Object acting as gateway to a single database record. One instance per row. Object mirrors database row exactly. Finder methods return RowDataGateway instances. Close to Active Record but no domain lo"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="23"/>
+      </node>
+      <node id="active-record" label="Active Record">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Object wrapping database row, encapsulating database access, adding domain logic. Each object carries both data and behavior + persistence. Great for simple domain logic. Rails ActiveRecord, Yii. Data"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="29"/>
+      </node>
+      <node id="data-mapper" label="Data Mapper">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Layer separating in-memory objects from database. Objects and database have no knowledge of each other. Mediator between the two. Complex but powerful. ORMs like Hibernate are Data Mappers. Used with "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="29"/>
+      </node>
+      <node id="unit-of-work" label="Unit of Work">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Maintains list of objects affected by business transaction. Coordinates writing changes and resolving concurrency. Tracks: new, dirty, removed objects. Commit at end of transaction. &quot;Records clean dat"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="identity-map" label="Identity Map">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Ensures each object loaded only once. Map of all objects read from database. When asked for object, checks map first. Prevents duplicate loading, inconsistent updates. Within a single session/Unit of "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="23"/>
+      </node>
+      <node id="lazy-load" label="Lazy Load">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Object doesnt contain all data you need but knows how to get it. Load on demand, not upfront. Types: Lazy Initialization (flag), Virtual Proxy, Value Holder, Ghost. Avoids loading unnecessary data. Co"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="23"/>
+      </node>
+      <node id="single-table-inheritance" label="Single Table Inheritance">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Map inheritance hierarchy to single database table. One table with columns for all fields of all classes. Type discriminator column. Simple, no joins. Wasted space from NULL columns. Good when subclas"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="class-table-inheritance" label="Class Table Inheritance">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="One table per class in inheritance hierarchy. Parent table + child tables joined by shared primary key. No wasted columns. Complex joins to reconstruct objects. Good when subclasses differ significant"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="concrete-table-inheritance" label="Concrete Table Inheritance">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="One table per concrete class. Each table contains all inherited fields + own fields. No joins needed for concrete types. Duplication of parent fields across tables. Changes to parent require changing "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="front-controller" label="Front Controller">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Single handler for all requests. Centralized processing: authentication, logging, routing. Dispatches to specific handlers. MVC frameworks (Spring MVC DispatcherServlet). Avoids duplicated handler log"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="page-controller" label="Page Controller">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="One controller per web page. Each page has own handler object. Simple mapping: URL → controller → view. Good for simple sites. Gets messy with common behavior across pages."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="template-view" label="Template View">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Render information into HTML by embedding markers in HTML page. Server-side rendering. JSP, ASP, PHP, ERB, Thymeleaf. Template engine + helper objects. Simple, familiar. Can get logic into templates i"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="remote-facade" label="Remote Facade">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Coarse-grained facade over fine-grained objects for remote access. Reduces remote calls (expensive) by batching. DTO for data transfer. Session Facade in J2EE. Provides remote-friendly interface to do"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="data-transfer-object" label="Data Transfer Object (DTO)">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Object carrying data between processes to reduce method calls. No behavior, just getters/setters (or public fields). Serializable. Assembled by server, consumed by client. Avoids chatty remote calls."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="optimistic-offline-lock" label="Optimistic Offline Lock">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Prevent conflicts between concurrent business transactions by detecting them at commit. Version number or timestamp. &quot;If nobody changed this, commit.&quot; Better for low contention. Simple to implement. N"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="pessimistic-offline-lock" label="Pessimistic Offline Lock">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Prevent conflicts by locking record when loaded until transaction completes. Traditional locking. Guarantees no conflicts. Risk: forgotten locks, deadlocks. Use when high conflict probability."/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="poeaa-base" label="Enterprise Base Patterns">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Gateway (wrap external resource), Mapper (translate between objects), Layer Supertype (common supertype for layer), Separated Interface (interface separate from implementation), Registry (well-known o"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="continuous-delivery" label="Continuous Delivery">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Software always in releasable state. Every change goes through automated pipeline to production. &quot;Build, test, and deployment automation that enables reliable software releases.&quot; Difference CD vs CI: "/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="deployment-pipeline" label="Deployment Pipeline">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Automated manifestation of process from code to release. Stages: Commit Stage (compile, unit tests, analysis) → Acceptance Stage (functional tests) → Capacity Stage (performance) → Manual Stage (appro"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="commit-stage" label="Commit Stage">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="First pipeline stage. Compile, run unit tests, run code analysis, build binaries. Should complete in &lt;10 minutes. &quot;Stop the line&quot; if fails — fix immediately. Produces deployable artifact. Covers 60-70"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="continuous-integration" label="Continuous Integration">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Everyone commits to trunk at least daily. Automated build + self-testing on each commit. Failures fixed immediately (&lt;10 min). Broken build = highest priority. Keep build fast. Prerequisite for CD."/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="configuration-management" label="Configuration Management">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Everything in version control: code, config, DB scripts, infrastructure definitions, documentation. Single source of truth. Environment-specific config externalized. Never rebuild binaries between env"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="infrastructure-as-code" label="Infrastructure as Code">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Provision and manage infrastructure through code, not manual processes. Version-controlled, repeatable, testable. Tools: Terraform, Ansible, Puppet, CloudFormation. Enables: disposable environments, s"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="blue-green-deployment" label="Blue-Green Deployment">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Two identical environments: Blue (current live) and Green (new version). Deploy to Green, test, switch router. Instant rollback → switch back to Blue. Zero-downtime deployments. Requires: duplicate in"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="canary-release" label="Canary Release">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Roll out new version to small subset of users first. Monitor. If OK, gradually increase. Named after canaries in coal mines. Risk: partial rollout complexity. Tools: feature flags, traffic splitting."/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="database-migrations" label="Database Migrations">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Version-controlled incremental changes to database schema. Each migration has: up (apply change) and down (rollback). Run automatically in pipeline. Should be backward-compatible. Expand/Contract patt"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="zero-downtime-deployment" label="Zero-Downtime Deployment">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Deploy without service interruption. Techniques: Blue-Green, Canary, Rolling updates, Feature toggles. Database: backward-compatible migrations. Sessions: externalize to distributed cache. Contracts: "/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="pipeline-as-code" label="Pipeline as Code">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Build pipeline defined in code alongside application code. Jenkinsfile, .gitlab-ci.yml, GitHub Actions. Pipeline versioned with app. Same CI/CD for every branch. Easy to reproduce, modify, review."/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="code-complete" label="Code Complete 2">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="The encyclopedia of software construction. Evidence-based, research-backed. Covers: design, coding, testing, debugging, collaboration, management. Key metaphor: software construction like building con"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="software-construction" label="Software Construction">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="The central activity of software development: detailed design, coding, debugging, unit testing. Distinct from architecture (high-level) and maintenance. Construction typically 30-80% of project time. "/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="design-in-construction" label="Design in Construction">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Design is not just upfront. Significant design happens during construction. Key practices: divide and conquer, top-down and bottom-up decomposition, information hiding, loose coupling, design patterns"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="code-tuning" label="Code Tuning">
+        <attvalues>
+          <attvalue for="0" value="performance"/>
+          <attvalue for="1" value="Systematic approach to performance optimization. Measure first (profiling), tune bottlenecks, measure again. Common optimizations: loop unrolling, strength reduction, pre-computation, caching. &quot;Premat"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="0"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="defensive-programming" label="Defensive Programming">
+        <attvalues>
+          <attvalue for="0" value="principle"/>
+          <attvalue for="1" value="Write code that protects itself from bad input, other code errors, and even its own bugs. Techniques: assertions, error handling, input validation, barricades, graceful degradation. &quot;Garbage in, nothi"/>
+        </attvalues>
+        <viz:color r="65" g="168" b="95"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="software-quality" label="Software Quality">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Quality is everyone's responsibility. External quality (correctness, usability, reliability) vs internal quality (maintainability, readability, testability). Quality techniques: inspections, testing, "/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="code-reviews" label="Code Reviews">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Peer review of code before check-in. Formal inspections (Fagan) vs informal walkthroughs vs pair programming. Statistics: inspections find 60% of defects, testing ~30%. Review checklists: common defec"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="construction-planning" label="Construction Planning">
+        <attvalues>
+          <attvalue for="0" value="methodology"/>
+          <attvalue for="1" value="Plan before coding. Prerequisites: problem definition, requirements, architecture. Cost of defect: 1x in construction, 10x in testing, 100x in production. Upstream quality = downstream savings. Prepar"/>
+        </attvalues>
+        <viz:color r="52" g="194" b="188"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="tdd-process" label="TDD Process (Red-Green-Refactor)">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="1) Write a test that fails (Red). 2) Write minimal code to pass (Green). 3) Refactor while keeping green. Repeat every few minutes. &quot;Add a little test, make it run, make it right.&quot; TDD is a design tec"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="tdd-money-example" label="TDD Money Example">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Beck's classic step-by-step example: building multi-currency Money class. Chapter by chapter: Dollar, Franc, equality, multiplication, currency, addition. Demonstrates: start simple, triangulation, ge"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="tdd-patterns" label="TDD Patterns">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="Patterns for TDD: Fake It (return constant), Triangulate (several examples before algorithm), Obvious Implementation (just write it). Test patterns: Child Test, Mock Object, Self Shunt, Log String. Re"/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="tdd-xunit" label="TDD and xUnit">
+        <attvalues>
+          <attvalue for="0" value="testing"/>
+          <attvalue for="1" value="How TDD was used to build xUnit itself. Meta- circular: use TDD to build the testing framework. Beck's example of TDD applied to a non-trivial tool. Shows: testing framework is another component, not "/>
+        </attvalues>
+        <viz:color r="247" g="148" b="29"/>
+        <viz:size value="5"/>
+      </node>
+      <node id="microservice-architecture" label="Microservice Architecture">
+        <attvalues>
+          <attvalue for="0" value="architecture"/>
+          <attvalue for="1" value="Application structured as set of loosely coupled, independently deployable services. Each service has its own database, own team, own deploy cycle. Contrasts monolithic architecture. Enables: scalabil"/>
+        </attvalues>
+        <viz:color r="157" g="106" b="239"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="saga-pattern" label="Saga Pattern">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Distributed transaction across microservices without 2PC. Series of local transactions. Each step publishes event triggering next step. Compensation transactions for rollback. Two types: Orchestration"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="14"/>
+      </node>
+      <node id="cqrs-pattern" label="CQRS">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Command Query Responsibility Segregation. Separate read model from write model. Commands mutate state (write side). Queries read state (read side). Different databases optimized per model. Event sourc"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="11"/>
+      </node>
+      <node id="circuit-breaker" label="Circuit Breaker">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Prevent cascading failures in distributed systems. States: Closed (normal, requests pass), Open (failures exceed threshold, immediate fail), Half-Open (trial request to test recovery). Like electrical"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="api-gateway" label="API Gateway">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Single entry point for all clients. Routes to appropriate microservice. Handles: authentication, rate limiting, logging, request transformation, response aggregation. Backend for Frontend (BFF) patter"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="service-discovery" label="Service Discovery">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Dynamically locate microservice instances. Client-side: client queries service registry (Consul, Eureka). Server-side: load balancer queries registry (Kubernetes Service, AWS ELB). Registration: self-"/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+      <node id="strangler-fig" label="Strangler Fig Pattern">
+        <attvalues>
+          <attvalue for="0" value="pattern"/>
+          <attvalue for="1" value="Incrementally migrate monolithic application to microservices. New features as microservices. Existing features gradually extracted. Router sends requests to monolith or new service. Named after vine "/>
+        </attvalues>
+        <viz:color r="45" g="135" b="214"/>
+        <viz:size value="17"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="clean-code" target="boy-scout-rule">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="1" source="clean-code" target="readability">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="2" source="clean-code" target="naming">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="3" source="clean-code" target="small-functions">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="4" source="clean-code" target="unit-tests">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="5" source="clean-code" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="6" source="bad-code" target="clean-code">
+        <attvalues>
+          <attvalue for="0" value="VIOLATES"/>
+        </attvalues>
+      </edge>
+      <edge id="7" source="bad-code" target="professionalism">
+        <attvalues>
+          <attvalue for="0" value="VIOLATES"/>
+        </attvalues>
+      </edge>
+      <edge id="8" source="boy-scout-rule" target="clean-code">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="9" source="boy-scout-rule" target="refactoring">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="10" source="boy-scout-rule" target="professionalism">
+        <attvalues>
+          <attvalue for="0" value="DERIVES_FROM"/>
+        </attvalues>
+      </edge>
+      <edge id="11" source="broken-windows-theory" target="bad-code">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="12" source="broken-windows-theory" target="boy-scout-rule">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="13" source="professionalism" target="clean-code">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="14" source="professionalism" target="bad-code">
+        <attvalues>
+          <attvalue for="0" value="PREVENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="15" source="code-sense" target="clean-code">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="16" source="readability" target="naming">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="17" source="readability" target="small-functions">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="18" source="readability" target="formatting">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="19" source="readability" target="comments">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="20" source="naming" target="readability">
+        <attvalues>
+          <attvalue for="0" value="IMPROVES"/>
+        </attvalues>
+      </edge>
+      <edge id="21" source="naming" target="small-functions">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="22" source="naming" target="comments">
+        <attvalues>
+          <attvalue for="0" value="PREVENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="23" source="naming" target="clean-code">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="24" source="small-functions" target="do-one-thing">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="25" source="small-functions" target="readability">
+        <attvalues>
+          <attvalue for="0" value="IMPROVES"/>
+        </attvalues>
+      </edge>
+      <edge id="26" source="do-one-thing" target="small-functions">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="27" source="do-one-thing" target="one-level-of-abstraction">
+        <attvalues>
+          <attvalue for="0" value="DEPENDS_ON"/>
+        </attvalues>
+      </edge>
+      <edge id="28" source="one-level-of-abstraction" target="do-one-thing">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="29" source="one-level-of-abstraction" target="readability">
+        <attvalues>
+          <attvalue for="0" value="IMPROVES"/>
+        </attvalues>
+      </edge>
+      <edge id="30" source="command-query-separation" target="no-side-effects">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="31" source="dry" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="32" source="dry" target="duplication">
+        <attvalues>
+          <attvalue for="0" value="PREVENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="33" source="duplication" target="dry">
+        <attvalues>
+          <attvalue for="0" value="VIOLATES"/>
+        </attvalues>
+      </edge>
+      <edge id="34" source="duplication" target="extract-method">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="35" source="exceptions-over-error-codes" target="special-case-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="36" source="switch-polymorphism" target="strategy">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="37" source="switch-polymorphism" target="state">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="38" source="switch-polymorphism" target="template-method">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="39" source="switch-polymorphism" target="observer">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="40" source="switch-polymorphism" target="mediator">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="41" source="switch-polymorphism" target="chain-of-responsibility">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="42" source="switch-polymorphism" target="command">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="43" source="error-handling" target="special-case-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="44" source="single-responsibility-principle" target="adapter-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="45" source="single-responsibility-principle" target="bridge">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="46" source="single-responsibility-principle" target="decorator">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="47" source="single-responsibility-principle" target="proxy">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="48" source="single-responsibility-principle" target="facade">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="49" source="single-responsibility-principle" target="composite">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="50" source="single-responsibility-principle" target="flyweight">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="51" source="single-responsibility-principle" target="iterator">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="52" source="single-responsibility-principle" target="visitor">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="53" source="single-responsibility-principle" target="interpreter">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="54" source="single-responsibility-principle" target="memento">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="55" source="single-responsibility-principle" target="repository">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="56" source="single-responsibility-principle" target="factory">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="57" source="single-responsibility-principle" target="specification">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="58" source="single-responsibility-principle" target="cqrs-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="59" source="single-responsibility-principle" target="event-sourcing">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="60" source="single-responsibility-principle" target="saga-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="61" source="single-responsibility-principle" target="circuit-breaker">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="62" source="single-responsibility-principle" target="service-discovery">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="63" source="single-responsibility-principle" target="api-gateway">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="64" source="single-responsibility-principle" target="strangler-fig">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="65" source="single-responsibility-principle" target="dependency-injection">Converted: 241 nodes, 271 edges
+
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="66" source="single-responsibility-principle" target="service-layer">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="67" source="single-responsibility-principle" target="unit-of-work">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="68" source="single-responsibility-principle" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="69" source="single-responsibility-principle" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="70" source="single-responsibility-principle" target="identity-map">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="71" source="single-responsibility-principle" target="lazy-load">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="72" source="single-responsibility-principle" target="row-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="73" source="single-responsibility-principle" target="table-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="74" source="open-closed-principle" target="abstract-factory">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="75" source="open-closed-principle" target="factory-method">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="76" source="open-closed-principle" target="factory-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="77" source="open-closed-principle" target="builder">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="78" source="open-closed-principle" target="prototype">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="79" source="open-closed-principle" target="singleton">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="80" source="open-closed-principle" target="adapter-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="81" source="open-closed-principle" target="bridge">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="82" source="open-closed-principle" target="decorator">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="83" source="open-closed-principle" target="proxy">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="84" source="open-closed-principle" target="facade">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="85" source="open-closed-principle" target="state">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="86" source="open-closed-principle" target="observer">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="87" source="open-closed-principle" target="mediator">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="88" source="open-closed-principle" target="command">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="89" source="dependency-inversion-principle" target="abstract-factory">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="90" source="dependency-inversion-principle" target="factory-method">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="91" source="dependency-inversion-principle" target="factory-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="92" source="dependency-inversion-principle" target="builder">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="93" source="dependency-inversion-principle" target="prototype">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="94" source="dependency-inversion-principle" target="singleton">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="95" source="dependency-inversion-principle" target="dependency-injection">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="96" source="dependency-inversion-principle" target="service-layer">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="97" source="dependency-inversion-principle" target="unit-of-work">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="98" source="dependency-inversion-principle" target="humble-object-pattern">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="99" source="dependency-inversion-principle" target="presenter-view">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="100" source="dependency-inversion-principle" target="database-gateway">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="101" source="dependency-injection" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="102" source="dependency-injection" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="103" source="factory-pattern" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="104" source="factory-pattern" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="105" source="factory-pattern" target="factory-method">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="106" source="adapter-pattern" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="107" source="adapter-pattern" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="108" source="adapter-pattern" target="bridge">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="109" source="special-case-pattern" target="exceptions-over-error-codes">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="110" source="special-case-pattern" target="error-handling">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="111" source="humble-object-pattern" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="112" source="humble-object-pattern" target="presenter-view">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="113" source="humble-object-pattern" target="database-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="114" source="presenter-view" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="115" source="presenter-view" target="humble-object-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="116" source="database-gateway" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="117" source="database-gateway" target="humble-object-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="118" source="event-sourcing" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="119" source="event-sourcing" target="microservice-architecture">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="120" source="event-sourcing" target="saga-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="121" source="factory" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="122" source="factory" target="domain-model">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="123" source="factory" target="abstract-factory">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="124" source="repository" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="125" source="repository" target="domain-model">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="126" source="repository" target="unit-of-work">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="127" source="repository" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="128" source="specification" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="129" source="specification" target="domain-model">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="130" source="abstract-factory" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="131" source="abstract-factory" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="132" source="abstract-factory" target="factory-method">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="133" source="abstract-factory" target="singleton">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="134" source="abstract-factory" target="factory">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="135" source="builder" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="136" source="builder" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="137" source="builder" target="composite">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="138" source="factory-method" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="139" source="factory-method" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="140" source="factory-method" target="abstract-factory">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="141" source="factory-method" target="factory-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="142" source="prototype" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="143" source="prototype" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="144" source="singleton" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="145" source="singleton" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="146" source="singleton" target="abstract-factory">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="147" source="bridge" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="148" source="bridge" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="149" source="bridge" target="adapter-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="150" source="composite" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="151" source="composite" target="builder">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="152" source="composite" target="iterator">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="153" source="composite" target="visitor">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="154" source="decorator" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="155" source="decorator" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="156" source="decorator" target="proxy">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="157" source="facade" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="158" source="facade" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="159" source="flyweight" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="160" source="proxy" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="161" source="proxy" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="162" source="proxy" target="decorator">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="163" source="chain-of-responsibility" target="switch-polymorphism">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="164" source="command" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="165" source="command" target="switch-polymorphism">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="166" source="command" target="memento">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="167" source="interpreter" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="168" source="iterator" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="169" source="iterator" target="composite">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="170" source="mediator" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="171" source="mediator" target="switch-polymorphism">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="172" source="mediator" target="observer">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="173" source="memento" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="174" source="memento" target="command">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="175" source="observer" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="176" source="observer" target="switch-polymorphism">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="177" source="observer" target="mediator">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="178" source="state" target="open-closed-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="179" source="state" target="switch-polymorphism">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="180" source="state" target="strategy">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="181" source="strategy" target="switch-polymorphism">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="182" source="strategy" target="state">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="183" source="strategy" target="template-method">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="184" source="template-method" target="switch-polymorphism">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="185" source="template-method" target="strategy">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="186" source="visitor" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="187" source="visitor" target="composite">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="188" source="transaction-script" target="domain-model">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="189" source="transaction-script" target="table-module">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="190" source="transaction-script" target="service-layer">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="191" source="domain-model" target="repository">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="192" source="domain-model" target="factory">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="193" source="domain-model" target="specification">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="194" source="domain-model" target="transaction-script">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="195" source="domain-model" target="table-module">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="196" source="domain-model" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="197" source="domain-model" target="service-layer">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTED_BY"/>
+        </attvalues>
+      </edge>
+      <edge id="198" source="table-module" target="domain-model">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="199" source="table-module" target="transaction-script">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="200" source="service-layer" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="201" source="service-layer" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="202" source="service-layer" target="domain-model">
+        <attvalues>
+          <attvalue for="0" value="SUPPORTS"/>
+        </attvalues>
+      </edge>
+      <edge id="203" source="service-layer" target="transaction-script">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="204" source="table-data-gateway" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="205" source="table-data-gateway" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="206" source="table-data-gateway" target="identity-map">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="207" source="table-data-gateway" target="lazy-load">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="208" source="table-data-gateway" target="row-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="209" source="table-data-gateway" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="210" source="row-data-gateway" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="211" source="row-data-gateway" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="212" source="row-data-gateway" target="identity-map">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="213" source="row-data-gateway" target="lazy-load">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="214" source="row-data-gateway" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="215" source="row-data-gateway" target="table-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="216" source="active-record" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="217" source="active-record" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="218" source="active-record" target="identity-map">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="219" source="active-record" target="lazy-load">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="220" source="active-record" target="row-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="221" source="active-record" target="table-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="222" source="active-record" target="domain-model">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="223" source="active-record" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="224" source="data-mapper" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="225" source="data-mapper" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="226" source="data-mapper" target="identity-map">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="227" source="data-mapper" target="lazy-load">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="228" source="data-mapper" target="row-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="229" source="data-mapper" target="table-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="230" source="data-mapper" target="repository">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="231" source="data-mapper" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="ALTERNATIVE_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="232" source="unit-of-work" target="dependency-inversion-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="233" source="unit-of-work" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="234" source="unit-of-work" target="repository">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="235" source="identity-map" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="236" source="identity-map" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="237" source="identity-map" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="238" source="identity-map" target="lazy-load">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="239" source="identity-map" target="row-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="240" source="identity-map" target="table-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="241" source="lazy-load" target="active-record">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="242" source="lazy-load" target="data-mapper">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="243" source="lazy-load" target="identity-map">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="244" source="lazy-load" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="245" source="lazy-load" target="row-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="246" source="lazy-load" target="table-data-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="247" source="microservice-architecture" target="cqrs-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="248" source="microservice-architecture" target="event-sourcing">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="249" source="microservice-architecture" target="saga-pattern">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="250" source="saga-pattern" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="251" source="saga-pattern" target="microservice-architecture">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="252" source="saga-pattern" target="event-sourcing">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="253" source="cqrs-pattern" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="254" source="cqrs-pattern" target="microservice-architecture">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="255" source="circuit-breaker" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="256" source="circuit-breaker" target="service-discovery">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="257" source="circuit-breaker" target="strangler-fig">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="258" source="circuit-breaker" target="api-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="259" source="api-gateway" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="260" source="api-gateway" target="circuit-breaker">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="261" source="api-gateway" target="service-discovery">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="262" source="api-gateway" target="strangler-fig">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="263" source="service-discovery" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="264" source="service-discovery" target="circuit-breaker">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="265" source="service-discovery" target="strangler-fig">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="266" source="service-discovery" target="api-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="267" source="strangler-fig" target="single-responsibility-principle">
+        <attvalues>
+          <attvalue for="0" value="IMPLEMENTS"/>
+        </attvalues>
+      </edge>
+      <edge id="268" source="strangler-fig" target="circuit-breaker">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="269" source="strangler-fig" target="service-discovery">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+      <edge id="270" source="strangler-fig" target="api-gateway">
+        <attvalues>
+          <attvalue for="0" value="RELATED_TO"/>
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

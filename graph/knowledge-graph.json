@@ -117,27 +117,27 @@
       "category": "anti-pattern",
       "definition": "Code that has muddled intent, ambiguity of purpose, tries to do too much, and slows development to a crawl. It's characterized by tangled dependencies, unclear naming, and unclear structure.",
       "when_to_use": "Never. Bad code is never acceptable.",
-      "when_not_to_use": "N/A \u2014 always avoid bad code.",
+      "when_not_to_use": "N/A — always avoid bad code.",
       "advantages": [
-        "None \u2014 bad code has no advantages except the illusion of short-term speed"
+        "None — bad code has no advantages except the illusion of short-term speed"
       ],
       "disadvantages": [
         "Decreases productivity asymptotically toward zero",
         "Every change breaks unrelated parts",
         "Makes adding features progressively harder",
         "Can kill companies",
-        "Creates negative feedback loops (more mess \u2192 slower \u2192 more pressure \u2192 more mess)"
+        "Creates negative feedback loops (more mess → slower → more pressure → more mess)"
       ],
       "rules": [
         {
           "id": "BC-001",
-          "description": "Do not accept bad code as 'temporary' \u2014 it becomes permanent",
+          "description": "Do not accept bad code as 'temporary' — it becomes permanent",
           "priority": "CRITICAL"
         }
       ],
       "examples": [],
       "common_mistakes": [
-        "Thinking 'I'll clean it up later' \u2014 LeBlanc's Law: Later equals never",
+        "Thinking 'I'll clean it up later' — LeBlanc's Law: Later equals never",
         "Believing a working mess is better than nothing",
         "Thinking bad code makes you go faster in the short term"
       ],
@@ -181,7 +181,7 @@
       "name": "Boy Scout Rule",
       "description": "Leave the campground cleaner than you found it. Applied to code: always check in code a little cleaner than when you checked it out. Small, continuous improvements prevent code rot.",
       "category": "principle",
-      "definition": "A practice of continuous code improvement: every time you touch code, leave it better than you found it. Changes can be small \u2014 rename a variable, break up a large function, eliminate one bit of duplication, clean up one composite if statement.",
+      "definition": "A practice of continuous code improvement: every time you touch code, leave it better than you found it. Changes can be small — rename a variable, break up a large function, eliminate one bit of duplication, clean up one composite if statement.",
       "when_to_use": "Every time you modify existing code. Every commit should include some improvement.",
       "when_not_to_use": "When you lack test coverage to verify your cleanup didn't break anything. In that case, add tests first.",
       "advantages": [
@@ -224,7 +224,7 @@
         }
       ],
       "common_mistakes": [
-        "Thinking the improvement must be large \u2014 small changes matter",
+        "Thinking the improvement must be large — small changes matter",
         "Making changes without running tests",
         "Leaving code worse because 'someone else will fix it'"
       ],
@@ -276,7 +276,7 @@
       "category": "principle",
       "definition": "The theory that visible signs of disorder and neglect encourage further disorder. In code: when developers see messy code, they feel less inclined to maintain quality, leading to accelerating degradation.",
       "when_to_use": "Use as motivation to always maintain code quality. Fix 'broken windows' immediately.",
-      "when_not_to_use": "N/A \u2014 this is a universal principle of code maintenance.",
+      "when_not_to_use": "N/A — this is a universal principle of code maintenance.",
       "advantages": [
         "Explains why code quality must be maintained consistently",
         "Justifies fixing small issues before they multiply",
@@ -347,7 +347,7 @@
       "rules": [
         {
           "id": "PRO-001",
-          "description": "Never rush and write bad code to meet a deadline \u2014 it only slows you down",
+          "description": "Never rush and write bad code to meet a deadline — it only slows you down",
           "priority": "CRITICAL"
         },
         {
@@ -398,11 +398,11 @@
     "code-sense": {
       "id": "code-sense",
       "name": "Code Sense",
-      "description": "An intuitive understanding of code cleanliness \u2014 the ability to see the difference between good and bad code and know the strategy for transforming bad code into clean code.",
+      "description": "An intuitive understanding of code cleanliness — the ability to see the difference between good and bad code and know the strategy for transforming bad code into clean code.",
       "category": "concept",
       "definition": "A programmer's acquired intuition that enables them to recognize code quality and apply disciplined techniques to transform messy code into clean code. A programmer with code-sense sees options and variations in messy code.",
       "when_to_use": "Develop through practice and study of clean code principles.",
-      "when_not_to_use": "N/A \u2014 code-sense is developed, not applied.",
+      "when_not_to_use": "N/A — code-sense is developed, not applied.",
       "advantages": [
         "Enables effective refactoring",
         "Guides design decisions",
@@ -507,7 +507,7 @@
     "naming": {
       "id": "naming",
       "name": "Meaningful Names",
-      "description": "Names are everywhere in software \u2014 variables, functions, classes, packages, files. Good naming is the most fundamental practice of clean code. A name should reveal intent, answer why something exists, what it does, and how it is used.",
+      "description": "Names are everywhere in software — variables, functions, classes, packages, files. Good naming is the most fundamental practice of clean code. A name should reveal intent, answer why something exists, what it does, and how it is used.",
       "category": "principle",
       "definition": "The practice of choosing clear, intention-revealing identifiers for all programming constructs. Good names eliminate the need for comments by making the code self-documenting.",
       "when_to_use": "Every time you create a variable, function, class, or any named construct.",
@@ -526,80 +526,80 @@
       "rules": [
         {
           "id": "NM-001",
-          "description": "Names must reveal intent \u2014 if a name requires a comment, it's not good enough",
+          "description": "Names must reveal intent — if a name requires a comment, it's not good enough",
           "priority": "CRITICAL"
         },
         {
           "id": "NM-002",
-          "description": "Avoid disinformation \u2014 don't use words whose meaning differs from intent",
+          "description": "Avoid disinformation — don't use words whose meaning differs from intent",
           "priority": "HIGH"
         },
         {
           "id": "NM-003",
-          "description": "Make meaningful distinctions \u2014 don't use noise words (Info, Data, a, the)",
+          "description": "Make meaningful distinctions — don't use noise words (Info, Data, a, the)",
           "priority": "MEDIUM"
         },
         {
           "id": "NM-004",
-          "description": "Use pronounceable names \u2014 programming is a social activity",
+          "description": "Use pronounceable names — programming is a social activity",
           "priority": "MEDIUM"
         },
         {
           "id": "NM-005",
-          "description": "Use searchable names \u2014 name length should correspond to scope size",
+          "description": "Use searchable names — name length should correspond to scope size",
           "priority": "HIGH"
         },
         {
           "id": "NM-006",
-          "description": "Avoid encodings \u2014 no Hungarian notation, no member prefixes (m_)",
+          "description": "Avoid encodings — no Hungarian notation, no member prefixes (m_)",
           "priority": "MEDIUM"
         },
         {
           "id": "NM-007",
-          "description": "Pick one word per concept \u2014 be consistent (always fetch, or always get, not both)",
+          "description": "Pick one word per concept — be consistent (always fetch, or always get, not both)",
           "priority": "HIGH"
         },
         {
           "id": "NM-008",
-          "description": "Don't pun \u2014 same word for different concepts is confusing",
+          "description": "Don't pun — same word for different concepts is confusing",
           "priority": "MEDIUM"
         },
         {
           "id": "NM-009",
-          "description": "Add meaningful context \u2014 use classes/namespaces to group related names",
+          "description": "Add meaningful context — use classes/namespaces to group related names",
           "priority": "MEDIUM"
         },
         {
           "id": "NM-010",
-          "description": "Don't add gratuitous context \u2014 shorter names are better if they're clear",
+          "description": "Don't add gratuitous context — shorter names are better if they're clear",
           "priority": "LOW"
         }
       ],
       "examples": [
         {
           "language": "java",
-          "title": "Bad naming \u2014 no intent",
+          "title": "Bad naming — no intent",
           "code": "int d; // elapsed time in days\n\npublic List<int[]> getThem() {\n  List<int[]> list1 = new ArrayList<int[]>();\n  for (int[] x : theList)\n    if (x[0] == 4)\n      list1.add(x);\n  return list1;\n}",
           "is_good": false,
           "explanation": "Names like d, theList, x, list1, and magic number 4 reveal nothing about intent"
         },
         {
           "language": "java",
-          "title": "Good naming \u2014 intention-revealing",
+          "title": "Good naming — intention-revealing",
           "code": "int elapsedTimeInDays;\nint daysSinceCreation;\nint fileAgeInDays;\n\npublic List<Cell> getFlaggedCells() {\n  List<Cell> flaggedCells = new ArrayList<Cell>();\n  for (Cell cell : gameBoard)\n    if (cell.isFlagged())\n      flaggedCells.add(cell);\n  return flaggedCells;\n}",
           "is_good": true,
-          "explanation": "Names reveal exactly what is happening \u2014 the code documents itself"
+          "explanation": "Names reveal exactly what is happening — the code documents itself"
         },
         {
           "language": "java",
-          "title": "Bad naming \u2014 disinformation",
+          "title": "Bad naming — disinformation",
           "code": "// Using 'list' when it's not a List\nAccount[] accountList = ...;  // Misleading!\n\n// Using similar names with subtle differences\nXYZControllerForEfficientHandlingOfStrings\nXYZControllerForEfficientStorageOfStrings",
           "is_good": false,
           "explanation": "accountList isn't a List, and the two controller names are dangerously similar"
         },
         {
           "language": "java",
-          "title": "Good naming \u2014 pronounceable",
+          "title": "Good naming — pronounceable",
           "code": "// Before: unpronounceable\nprivate Date genymdhms;\nprivate final String pszqint = \"102\";\n\n// After: pronounceable and clear\nprivate Date generationTimestamp;\nprivate Date modificationTimestamp;\nprivate final String recordId = \"102\";",
           "is_good": true,
           "explanation": "Pronounceable names enable conversation about the code"
@@ -607,7 +607,7 @@
       ],
       "common_mistakes": [
         "Single-letter names (except loop counters in very small scopes)",
-        "Noise words: ProductInfo, ProductData \u2014 what's the difference?",
+        "Noise words: ProductInfo, ProductData — what's the difference?",
         "Using the same word for different concepts (pun)",
         "Using different words for the same concept (fetch vs get vs retrieve)",
         "Hungarian Notation in modern languages",
@@ -630,7 +630,7 @@
           "book": "Clean Code",
           "chapter": "2",
           "page": "17-30",
-          "note": "Meaningful Names \u2014 full chapter"
+          "note": "Meaningful Names — full chapter"
         }
       ],
       "links": [
@@ -667,9 +667,9 @@
     "small-functions": {
       "id": "small-functions",
       "name": "Small Functions",
-      "description": "The first rule of functions is they should be small. The second rule is they should be smaller than that. Functions should hardly ever be 20 lines long \u2014 ideally 2-4 lines. Blocks within if/else/while should be one line (a function call). Indent level should not exceed 1-2.",
+      "description": "The first rule of functions is they should be small. The second rule is they should be smaller than that. Functions should hardly ever be 20 lines long — ideally 2-4 lines. Blocks within if/else/while should be one line (a function call). Indent level should not exceed 1-2.",
       "category": "principle",
-      "definition": "Functions should be very small: rarely more than 20 lines, ideally 2-4 lines. Each block within if/else/while statements should be exactly one line long \u2014 a function call that has a nicely descriptive name.",
+      "definition": "Functions should be very small: rarely more than 20 lines, ideally 2-4 lines. Each block within if/else/while statements should be exactly one line long — a function call that has a nicely descriptive name.",
       "when_to_use": "Every function you write. Start with larger functions in the first draft, then refactor into smaller ones.",
       "when_not_to_use": "Rare algorithmic functions where splitting would obscure the logic. But even then, prefer small functions.",
       "advantages": [
@@ -691,7 +691,7 @@
         },
         {
           "id": "SF-002",
-          "description": "Blocks within if/else/while should be one line long \u2014 a function call",
+          "description": "Blocks within if/else/while should be one line long — a function call",
           "priority": "HIGH"
         },
         {
@@ -702,7 +702,7 @@
       ],
       "examples": [],
       "common_mistakes": [
-        "Making functions small by arbitrarily splitting them \u2014 split at logical boundaries at the right abstraction level"
+        "Making functions small by arbitrarily splitting them — split at logical boundaries at the right abstraction level"
       ],
       "checklist": [
         "Is this function under 20 lines?",
@@ -714,7 +714,7 @@
           "book": "Clean Code",
           "chapter": "3",
           "page": "34-35",
-          "note": "Small! \u2014 The first rule of functions"
+          "note": "Small! — The first rule of functions"
         }
       ],
       "links": [
@@ -807,7 +807,7 @@
       "category": "principle",
       "definition": "Within a single function, every statement should operate at a consistent level of abstraction. High-level function calls should not be interleaved with low-level implementation details.",
       "when_to_use": "In every function. When writing functions, check that each line is at the same conceptual level.",
-      "when_not_to_use": "Rarely \u2014 debug/trace logging within a function is an acceptable slight violation.",
+      "when_not_to_use": "Rarely — debug/trace logging within a function is an acceptable slight violation.",
       "advantages": [
         "Makes code read like a story",
         "Prevents cognitive overload from context switching",
@@ -860,10 +860,10 @@
     "command-query-separation": {
       "id": "command-query-separation",
       "name": "Command Query Separation",
-      "description": "Functions should either do something (change state \u2014 command) or answer something (return data \u2014 query), but not both. A function that both sets a value and returns success creates ambiguity: is `if (set(\"x\", \"y\"))` asking a question or issuing a command?",
+      "description": "Functions should either do something (change state — command) or answer something (return data — query), but not both. A function that both sets a value and returns success creates ambiguity: is `if (set(\"x\", \"y\"))` asking a question or issuing a command?",
       "category": "principle",
       "definition": "A command changes the state of the system and returns nothing. A query returns information about the system's state without changing it. They should never be mixed in the same function.",
-      "when_to_use": "Always \u2014 separate your mutating operations from your queries.",
+      "when_to_use": "Always — separate your mutating operations from your queries.",
       "when_not_to_use": "Stack.pop() is a classic exception where it's acceptable (pragmatic). Also, systems with CQRS deliberately separate commands and queries at the architectural level.",
       "advantages": [
         "Eliminates ambiguity",
@@ -912,10 +912,10 @@
     "dry": {
       "id": "dry",
       "name": "Don't Repeat Yourself (DRY)",
-      "description": "Duplication is the root of all evil in software. Every piece of knowledge must have a single, unambiguous, authoritative representation in the system. Codd's database normal forms, OOP, structured programming, AOP \u2014 all are strategies for eliminating duplication.",
+      "description": "Duplication is the root of all evil in software. Every piece of knowledge must have a single, unambiguous, authoritative representation in the system. Codd's database normal forms, OOP, structured programming, AOP — all are strategies for eliminating duplication.",
       "category": "principle",
       "definition": "DRY states that information should not be duplicated. When a change requires modifying multiple places, duplication is the enemy. Duplication creates multiple opportunities for omission errors.",
-      "when_to_use": "Always \u2014 never duplicate knowledge.",
+      "when_to_use": "Always — never duplicate knowledge.",
       "when_not_to_use": "Some duplication in tests can be acceptable for readability. Duplication of similar-but-different-domain-concepts that evolve independently is not true duplication.",
       "advantages": [
         "Single place to change",
@@ -972,10 +972,10 @@
       "description": "Code or knowledge that appears in more than one place. Duplication bloats the code and requires multiple modifications when the algorithm or rule changes. It creates multiple opportunities for errors of omission. The same thing done over and over is a sign that an abstraction is missing.",
       "category": "anti-pattern",
       "definition": "The presence of the same logic, knowledge, or algorithm in multiple places. When one copy changes, the others often don't, leading to bugs. Duplication is the root cause of most code quality issues.",
-      "when_to_use": "Never \u2014 avoid duplication.",
+      "when_to_use": "Never — avoid duplication.",
       "when_not_to_use": "Tests may have intentional duplication to maintain readability and independence.",
       "advantages": [
-        "None \u2014 duplication has no technical advantages"
+        "None — duplication has no technical advantages"
       ],
       "disadvantages": [
         "Multiply maintenance effort",
@@ -1102,7 +1102,13 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "special-case-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Special Case restituisce un oggetto neutro invece di lanciare eccezioni o restituire null"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -1138,7 +1144,43 @@
           "note": "Detailed mechanical steps and pre/post conditions"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "strategy",
+          "relation": "IMPLEMENTED_BY",
+          "description": "strategy sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "state",
+          "relation": "IMPLEMENTED_BY",
+          "description": "state sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "template-method",
+          "relation": "IMPLEMENTED_BY",
+          "description": "template-method sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "observer",
+          "relation": "IMPLEMENTED_BY",
+          "description": "observer sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "mediator",
+          "relation": "IMPLEMENTED_BY",
+          "description": "mediator sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "chain-of-responsibility",
+          "relation": "IMPLEMENTED_BY",
+          "description": "chain-of-responsibility sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "command",
+          "relation": "IMPLEMENTED_BY",
+          "description": "command sostituisce logiche condizionali con polimorfismo"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -1152,9 +1194,9 @@
     "comments": {
       "id": "comments",
       "name": "Comments",
-      "description": "Comments are at best a necessary evil \u2014 they compensate for failure to express intent in code. Comments lie over time. Good: legal, informative, intent, TODO, amplification. Bad: mumbling, redundant, mandated, journal, noise, commented-out code.",
+      "description": "Comments are at best a necessary evil — they compensate for failure to express intent in code. Comments lie over time. Good: legal, informative, intent, TODO, amplification. Bad: mumbling, redundant, mandated, journal, noise, commented-out code.",
       "category": "principle",
-      "definition": "Comments are at best a necessary evil \u2014 they compensate for failure to express intent in code. Comments lie over time. Good: legal, informative, intent, TODO, amplification. Bad: mumbling, redundant, mandated, journal, noise, commented-out code.",
+      "definition": "Comments are at best a necessary evil — they compensate for failure to express intent in code. Comments lie over time. Good: legal, informative, intent, TODO, amplification. Bad: mumbling, redundant, mandated, journal, noise, commented-out code.",
       "when_to_use": "See detailed Markdown file.",
       "when_not_to_use": "See detailed Markdown file.",
       "advantages": [],
@@ -1232,7 +1274,13 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "data-transfer-object",
+          "relation": "RELATED_TO",
+          "description": "DTO rappresenta dati astratti senza logica, supportando il principio di Data Abstraction"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -1330,7 +1378,13 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "special-case-pattern",
+          "relation": "RELATED_TO",
+          "description": "Special Case è una strategia alternativa di gestione degli errori"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -1607,7 +1661,188 @@
           "note": "Architecture-level perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "adapter-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "adapter-pattern separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "bridge",
+          "relation": "IMPLEMENTED_BY",
+          "description": "bridge separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "decorator",
+          "relation": "IMPLEMENTED_BY",
+          "description": "decorator separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "proxy",
+          "relation": "IMPLEMENTED_BY",
+          "description": "proxy separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "facade",
+          "relation": "IMPLEMENTED_BY",
+          "description": "facade separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "composite",
+          "relation": "IMPLEMENTED_BY",
+          "description": "composite isola responsabilità specifiche in classi separate"
+        },
+        {
+          "target": "flyweight",
+          "relation": "IMPLEMENTED_BY",
+          "description": "flyweight isola responsabilità specifiche in classi separate"
+        },
+        {
+          "target": "iterator",
+          "relation": "IMPLEMENTED_BY",
+          "description": "iterator separa un aspetto specifico del comportamento in una classe dedicata"
+        },
+        {
+          "target": "visitor",
+          "relation": "IMPLEMENTED_BY",
+          "description": "visitor separa un aspetto specifico del comportamento in una classe dedicata"
+        },
+        {
+          "target": "interpreter",
+          "relation": "IMPLEMENTED_BY",
+          "description": "interpreter separa un aspetto specifico del comportamento in una classe dedicata"
+        },
+        {
+          "target": "memento",
+          "relation": "IMPLEMENTED_BY",
+          "description": "memento separa un aspetto specifico del comportamento in una classe dedicata"
+        },
+        {
+          "target": "repository",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Repository (DDD) isola la logica di accesso/creazione/query in classi dedicate"
+        },
+        {
+          "target": "factory",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Factory (DDD) isola la logica di accesso/creazione/query in classi dedicate"
+        },
+        {
+          "target": "specification",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Specification isola la logica di accesso/creazione/query in classi dedicate"
+        },
+        {
+          "target": "cqrs-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "cqrs-pattern separa nettamente read e write / eventi / transazioni distribuite"
+        },
+        {
+          "target": "event-sourcing",
+          "relation": "IMPLEMENTED_BY",
+          "description": "event-sourcing separa nettamente read e write / eventi / transazioni distribuite"
+        },
+        {
+          "target": "saga-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "saga-pattern separa nettamente read e write / eventi / transazioni distribuite"
+        },
+        {
+          "target": "circuit-breaker",
+          "relation": "IMPLEMENTED_BY",
+          "description": "circuit-breaker incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "service-discovery",
+          "relation": "IMPLEMENTED_BY",
+          "description": "service-discovery incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "api-gateway",
+          "relation": "IMPLEMENTED_BY",
+          "description": "api-gateway incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "strangler-fig",
+          "relation": "IMPLEMENTED_BY",
+          "description": "strangler-fig incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "dependency-injection",
+          "relation": "IMPLEMENTED_BY",
+          "description": "dependency-injection separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale"
+        },
+        {
+          "target": "service-layer",
+          "relation": "IMPLEMENTED_BY",
+          "description": "service-layer separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale"
+        },
+        {
+          "target": "unit-of-work",
+          "relation": "IMPLEMENTED_BY",
+          "description": "unit-of-work separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale"
+        },
+        {
+          "target": "active-record",
+          "relation": "IMPLEMENTED_BY",
+          "description": "active-record incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "IMPLEMENTED_BY",
+          "description": "data-mapper incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "identity-map",
+          "relation": "IMPLEMENTED_BY",
+          "description": "identity-map incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "lazy-load",
+          "relation": "IMPLEMENTED_BY",
+          "description": "lazy-load incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "IMPLEMENTED_BY",
+          "description": "row-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "table-data-gateway",
+          "relation": "IMPLEMENTED_BY",
+          "description": "table-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "data-transfer-object",
+          "relation": "IMPLEMENTED_BY",
+          "description": "DTO isola la responsabilità del trasferimento dati tra layer"
+        },
+        {
+          "target": "front-controller",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Front Controller centralizza il routing e la gestione delle richieste in un unico punto"
+        },
+        {
+          "target": "template-view",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Template View separa la logica di rendering dalla business logic"
+        },
+        {
+          "target": "remote-facade",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Remote Facade isola la logica di comunicazione remota dietro un'interfaccia coarse-grained"
+        },
+        {
+          "target": "optimistic-offline-lock",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Optimistic Offline Lock isola la strategia di rilevamento conflitti in una classe dedicata"
+        },
+        {
+          "target": "pessimistic-offline-lock",
+          "relation": "IMPLEMENTED_BY",
+          "description": "Pessimistic Offline Lock incapsula la logica di lock preventivo per gestire conflitti"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -1644,7 +1879,83 @@
           "note": "Architecture-level perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "abstract-factory",
+          "relation": "IMPLEMENTED_BY",
+          "description": "abstract-factory permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "factory-method",
+          "relation": "IMPLEMENTED_BY",
+          "description": "factory-method permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "factory-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "factory-pattern permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "builder",
+          "relation": "IMPLEMENTED_BY",
+          "description": "builder permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "prototype",
+          "relation": "IMPLEMENTED_BY",
+          "description": "prototype permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "singleton",
+          "relation": "IMPLEMENTED_BY",
+          "description": "singleton permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "adapter-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "adapter-pattern permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "bridge",
+          "relation": "IMPLEMENTED_BY",
+          "description": "bridge permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "decorator",
+          "relation": "IMPLEMENTED_BY",
+          "description": "decorator permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "proxy",
+          "relation": "IMPLEMENTED_BY",
+          "description": "proxy permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "facade",
+          "relation": "IMPLEMENTED_BY",
+          "description": "facade permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "state",
+          "relation": "IMPLEMENTED_BY",
+          "description": "state incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        },
+        {
+          "target": "observer",
+          "relation": "IMPLEMENTED_BY",
+          "description": "observer incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        },
+        {
+          "target": "mediator",
+          "relation": "IMPLEMENTED_BY",
+          "description": "mediator incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        },
+        {
+          "target": "command",
+          "relation": "IMPLEMENTED_BY",
+          "description": "command incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -1681,7 +1992,68 @@
           "note": "Architecture-level perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "abstract-factory",
+          "relation": "IMPLEMENTED_BY",
+          "description": "abstract-factory incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "factory-method",
+          "relation": "IMPLEMENTED_BY",
+          "description": "factory-method incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "factory-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "factory-pattern incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "builder",
+          "relation": "IMPLEMENTED_BY",
+          "description": "builder incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "prototype",
+          "relation": "IMPLEMENTED_BY",
+          "description": "prototype incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "singleton",
+          "relation": "IMPLEMENTED_BY",
+          "description": "singleton incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "dependency-injection",
+          "relation": "IMPLEMENTED_BY",
+          "description": "dependency-injection inietta dipendenze come astrazioni, invertendo il flusso di controllo"
+        },
+        {
+          "target": "service-layer",
+          "relation": "IMPLEMENTED_BY",
+          "description": "service-layer inietta dipendenze come astrazioni, invertendo il flusso di controllo"
+        },
+        {
+          "target": "unit-of-work",
+          "relation": "IMPLEMENTED_BY",
+          "description": "unit-of-work inietta dipendenze come astrazioni, invertendo il flusso di controllo"
+        },
+        {
+          "target": "humble-object-pattern",
+          "relation": "IMPLEMENTED_BY",
+          "description": "humble-object-pattern separa comportamento testabile da dettagli infrastrutturali, applicando DIP"
+        },
+        {
+          "target": "presenter-view",
+          "relation": "IMPLEMENTED_BY",
+          "description": "presenter-view separa comportamento testabile da dettagli infrastrutturali, applicando DIP"
+        },
+        {
+          "target": "database-gateway",
+          "relation": "IMPLEMENTED_BY",
+          "description": "database-gateway separa comportamento testabile da dettagli infrastrutturali, applicando DIP"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -1695,9 +2067,9 @@
     "cohesion": {
       "id": "cohesion",
       "name": "Cohesion",
-      "description": "Classes should have high cohesion \u2014 small number of instance variables, each method manipulates one or more. When cohesion breaks, split the class. Maintaining cohesion results in many small classes.",
+      "description": "Classes should have high cohesion — small number of instance variables, each method manipulates one or more. When cohesion breaks, split the class. Maintaining cohesion results in many small classes.",
       "category": "principle",
-      "definition": "Classes should have high cohesion \u2014 small number of instance variables, each method manipulates one or more. When cohesion breaks, split the class. Maintaining cohesion results in many small classes.",
+      "definition": "Classes should have high cohesion — small number of instance variables, each method manipulates one or more. When cohesion breaks, split the class. Maintaining cohesion results in many small classes.",
       "when_to_use": "See detailed Markdown file.",
       "when_not_to_use": "See detailed Markdown file.",
       "advantages": [],
@@ -1759,7 +2131,18 @@
           "note": "Enterprise perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "dependency-injection inietta dipendenze come astrazioni, invertendo il flusso di controllo"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "dependency-injection separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2031,7 +2414,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "factory-pattern incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "factory-pattern permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "factory-method",
+          "relation": "RELATED_TO",
+          "description": "Factory Method è una specializzazione del Factory Pattern"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2069,7 +2468,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "adapter-pattern separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "adapter-pattern permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "bridge",
+          "relation": "RELATED_TO",
+          "description": "Adapter e Bridge sono entrambi pattern strutturali che disaccoppiano interfacce"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2101,7 +2516,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "exceptions-over-error-codes",
+          "relation": "IMPLEMENTS",
+          "description": "Special Case restituisce un oggetto neutro invece di lanciare eccezioni o restituire null"
+        },
+        {
+          "target": "error-handling",
+          "relation": "RELATED_TO",
+          "description": "Special Case è una strategia alternativa di gestione degli errori"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2188,9 +2614,9 @@
     "rename-variable": {
       "id": "rename-variable",
       "name": "Rename Variable",
-      "description": "Change names to reveal intent. Don't be afraid to rename \u2014 modern IDEs make it trivial. Names should evolve as understanding deepens.",
+      "description": "Change names to reveal intent. Don't be afraid to rename — modern IDEs make it trivial. Names should evolve as understanding deepens.",
       "category": "refactoring",
-      "definition": "Change names to reveal intent. Don't be afraid to rename \u2014 modern IDEs make it trivial. Names should evolve as understanding deepens.",
+      "definition": "Change names to reveal intent. Don't be afraid to rename — modern IDEs make it trivial. Names should evolve as understanding deepens.",
       "when_to_use": "See detailed Markdown file.",
       "when_not_to_use": "See detailed Markdown file.",
       "advantages": [],
@@ -2243,7 +2669,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "optimistic-offline-lock",
+          "relation": "RELATED_TO",
+          "description": "Optimistic Offline Lock gestisce la concorrenza senza bloccare risorse tra le transazioni"
+        },
+        {
+          "target": "pessimistic-offline-lock",
+          "relation": "RELATED_TO",
+          "description": "Pessimistic Offline Lock previene conflitti di concorrenza bloccando le risorse"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2510,9 +2947,9 @@
     "database-details": {
       "id": "database-details",
       "name": "Database Is a Detail",
-      "description": "Database is a detail \u2014 just a mechanism for storing data. Business rules should not know about it. Data models that look like DB schemas are an architectural error. Ch.30",
+      "description": "Database is a detail — just a mechanism for storing data. Business rules should not know about it. Data models that look like DB schemas are an architectural error. Ch.30",
       "category": "architecture",
-      "definition": "Database is a detail \u2014 just a mechanism for storing data. Business rules should not know about it. Data models that look like DB schemas are an architectural error. Ch.30",
+      "definition": "Database is a detail — just a mechanism for storing data. Business rules should not know about it. Data models that look like DB schemas are an architectural error. Ch.30",
       "when_to_use": "See detailed Markdown file.",
       "when_not_to_use": "See detailed Markdown file.",
       "advantages": [],
@@ -2541,9 +2978,9 @@
     "web-details": {
       "id": "web-details",
       "name": "Web Is a Detail",
-      "description": "The Web is an IO device \u2014 a delivery mechanism. Web should be treated as a detail behind boundaries. Business rules should not know about HTTP, HTML, or JS. Ch.31",
+      "description": "The Web is an IO device — a delivery mechanism. Web should be treated as a detail behind boundaries. Business rules should not know about HTTP, HTML, or JS. Ch.31",
       "category": "architecture",
-      "definition": "The Web is an IO device \u2014 a delivery mechanism. Web should be treated as a detail behind boundaries. Business rules should not know about HTTP, HTML, or JS. Ch.31",
+      "definition": "The Web is an IO device — a delivery mechanism. Web should be treated as a detail behind boundaries. Business rules should not know about HTTP, HTML, or JS. Ch.31",
       "when_to_use": "See detailed Markdown file.",
       "when_not_to_use": "See detailed Markdown file.",
       "advantages": [],
@@ -2590,7 +3027,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "humble-object-pattern separa comportamento testabile da dettagli infrastrutturali, applicando DIP"
+        },
+        {
+          "target": "presenter-view",
+          "relation": "RELATED_TO",
+          "description": "Presenter-View applica l'Humble Object Pattern al UI layer"
+        },
+        {
+          "target": "database-gateway",
+          "relation": "RELATED_TO",
+          "description": "Database Gateway applica l'Humble Object Pattern al data layer"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2621,7 +3074,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "presenter-view separa comportamento testabile da dettagli infrastrutturali, applicando DIP"
+        },
+        {
+          "target": "humble-object-pattern",
+          "relation": "RELATED_TO",
+          "description": "Presenter-View applica l'Humble Object Pattern al UI layer"
+        },
+        {
+          "target": "template-view",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Template View accoppia vista al modello; Presenter-View disaccoppia con un intermediario"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2657,7 +3126,18 @@
           "note": "DDD perspective on the concept"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "database-gateway separa comportamento testabile da dettagli infrastrutturali, applicando DIP"
+        },
+        {
+          "target": "humble-object-pattern",
+          "relation": "RELATED_TO",
+          "description": "Database Gateway applica l'Humble Object Pattern al data layer"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2813,7 +3293,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "event-sourcing separa nettamente read e write / eventi / transazioni distribuite"
+        },
+        {
+          "target": "microservice-architecture",
+          "relation": "RELATED_TO",
+          "description": "event-sourcing è un pattern comune nelle architetture a microservizi"
+        },
+        {
+          "target": "saga-pattern",
+          "relation": "RELATED_TO",
+          "description": "Saga può usare eventi per coordinare transazioni distribuite"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -2950,9 +3446,9 @@
     "test-boundary": {
       "id": "test-boundary",
       "name": "Test Boundary",
-      "description": "Tests are system components \u2014 part of architecture. Tests follow Dependency Rule: depend on system code, but system should be designed for testability. Testing API isolates tests from volatile things. Ch.28",
+      "description": "Tests are system components — part of architecture. Tests follow Dependency Rule: depend on system code, but system should be designed for testability. Testing API isolates tests from volatile things. Ch.28",
       "category": "testing",
-      "definition": "Tests are system components \u2014 part of architecture. Tests follow Dependency Rule: depend on system code, but system should be designed for testability. Testing API isolates tests from volatile things. Ch.28",
+      "definition": "Tests are system components — part of architecture. Tests follow Dependency Rule: depend on system code, but system should be designed for testability. Testing API isolates tests from volatile things. Ch.28",
       "when_to_use": "See detailed Markdown file.",
       "when_not_to_use": "See detailed Markdown file.",
       "advantages": [],
@@ -2981,9 +3477,9 @@
     "refactoring": {
       "id": "refactoring",
       "name": "Refactoring",
-      "description": "The process of changing a software system in such a way that it does not alter the external behavior of the code yet improves its internal structure. A disciplined way to clean up code that minimizes bugs. Each step is simple \u2014 move a field, extract a method \u2014 but cumulative effect radically improves design. Opposite of software decay. Ch.1-2",
+      "description": "The process of changing a software system in such a way that it does not alter the external behavior of the code yet improves its internal structure. A disciplined way to clean up code that minimizes bugs. Each step is simple — move a field, extract a method — but cumulative effect radically improves design. Opposite of software decay. Ch.1-2",
       "category": "refactoring",
-      "definition": "The process of changing a software system in such a way that it does not alter the external behavior of the code yet improves its internal structure. A disciplined way to clean up code that minimizes bugs. Each step is simple \u2014 move a field, extract a method \u2014 but cumulative effect radically improves design. Opposite of software decay. Ch.1-2",
+      "definition": "The process of changing a software system in such a way that it does not alter the external behavior of the code yet improves its internal structure. A disciplined way to clean up code that minimizes bugs. Each step is simple — move a field, extract a method — but cumulative effect radically improves design. Opposite of software decay. Ch.1-2",
       "when_to_use": "See Markdown file.",
       "when_not_to_use": "See Markdown file.",
       "advantages": [],
@@ -3115,9 +3611,9 @@
     "self-testing-code": {
       "id": "self-testing-code",
       "name": "Self-Testing Code",
-      "description": "Every class should contain its own tests. The essential precondition for refactoring is solid tests. Tests should be fully automatic and self-checking. Run tests frequently \u2014 after every compile. A suite of tests is a powerful bug detector that dramatically reduces debugging time. Ch.4",
+      "description": "Every class should contain its own tests. The essential precondition for refactoring is solid tests. Tests should be fully automatic and self-checking. Run tests frequently — after every compile. A suite of tests is a powerful bug detector that dramatically reduces debugging time. Ch.4",
       "category": "testing",
-      "definition": "Every class should contain its own tests. The essential precondition for refactoring is solid tests. Tests should be fully automatic and self-checking. Run tests frequently \u2014 after every compile. A suite of tests is a powerful bug detector that dramatically reduces debugging time. Ch.4",
+      "definition": "Every class should contain its own tests. The essential precondition for refactoring is solid tests. Tests should be fully automatic and self-checking. Run tests frequently — after every compile. A suite of tests is a powerful bug detector that dramatically reduces debugging time. Ch.4",
       "when_to_use": "See Markdown file.",
       "when_not_to_use": "See Markdown file.",
       "advantages": [],
@@ -3157,9 +3653,9 @@
     "technical-debt": {
       "id": "technical-debt",
       "name": "Technical Debt",
-      "description": "Unfinished refactoring is like going into debt. Most companies need some debt to function, but debt requires interest payments \u2014 extra cost of maintenance and extension. If payments become too great, the system is overwhelmed. Refactoring pays down technical debt. Ch.2",
+      "description": "Unfinished refactoring is like going into debt. Most companies need some debt to function, but debt requires interest payments — extra cost of maintenance and extension. If payments become too great, the system is overwhelmed. Refactoring pays down technical debt. Ch.2",
       "category": "concept",
-      "definition": "Unfinished refactoring is like going into debt. Most companies need some debt to function, but debt requires interest payments \u2014 extra cost of maintenance and extension. If payments become too great, the system is overwhelmed. Refactoring pays down technical debt. Ch.2",
+      "definition": "Unfinished refactoring is like going into debt. Most companies need some debt to function, but debt requires interest payments — extra cost of maintenance and extension. If payments become too great, the system is overwhelmed. Refactoring pays down technical debt. Ch.2",
       "when_to_use": "See Markdown file.",
       "when_not_to_use": "See Markdown file.",
       "advantages": [],
@@ -3281,9 +3777,9 @@
     "move-method": {
       "id": "move-method",
       "name": "Move Method",
-      "description": "Move a method to the class where it is most used. The method uses more features of another class than its own \u2014 move it there. Ch.7",
+      "description": "Move a method to the class where it is most used. The method uses more features of another class than its own — move it there. Ch.7",
       "category": "refactoring",
-      "definition": "Move a method to the class where it is most used. The method uses more features of another class than its own \u2014 move it there. Ch.7",
+      "definition": "Move a method to the class where it is most used. The method uses more features of another class than its own — move it there. Ch.7",
       "when_to_use": "See Markdown file.",
       "when_not_to_use": "See Markdown file.",
       "advantages": [],
@@ -3956,7 +4452,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Factory (DDD) isola la logica di accesso/creazione/query in classi dedicate"
+        },
+        {
+          "target": "domain-model",
+          "relation": "SUPPORTS",
+          "description": "Factory (DDD) lavora con il Domain Model per mantenere il dominio isolato"
+        },
+        {
+          "target": "abstract-factory",
+          "relation": "RELATED_TO",
+          "description": "Factory (DDD) è concettualmente simile ad Abstract Factory"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -3992,7 +4504,33 @@
           "note": "Enterprise perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Repository (DDD) isola la logica di accesso/creazione/query in classi dedicate"
+        },
+        {
+          "target": "domain-model",
+          "relation": "SUPPORTS",
+          "description": "Repository (DDD) lavora con il Domain Model per mantenere il dominio isolato"
+        },
+        {
+          "target": "unit-of-work",
+          "relation": "RELATED_TO",
+          "description": "Unit of Work coordina le operazioni su più Repository"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "RELATED_TO",
+          "description": "Repository usa spesso Data Mapper per mappare oggetti"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "repository è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4028,7 +4566,18 @@
           "note": "Enterprise perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Specification isola la logica di accesso/creazione/query in classi dedicate"
+        },
+        {
+          "target": "domain-model",
+          "relation": "SUPPORTS",
+          "description": "Specification lavora con il Domain Model per mantenere il dominio isolato"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4524,7 +5073,33 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "abstract-factory incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "abstract-factory permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "factory-method",
+          "relation": "RELATED_TO",
+          "description": "Abstract Factory usa spesso Factory Method per creare i prodotti"
+        },
+        {
+          "target": "singleton",
+          "relation": "RELATED_TO",
+          "description": "Abstract Factory è spesso implementato come Singleton"
+        },
+        {
+          "target": "factory",
+          "relation": "RELATED_TO",
+          "description": "Factory (DDD) è concettualmente simile ad Abstract Factory"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4555,7 +5130,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "builder incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "builder permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "composite",
+          "relation": "RELATED_TO",
+          "description": "Builder costruisce strutture complesse come Composite"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4586,7 +5177,28 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "factory-method incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "factory-method permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "abstract-factory",
+          "relation": "RELATED_TO",
+          "description": "Abstract Factory usa spesso Factory Method per creare i prodotti"
+        },
+        {
+          "target": "factory-pattern",
+          "relation": "RELATED_TO",
+          "description": "Factory Method è una specializzazione del Factory Pattern"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4617,7 +5229,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "prototype incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "prototype permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4653,7 +5276,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "singleton incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "singleton permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente"
+        },
+        {
+          "target": "abstract-factory",
+          "relation": "RELATED_TO",
+          "description": "Abstract Factory è spesso implementato come Singleton"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4689,7 +5328,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "bridge separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "bridge permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "adapter-pattern",
+          "relation": "RELATED_TO",
+          "description": "Adapter e Bridge sono entrambi pattern strutturali che disaccoppiano interfacce"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4725,7 +5380,28 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "composite isola responsabilità specifiche in classi separate"
+        },
+        {
+          "target": "builder",
+          "relation": "RELATED_TO",
+          "description": "Builder costruisce strutture complesse come Composite"
+        },
+        {
+          "target": "iterator",
+          "relation": "RELATED_TO",
+          "description": "Iterator è spesso usato per attraversare strutture Composite"
+        },
+        {
+          "target": "visitor",
+          "relation": "RELATED_TO",
+          "description": "Visitor opera su strutture Composite per aggiungere operazioni"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4761,7 +5437,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "decorator separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "decorator permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "proxy",
+          "relation": "RELATED_TO",
+          "description": "Decorator e Proxy hanno struttura simile ma intenti diversi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4797,7 +5489,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "facade separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "facade permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "remote-facade",
+          "relation": "RELATED_TO",
+          "description": "Remote Facade estende Facade per oggetti remoti, riducendo le chiamate di rete"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4828,7 +5536,13 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "flyweight isola responsabilità specifiche in classi separate"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4864,7 +5578,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "proxy separa le responsabilità in classi distinte con interfacce chiare"
+        },
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "proxy permette di aggiungere comportamenti senza modificare il codice cliente"
+        },
+        {
+          "target": "decorator",
+          "relation": "RELATED_TO",
+          "description": "Decorator e Proxy hanno struttura simile ma intenti diversi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4895,7 +5625,13 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "switch-polymorphism",
+          "relation": "IMPLEMENTS",
+          "description": "chain-of-responsibility sostituisce logiche condizionali con polimorfismo"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4931,7 +5667,28 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "command incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        },
+        {
+          "target": "switch-polymorphism",
+          "relation": "IMPLEMENTS",
+          "description": "command sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "memento",
+          "relation": "RELATED_TO",
+          "description": "Command può usare Memento per implementare undo"
+        },
+        {
+          "target": "front-controller",
+          "relation": "RELATED_TO",
+          "description": "Front Controller può usare il pattern Command per incapsulare le azioni delle richieste"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4962,7 +5719,13 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "interpreter separa un aspetto specifico del comportamento in una classe dedicata"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -4998,7 +5761,18 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "iterator separa un aspetto specifico del comportamento in una classe dedicata"
+        },
+        {
+          "target": "composite",
+          "relation": "RELATED_TO",
+          "description": "Iterator è spesso usato per attraversare strutture Composite"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5011,9 +5785,9 @@
     "mediator": {
       "id": "mediator",
       "name": "Mediator",
-      "description": "Define object encapsulating how set of objects interact. Promotes loose coupling \u2014 objects dont refer to each other explicitly. Colleague classes communicate through Mediator.",
+      "description": "Define object encapsulating how set of objects interact. Promotes loose coupling — objects dont refer to each other explicitly. Colleague classes communicate through Mediator.",
       "category": "pattern",
-      "definition": "Define object encapsulating how set of objects interact. Promotes loose coupling \u2014 objects dont refer to each other explicitly. Colleague classes communicate through Mediator.",
+      "definition": "Define object encapsulating how set of objects interact. Promotes loose coupling — objects dont refer to each other explicitly. Colleague classes communicate through Mediator.",
       "when_to_use": "See .md file.",
       "when_not_to_use": "See .md file.",
       "advantages": [],
@@ -5029,7 +5803,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "mediator incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        },
+        {
+          "target": "switch-polymorphism",
+          "relation": "IMPLEMENTS",
+          "description": "mediator sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "observer",
+          "relation": "RELATED_TO",
+          "description": "Mediator può usare Observer per notificare i Colleague"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5060,7 +5850,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "memento separa un aspetto specifico del comportamento in una classe dedicata"
+        },
+        {
+          "target": "command",
+          "relation": "RELATED_TO",
+          "description": "Command può usare Memento per implementare undo"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5096,7 +5897,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "observer incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        },
+        {
+          "target": "switch-polymorphism",
+          "relation": "IMPLEMENTS",
+          "description": "observer sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "mediator",
+          "relation": "RELATED_TO",
+          "description": "Mediator può usare Observer per notificare i Colleague"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5132,7 +5949,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "open-closed-principle",
+          "relation": "IMPLEMENTS",
+          "description": "state incapsula comportamenti variabili, permettendo estensioni senza modifiche"
+        },
+        {
+          "target": "switch-polymorphism",
+          "relation": "IMPLEMENTS",
+          "description": "state sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "strategy",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Strategy cambia algoritmo dall'esterno, State cambia comportamento in base allo stato interno"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5168,7 +6001,23 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "switch-polymorphism",
+          "relation": "IMPLEMENTS",
+          "description": "strategy sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "state",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Strategy cambia algoritmo dall'esterno, State cambia comportamento in base allo stato interno"
+        },
+        {
+          "target": "template-method",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Template Method usa ereditarietà, Strategy usa composizione per variare il comportamento"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5204,7 +6053,18 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "switch-polymorphism",
+          "relation": "IMPLEMENTS",
+          "description": "template-method sostituisce logiche condizionali con polimorfismo"
+        },
+        {
+          "target": "strategy",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Template Method usa ereditarietà, Strategy usa composizione per variare il comportamento"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5240,7 +6100,18 @@
           "note": "Definitive catalog reference"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "visitor separa un aspetto specifico del comportamento in una classe dedicata"
+        },
+        {
+          "target": "composite",
+          "relation": "RELATED_TO",
+          "description": "Visitor opera su strutture Composite per aggiungere operazioni"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -5253,9 +6124,9 @@
     "gof-principles": {
       "id": "gof-principles",
       "name": "GoF Design Principles",
-      "description": "Program to an interface, not an implementation. Favor object composition over class inheritance. Consider what should be variable in your design \u2014 encapsulate the concept that varies. These principles underpin all 23 patterns.",
+      "description": "Program to an interface, not an implementation. Favor object composition over class inheritance. Consider what should be variable in your design — encapsulate the concept that varies. These principles underpin all 23 patterns.",
       "category": "principle",
-      "definition": "Program to an interface, not an implementation. Favor object composition over class inheritance. Consider what should be variable in your design \u2014 encapsulate the concept that varies. These principles underpin all 23 patterns.",
+      "definition": "Program to an interface, not an implementation. Favor object composition over class inheritance. Consider what should be variable in your design — encapsulate the concept that varies. These principles underpin all 23 patterns.",
       "when_to_use": "See .md file.",
       "when_not_to_use": "See .md file.",
       "advantages": [],
@@ -5284,9 +6155,9 @@
     "legacy-code": {
       "id": "legacy-code",
       "name": "Working with Legacy Code",
-      "description": "Legacy code is code without tests. The key insight: to change code safely, you need tests in place first. Legacy Code Change Algorithm: identify change points \u2192 find test points \u2192 break dependencies \u2192 write characterization tests \u2192 make changes \u2192 refactor.",
+      "description": "Legacy code is code without tests. The key insight: to change code safely, you need tests in place first. Legacy Code Change Algorithm: identify change points → find test points → break dependencies → write characterization tests → make changes → refactor.",
       "category": "refactoring",
-      "definition": "Legacy code is code without tests. The key insight: to change code safely, you need tests in place first. Legacy Code Change Algorithm: identify change points \u2192 find test points \u2192 break dependencies \u2192 write characterization tests \u2192 make changes \u2192 refactor.",
+      "definition": "Legacy code is code without tests. The key insight: to change code safely, you need tests in place first. Legacy Code Change Algorithm: identify change points → find test points → break dependencies → write characterization tests → make changes → refactor.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -5667,9 +6538,9 @@
     "sensing-separation": {
       "id": "sensing-separation",
       "name": "Sensing and Separation",
-      "description": "Two reasons to break dependencies: Sensing (get observations out of code \u2014 detect effects through return values, state changes, or mock objects) and Separation (get pieces of code into test harness by breaking compile/link dependencies). Faking collaborators: Fake objects, Mock objects.",
+      "description": "Two reasons to break dependencies: Sensing (get observations out of code — detect effects through return values, state changes, or mock objects) and Separation (get pieces of code into test harness by breaking compile/link dependencies). Faking collaborators: Fake objects, Mock objects.",
       "category": "refactoring",
-      "definition": "Two reasons to break dependencies: Sensing (get observations out of code \u2014 detect effects through return values, state changes, or mock objects) and Separation (get pieces of code into test harness by breaking compile/link dependencies). Faking collaborators: Fake objects, Mock objects.",
+      "definition": "Two reasons to break dependencies: Sensing (get observations out of code — detect effects through return values, state changes, or mock objects) and Separation (get pieces of code into test harness by breaking compile/link dependencies). Faking collaborators: Fake objects, Mock objects.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -5791,9 +6662,9 @@
     "mock-object": {
       "id": "mock-object",
       "name": "Mock Object",
-      "description": "Expects specific method calls with specific arguments. Fails test if wrong call made. Behavior Verification. Configured in setup phase. Self-validating \u2014 verifies expectations during teardown. Example: mockEmailService.expectSend(to,subject). Ch.11",
+      "description": "Expects specific method calls with specific arguments. Fails test if wrong call made. Behavior Verification. Configured in setup phase. Self-validating — verifies expectations during teardown. Example: mockEmailService.expectSend(to,subject). Ch.11",
       "category": "testing",
-      "definition": "Expects specific method calls with specific arguments. Fails test if wrong call made. Behavior Verification. Configured in setup phase. Self-validating \u2014 verifies expectations during teardown. Example: mockEmailService.expectSend(to,subject). Ch.11",
+      "definition": "Expects specific method calls with specific arguments. Fails test if wrong call made. Behavior Verification. Configured in setup phase. Self-validating — verifies expectations during teardown. Example: mockEmailService.expectSend(to,subject). Ch.11",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -6411,9 +7282,9 @@
     "programming-by-coincidence": {
       "id": "programming-by-coincidence",
       "name": "Programming by Coincidence",
-      "description": "Code \"works\" but you dont know WHY. You got lucky. Trial and error programming. Symptoms: \"I changed X and Y broke but I dont know why.\" Solution: understand the code deeply. Dont rely on accidents. \"Dont program by coincidence \u2014 program deliberately.\"",
+      "description": "Code \"works\" but you dont know WHY. You got lucky. Trial and error programming. Symptoms: \"I changed X and Y broke but I dont know why.\" Solution: understand the code deeply. Dont rely on accidents. \"Dont program by coincidence — program deliberately.\"",
       "category": "anti-pattern",
-      "definition": "Code \"works\" but you dont know WHY. You got lucky. Trial and error programming. Symptoms: \"I changed X and Y broke but I dont know why.\" Solution: understand the code deeply. Dont rely on accidents. \"Dont program by coincidence \u2014 program deliberately.\"",
+      "definition": "Code \"works\" but you dont know WHY. You got lucky. Trial and error programming. Symptoms: \"I changed X and Y broke but I dont know why.\" Solution: understand the code deeply. Dont rely on accidents. \"Dont program by coincidence — program deliberately.\"",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -6473,9 +7344,9 @@
     "software-entropy": {
       "id": "software-entropy",
       "name": "Software Entropy (Broken Windows)",
-      "description": "Disorder increases over time if not fought. One broken window (bad code, hack, quick fix) signals nobody cares \u2192 more broken windows \u2192 system decays. Fight entropy: fix broken windows immediately. Dont leave messes.",
+      "description": "Disorder increases over time if not fought. One broken window (bad code, hack, quick fix) signals nobody cares → more broken windows → system decays. Fight entropy: fix broken windows immediately. Dont leave messes.",
       "category": "principle",
-      "definition": "Disorder increases over time if not fought. One broken window (bad code, hack, quick fix) signals nobody cares \u2192 more broken windows \u2192 system decays. Fight entropy: fix broken windows immediately. Dont leave messes.",
+      "definition": "Disorder increases over time if not fought. One broken window (bad code, hack, quick fix) signals nobody cares → more broken windows → system decays. Fight entropy: fix broken windows immediately. Dont leave messes.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -6504,9 +7375,9 @@
     "good-enough-software": {
       "id": "good-enough-software",
       "name": "Good-Enough Software",
-      "description": "Know when to stop. Perfect is enemy of good. Involve users to define \"good enough\". Quality is a process, not a product. Trade-offs: better UI might not matter if nobody uses it. Scope, time, quality \u2014 pick two.",
+      "description": "Know when to stop. Perfect is enemy of good. Involve users to define \"good enough\". Quality is a process, not a product. Trade-offs: better UI might not matter if nobody uses it. Scope, time, quality — pick two.",
       "category": "principle",
-      "definition": "Know when to stop. Perfect is enemy of good. Involve users to define \"good enough\". Quality is a process, not a product. Trade-offs: better UI might not matter if nobody uses it. Scope, time, quality \u2014 pick two.",
+      "definition": "Know when to stop. Perfect is enemy of good. Involve users to define \"good enough\". Quality is a process, not a product. Trade-offs: better UI might not matter if nobody uses it. Scope, time, quality — pick two.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -6535,9 +7406,9 @@
     "stone-soup": {
       "id": "stone-soup",
       "name": "Stone Soup",
-      "description": "Start with something small but intriguing. Show progress. People join in and contribute. Be the catalyst: \"Look what we COULD have if we added X.\" Dont ask permission \u2014 show value first, then ask for resources.",
+      "description": "Start with something small but intriguing. Show progress. People join in and contribute. Be the catalyst: \"Look what we COULD have if we added X.\" Dont ask permission — show value first, then ask for resources.",
       "category": "methodology",
-      "definition": "Start with something small but intriguing. Show progress. People join in and contribute. Be the catalyst: \"Look what we COULD have if we added X.\" Dont ask permission \u2014 show value first, then ask for resources.",
+      "definition": "Start with something small but intriguing. Show progress. People join in and contribute. Be the catalyst: \"Look what we COULD have if we added X.\" Dont ask permission — show value first, then ask for resources.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -6731,9 +7602,9 @@
     "transaction-script": {
       "id": "transaction-script",
       "name": "Transaction Script",
-      "description": "Organize business logic by procedures where each procedure handles a single request from presentation. Simple, direct. Input \u2192 processing \u2192 output. Like a script for a use case. Best for simple business logic. Gets unwieldy with complex logic. Revenue Recognition example.",
+      "description": "Organize business logic by procedures where each procedure handles a single request from presentation. Simple, direct. Input → processing → output. Like a script for a use case. Best for simple business logic. Gets unwieldy with complex logic. Revenue Recognition example.",
       "category": "pattern",
-      "definition": "Organize business logic by procedures where each procedure handles a single request from presentation. Simple, direct. Input \u2192 processing \u2192 output. Like a script for a use case. Best for simple business logic. Gets unwieldy with complex logic. Revenue Recognition example.",
+      "definition": "Organize business logic by procedures where each procedure handles a single request from presentation. Simple, direct. Input → processing → output. Like a script for a use case. Best for simple business logic. Gets unwieldy with complex logic. Revenue Recognition example.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -6749,7 +7620,28 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "domain-model",
+          "relation": "ALTERNATIVE_TO",
+          "description": "domain-model e transaction-script sono pattern architetturali alternativi per la business logic"
+        },
+        {
+          "target": "table-module",
+          "relation": "ALTERNATIVE_TO",
+          "description": "transaction-script e table-module sono pattern architetturali alternativi per la business logic"
+        },
+        {
+          "target": "service-layer",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Service Layer con Domain Model vs Transaction Script: due approcci alla business logic"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "transaction-script è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -6780,7 +7672,48 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "repository",
+          "relation": "SUPPORTED_BY",
+          "description": "Repository (DDD) lavora con il Domain Model per mantenere il dominio isolato"
+        },
+        {
+          "target": "factory",
+          "relation": "SUPPORTED_BY",
+          "description": "Factory (DDD) lavora con il Domain Model per mantenere il dominio isolato"
+        },
+        {
+          "target": "specification",
+          "relation": "SUPPORTED_BY",
+          "description": "Specification lavora con il Domain Model per mantenere il dominio isolato"
+        },
+        {
+          "target": "transaction-script",
+          "relation": "ALTERNATIVE_TO",
+          "description": "domain-model e transaction-script sono pattern architetturali alternativi per la business logic"
+        },
+        {
+          "target": "table-module",
+          "relation": "ALTERNATIVE_TO",
+          "description": "domain-model e table-module sono pattern architetturali alternativi per la business logic"
+        },
+        {
+          "target": "active-record",
+          "relation": "RELATED_TO",
+          "description": "Active Record accoppia il modello al database, a differenza di Data Mapper"
+        },
+        {
+          "target": "service-layer",
+          "relation": "SUPPORTED_BY",
+          "description": "Service Layer definisce il confine dell'applicazione sopra il Domain Model"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "domain-model è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -6811,7 +7744,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "domain-model",
+          "relation": "ALTERNATIVE_TO",
+          "description": "domain-model e table-module sono pattern architetturali alternativi per la business logic"
+        },
+        {
+          "target": "transaction-script",
+          "relation": "ALTERNATIVE_TO",
+          "description": "transaction-script e table-module sono pattern architetturali alternativi per la business logic"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "table-module è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -6842,7 +7791,33 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "service-layer inietta dipendenze come astrazioni, invertendo il flusso di controllo"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "service-layer separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale"
+        },
+        {
+          "target": "domain-model",
+          "relation": "SUPPORTS",
+          "description": "Service Layer definisce il confine dell'applicazione sopra il Domain Model"
+        },
+        {
+          "target": "transaction-script",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Service Layer con Domain Model vs Transaction Script: due approcci alla business logic"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "service-layer è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -6873,7 +7848,38 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "active-record",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "identity-map",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "lazy-load",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "table-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -6904,7 +7910,48 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "active-record",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "identity-map",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "lazy-load",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "row-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "table-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "active-record",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Row Data Gateway è solo accesso dati; Active Record aggiunge logica di dominio alla stessa classe"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Row Data Gateway mappa una riga alla volta; Data Mapper gestisce la mappatura completa dell'oggetto"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -6940,7 +7987,58 @@
           "note": "Enterprise perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "active-record incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "identity-map",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "lazy-load",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "table-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "domain-model",
+          "relation": "RELATED_TO",
+          "description": "Active Record accoppia il modello al database, a differenza di Data Mapper"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Active Record vs Data Mapper: due approcci opposti alla persistenza"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Row Data Gateway è solo accesso dati; Active Record aggiunge logica di dominio alla stessa classe"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "active-record è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -6976,7 +8074,58 @@
           "note": "Enterprise perspective"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "active-record",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "data-mapper incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "identity-map",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "lazy-load",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "table-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "repository",
+          "relation": "RELATED_TO",
+          "description": "Repository usa spesso Data Mapper per mappare oggetti"
+        },
+        {
+          "target": "active-record",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Active Record vs Data Mapper: due approcci opposti alla persistenza"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Row Data Gateway mappa una riga alla volta; Data Mapper gestisce la mappatura completa dell'oggetto"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "data-mapper è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7007,7 +8156,28 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "dependency-inversion-principle",
+          "relation": "IMPLEMENTS",
+          "description": "unit-of-work inietta dipendenze come astrazioni, invertendo il flusso di controllo"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "unit-of-work separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale"
+        },
+        {
+          "target": "repository",
+          "relation": "RELATED_TO",
+          "description": "Unit of Work coordina le operazioni su più Repository"
+        },
+        {
+          "target": "poeaa-base",
+          "relation": "COMPOSES",
+          "description": "unit-of-work è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7038,7 +8208,38 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "active-record",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "identity-map incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "lazy-load",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "table-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7069,7 +8270,38 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "active-record",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "data-mapper",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "identity-map",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "lazy-load incapsula la logica di persistenza in una classe con responsabilità unica"
+        },
+        {
+          "target": "row-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        },
+        {
+          "target": "table-data-gateway",
+          "relation": "RELATED_TO",
+          "description": "Entrambi sono pattern di accesso ai dati (PoEAA)"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7100,7 +8332,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "class-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Class Table Inheritance usa una tabella per classe; Single Table Inheritance usa una tabella unica"
+        },
+        {
+          "target": "concrete-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Concrete Table Inheritance usa tabelle separate per ogni classe concreta; Single Table Inheritance unifica tutto"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7131,7 +8374,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Class Table Inheritance usa una tabella per classe; Single Table Inheritance usa una tabella unica"
+        },
+        {
+          "target": "concrete-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Class Table Inheritance usa tabelle per ogni classe; Concrete Table Inheritance solo per classi concrete"
+        },
+        {
+          "target": "concrete-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Tre strategie ORM alternative per mappare gerarchie di classi a tabelle relazionali"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7162,7 +8421,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "class-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Class Table Inheritance usa tabelle per ogni classe; Concrete Table Inheritance solo per classi concrete"
+        },
+        {
+          "target": "single-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Concrete Table Inheritance usa tabelle separate per ogni classe concreta; Single Table Inheritance unifica tutto"
+        },
+        {
+          "target": "class-table-inheritance",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Tre strategie ORM alternative per mappare gerarchie di classi a tabelle relazionali"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7193,7 +8468,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Front Controller centralizza il routing e la gestione delle richieste in un unico punto"
+        },
+        {
+          "target": "command",
+          "relation": "RELATED_TO",
+          "description": "Front Controller può usare il pattern Command per incapsulare le azioni delle richieste"
+        },
+        {
+          "target": "page-controller",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Page Controller distribuisce il controllo su più pagine; Front Controller lo centralizza in un solo punto"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7206,9 +8497,9 @@
     "page-controller": {
       "id": "page-controller",
       "name": "Page Controller",
-      "description": "One controller per web page. Each page has own handler object. Simple mapping: URL \u2192 controller \u2192 view. Good for simple sites. Gets messy with common behavior across pages.",
+      "description": "One controller per web page. Each page has own handler object. Simple mapping: URL → controller → view. Good for simple sites. Gets messy with common behavior across pages.",
       "category": "pattern",
-      "definition": "One controller per web page. Each page has own handler object. Simple mapping: URL \u2192 controller \u2192 view. Good for simple sites. Gets messy with common behavior across pages.",
+      "definition": "One controller per web page. Each page has own handler object. Simple mapping: URL → controller → view. Good for simple sites. Gets messy with common behavior across pages.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -7224,7 +8515,13 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "front-controller",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Page Controller distribuisce il controllo su più pagine; Front Controller lo centralizza in un solo punto"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7255,7 +8552,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Template View separa la logica di rendering dalla business logic"
+        },
+        {
+          "target": "presenter-view",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Template View accoppia vista al modello; Presenter-View disaccoppia con un intermediario"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7286,7 +8594,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Remote Facade isola la logica di comunicazione remota dietro un'interfaccia coarse-grained"
+        },
+        {
+          "target": "facade",
+          "relation": "RELATED_TO",
+          "description": "Remote Facade estende Facade per oggetti remoti, riducendo le chiamate di rete"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7317,7 +8636,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "DTO isola la responsabilità del trasferimento dati tra layer"
+        },
+        {
+          "target": "data-abstraction",
+          "relation": "RELATED_TO",
+          "description": "DTO rappresenta dati astratti senza logica, supportando il principio di Data Abstraction"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7348,7 +8678,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Optimistic Offline Lock isola la strategia di rilevamento conflitti in una classe dedicata"
+        },
+        {
+          "target": "concurrency",
+          "relation": "RELATED_TO",
+          "description": "Optimistic Offline Lock gestisce la concorrenza senza bloccare risorse tra le transazioni"
+        },
+        {
+          "target": "pessimistic-offline-lock",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Pessimistic lock blocca prima di accedere; Optimistic lock verifica conflitti solo al commit"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7379,7 +8725,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "Pessimistic Offline Lock incapsula la logica di lock preventivo per gestire conflitti"
+        },
+        {
+          "target": "concurrency",
+          "relation": "RELATED_TO",
+          "description": "Pessimistic Offline Lock previene conflitti di concorrenza bloccando le risorse"
+        },
+        {
+          "target": "optimistic-offline-lock",
+          "relation": "ALTERNATIVE_TO",
+          "description": "Pessimistic lock blocca prima di accedere; Optimistic lock verifica conflitti solo al commit"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7410,7 +8772,48 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "data-mapper",
+          "relation": "COMPOSED_OF",
+          "description": "data-mapper è uno dei pattern fondamentali catalogati in PoEAA"
+        },
+        {
+          "target": "active-record",
+          "relation": "COMPOSED_OF",
+          "description": "active-record è uno dei pattern fondamentali catalogati in PoEAA"
+        },
+        {
+          "target": "repository",
+          "relation": "COMPOSED_OF",
+          "description": "repository è uno dei pattern fondamentali catalogati in PoEAA"
+        },
+        {
+          "target": "unit-of-work",
+          "relation": "COMPOSED_OF",
+          "description": "unit-of-work è uno dei pattern fondamentali catalogati in PoEAA"
+        },
+        {
+          "target": "domain-model",
+          "relation": "COMPOSED_OF",
+          "description": "domain-model è uno dei pattern fondamentali catalogati in PoEAA"
+        },
+        {
+          "target": "transaction-script",
+          "relation": "COMPOSED_OF",
+          "description": "transaction-script è uno dei pattern fondamentali catalogati in PoEAA"
+        },
+        {
+          "target": "service-layer",
+          "relation": "COMPOSED_OF",
+          "description": "service-layer è uno dei pattern fondamentali catalogati in PoEAA"
+        },
+        {
+          "target": "table-module",
+          "relation": "COMPOSED_OF",
+          "description": "table-module è uno dei pattern fondamentali catalogati in PoEAA"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -7454,9 +8857,9 @@
     "deployment-pipeline": {
       "id": "deployment-pipeline",
       "name": "Deployment Pipeline",
-      "description": "Automated manifestation of process from code to release. Stages: Commit Stage (compile, unit tests, analysis) \u2192 Acceptance Stage (functional tests) \u2192 Capacity Stage (performance) \u2192 Manual Stage (approval) \u2192 Release. Every change flows through. Fail fast.",
+      "description": "Automated manifestation of process from code to release. Stages: Commit Stage (compile, unit tests, analysis) → Acceptance Stage (functional tests) → Capacity Stage (performance) → Manual Stage (approval) → Release. Every change flows through. Fail fast.",
       "category": "methodology",
-      "definition": "Automated manifestation of process from code to release. Stages: Commit Stage (compile, unit tests, analysis) \u2192 Acceptance Stage (functional tests) \u2192 Capacity Stage (performance) \u2192 Manual Stage (approval) \u2192 Release. Every change flows through. Fail fast.",
+      "definition": "Automated manifestation of process from code to release. Stages: Commit Stage (compile, unit tests, analysis) → Acceptance Stage (functional tests) → Capacity Stage (performance) → Manual Stage (approval) → Release. Every change flows through. Fail fast.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -7485,9 +8888,9 @@
     "commit-stage": {
       "id": "commit-stage",
       "name": "Commit Stage",
-      "description": "First pipeline stage. Compile, run unit tests, run code analysis, build binaries. Should complete in <10 minutes. \"Stop the line\" if fails \u2014 fix immediately. Produces deployable artifact. Covers 60-70% of bugs.",
+      "description": "First pipeline stage. Compile, run unit tests, run code analysis, build binaries. Should complete in <10 minutes. \"Stop the line\" if fails — fix immediately. Produces deployable artifact. Covers 60-70% of bugs.",
       "category": "methodology",
-      "definition": "First pipeline stage. Compile, run unit tests, run code analysis, build binaries. Should complete in <10 minutes. \"Stop the line\" if fails \u2014 fix immediately. Produces deployable artifact. Covers 60-70% of bugs.",
+      "definition": "First pipeline stage. Compile, run unit tests, run code analysis, build binaries. Should complete in <10 minutes. \"Stop the line\" if fails — fix immediately. Produces deployable artifact. Covers 60-70% of bugs.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -7547,9 +8950,9 @@
     "configuration-management": {
       "id": "configuration-management",
       "name": "Configuration Management",
-      "description": "Everything in version control: code, config, DB scripts, infrastructure definitions, documentation. Single source of truth. Environment-specific config externalized. Never rebuild binaries between environments \u2014 same artifact, different config.",
+      "description": "Everything in version control: code, config, DB scripts, infrastructure definitions, documentation. Single source of truth. Environment-specific config externalized. Never rebuild binaries between environments — same artifact, different config.",
       "category": "methodology",
-      "definition": "Everything in version control: code, config, DB scripts, infrastructure definitions, documentation. Single source of truth. Environment-specific config externalized. Never rebuild binaries between environments \u2014 same artifact, different config.",
+      "definition": "Everything in version control: code, config, DB scripts, infrastructure definitions, documentation. Single source of truth. Environment-specific config externalized. Never rebuild binaries between environments — same artifact, different config.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -7609,9 +9012,9 @@
     "blue-green-deployment": {
       "id": "blue-green-deployment",
       "name": "Blue-Green Deployment",
-      "description": "Two identical environments: Blue (current live) and Green (new version). Deploy to Green, test, switch router. Instant rollback \u2192 switch back to Blue. Zero-downtime deployments. Requires: duplicate infrastructure, database migration compatibility.",
+      "description": "Two identical environments: Blue (current live) and Green (new version). Deploy to Green, test, switch router. Instant rollback → switch back to Blue. Zero-downtime deployments. Requires: duplicate infrastructure, database migration compatibility.",
       "category": "methodology",
-      "definition": "Two identical environments: Blue (current live) and Green (new version). Deploy to Green, test, switch router. Instant rollback \u2192 switch back to Blue. Zero-downtime deployments. Requires: duplicate infrastructure, database migration compatibility.",
+      "definition": "Two identical environments: Blue (current live) and Green (new version). Deploy to Green, test, switch router. Instant rollback → switch back to Blue. Zero-downtime deployments. Requires: duplicate infrastructure, database migration compatibility.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -7671,9 +9074,9 @@
     "database-migrations": {
       "id": "database-migrations",
       "name": "Database Migrations",
-      "description": "Version-controlled incremental changes to database schema. Each migration has: up (apply change) and down (rollback). Run automatically in pipeline. Should be backward-compatible. Expand/Contract pattern: add column \u2192 migrate data \u2192 remove old column.",
+      "description": "Version-controlled incremental changes to database schema. Each migration has: up (apply change) and down (rollback). Run automatically in pipeline. Should be backward-compatible. Expand/Contract pattern: add column → migrate data → remove old column.",
       "category": "pattern",
-      "definition": "Version-controlled incremental changes to database schema. Each migration has: up (apply change) and down (rollback). Run automatically in pipeline. Should be backward-compatible. Expand/Contract pattern: add column \u2192 migrate data \u2192 remove old column.",
+      "definition": "Version-controlled incremental changes to database schema. Each migration has: up (apply change) and down (rollback). Run automatically in pipeline. Should be backward-compatible. Expand/Contract pattern: add column → migrate data → remove old column.",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -7764,9 +9167,9 @@
     "code-complete": {
       "id": "code-complete",
       "name": "Code Complete 2",
-      "description": "The encyclopedia of software construction. Evidence-based, research-backed. Covers: design, coding, testing, debugging, collaboration, management. Key metaphor: software construction like building construction \u2014 blueprint (design) + materials (code).",
+      "description": "The encyclopedia of software construction. Evidence-based, research-backed. Covers: design, coding, testing, debugging, collaboration, management. Key metaphor: software construction like building construction — blueprint (design) + materials (code).",
       "category": "methodology",
-      "definition": "The encyclopedia of software construction. Evidence-based, research-backed. Covers: design, coding, testing, debugging, collaboration, management. Key metaphor: software construction like building construction \u2014 blueprint (design) + materials (code).",
+      "definition": "The encyclopedia of software construction. Evidence-based, research-backed. Covers: design, coding, testing, debugging, collaboration, management. Key metaphor: software construction like building construction — blueprint (design) + materials (code).",
       "when_to_use": "See .md",
       "when_not_to_use": "See .md",
       "advantages": [],
@@ -8154,7 +9557,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "cqrs-pattern",
+          "relation": "RELATED_TO",
+          "description": "cqrs-pattern è un pattern comune nelle architetture a microservizi"
+        },
+        {
+          "target": "event-sourcing",
+          "relation": "RELATED_TO",
+          "description": "event-sourcing è un pattern comune nelle architetture a microservizi"
+        },
+        {
+          "target": "saga-pattern",
+          "relation": "RELATED_TO",
+          "description": "saga-pattern è un pattern comune nelle architetture a microservizi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -8185,7 +9604,23 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "saga-pattern separa nettamente read e write / eventi / transazioni distribuite"
+        },
+        {
+          "target": "microservice-architecture",
+          "relation": "RELATED_TO",
+          "description": "saga-pattern è un pattern comune nelle architetture a microservizi"
+        },
+        {
+          "target": "event-sourcing",
+          "relation": "RELATED_TO",
+          "description": "Saga può usare eventi per coordinare transazioni distribuite"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -8216,7 +9651,18 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "cqrs-pattern separa nettamente read e write / eventi / transazioni distribuite"
+        },
+        {
+          "target": "microservice-architecture",
+          "relation": "RELATED_TO",
+          "description": "cqrs-pattern è un pattern comune nelle architetture a microservizi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -8247,7 +9693,28 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "circuit-breaker incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "service-discovery",
+          "relation": "RELATED_TO",
+          "description": "circuit-breaker e service-discovery sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "strangler-fig",
+          "relation": "RELATED_TO",
+          "description": "circuit-breaker e strangler-fig sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "api-gateway",
+          "relation": "RELATED_TO",
+          "description": "api-gateway e circuit-breaker sono pattern infrastrutturali per microservizi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -8278,7 +9745,28 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "api-gateway incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "circuit-breaker",
+          "relation": "RELATED_TO",
+          "description": "api-gateway e circuit-breaker sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "service-discovery",
+          "relation": "RELATED_TO",
+          "description": "api-gateway e service-discovery sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "strangler-fig",
+          "relation": "RELATED_TO",
+          "description": "api-gateway e strangler-fig sono pattern infrastrutturali per microservizi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -8309,7 +9797,28 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "service-discovery incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "circuit-breaker",
+          "relation": "RELATED_TO",
+          "description": "circuit-breaker e service-discovery sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "strangler-fig",
+          "relation": "RELATED_TO",
+          "description": "service-discovery e strangler-fig sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "api-gateway",
+          "relation": "RELATED_TO",
+          "description": "api-gateway e service-discovery sono pattern infrastrutturali per microservizi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -8340,7 +9849,28 @@
           "note": ""
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "target": "single-responsibility-principle",
+          "relation": "IMPLEMENTS",
+          "description": "strangler-fig incapsula una responsabilità infrastrutturale specifica"
+        },
+        {
+          "target": "circuit-breaker",
+          "relation": "RELATED_TO",
+          "description": "circuit-breaker e strangler-fig sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "service-discovery",
+          "relation": "RELATED_TO",
+          "description": "service-discovery e strangler-fig sono pattern infrastrutturali per microservizi"
+        },
+        {
+          "target": "api-gateway",
+          "relation": "RELATED_TO",
+          "description": "api-gateway e strangler-fig sono pattern infrastrutturali per microservizi"
+        }
+      ],
       "metadata": {
         "created_at": "2026-06-29",
         "updated_at": "2026-06-29",
@@ -10049,6 +11579,1028 @@
       "source": "strangler-fig",
       "target": "legacy-code",
       "relation": "SUPPORTS"
+    },
+    {
+      "source": "abstract-factory",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "abstract-factory incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "abstract-factory",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "abstract-factory permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente",
+      "strength": "strong"
+    },
+    {
+      "source": "factory-method",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "factory-method incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "factory-method",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "factory-method permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente",
+      "strength": "strong"
+    },
+    {
+      "source": "factory-pattern",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "factory-pattern incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "factory-pattern",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "factory-pattern permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente",
+      "strength": "strong"
+    },
+    {
+      "source": "builder",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "builder incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "builder",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "builder permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente",
+      "strength": "strong"
+    },
+    {
+      "source": "prototype",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "prototype incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "prototype",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "prototype permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente",
+      "strength": "strong"
+    },
+    {
+      "source": "singleton",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "singleton incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "singleton",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "singleton permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente",
+      "strength": "strong"
+    },
+    {
+      "source": "adapter-pattern",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "adapter-pattern separa le responsabilità in classi distinte con interfacce chiare",
+      "strength": "strong"
+    },
+    {
+      "source": "adapter-pattern",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "adapter-pattern permette di aggiungere comportamenti senza modificare il codice cliente",
+      "strength": "strong"
+    },
+    {
+      "source": "bridge",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "bridge separa le responsabilità in classi distinte con interfacce chiare",
+      "strength": "strong"
+    },
+    {
+      "source": "bridge",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "bridge permette di aggiungere comportamenti senza modificare il codice cliente",
+      "strength": "strong"
+    },
+    {
+      "source": "decorator",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "decorator separa le responsabilità in classi distinte con interfacce chiare",
+      "strength": "strong"
+    },
+    {
+      "source": "decorator",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "decorator permette di aggiungere comportamenti senza modificare il codice cliente",
+      "strength": "strong"
+    },
+    {
+      "source": "proxy",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "proxy separa le responsabilità in classi distinte con interfacce chiare",
+      "strength": "strong"
+    },
+    {
+      "source": "proxy",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "proxy permette di aggiungere comportamenti senza modificare il codice cliente",
+      "strength": "strong"
+    },
+    {
+      "source": "facade",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "facade separa le responsabilità in classi distinte con interfacce chiare",
+      "strength": "strong"
+    },
+    {
+      "source": "facade",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "facade permette di aggiungere comportamenti senza modificare il codice cliente",
+      "strength": "strong"
+    },
+    {
+      "source": "composite",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "composite isola responsabilità specifiche in classi separate",
+      "strength": "strong"
+    },
+    {
+      "source": "flyweight",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "flyweight isola responsabilità specifiche in classi separate",
+      "strength": "strong"
+    },
+    {
+      "source": "strategy",
+      "target": "switch-polymorphism",
+      "relation": "IMPLEMENTS",
+      "description": "strategy sostituisce logiche condizionali con polimorfismo",
+      "strength": "strong"
+    },
+    {
+      "source": "state",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "state incapsula comportamenti variabili, permettendo estensioni senza modifiche",
+      "strength": "strong"
+    },
+    {
+      "source": "state",
+      "target": "switch-polymorphism",
+      "relation": "IMPLEMENTS",
+      "description": "state sostituisce logiche condizionali con polimorfismo",
+      "strength": "strong"
+    },
+    {
+      "source": "template-method",
+      "target": "switch-polymorphism",
+      "relation": "IMPLEMENTS",
+      "description": "template-method sostituisce logiche condizionali con polimorfismo",
+      "strength": "strong"
+    },
+    {
+      "source": "observer",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "observer incapsula comportamenti variabili, permettendo estensioni senza modifiche",
+      "strength": "strong"
+    },
+    {
+      "source": "observer",
+      "target": "switch-polymorphism",
+      "relation": "IMPLEMENTS",
+      "description": "observer sostituisce logiche condizionali con polimorfismo",
+      "strength": "strong"
+    },
+    {
+      "source": "mediator",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "mediator incapsula comportamenti variabili, permettendo estensioni senza modifiche",
+      "strength": "strong"
+    },
+    {
+      "source": "mediator",
+      "target": "switch-polymorphism",
+      "relation": "IMPLEMENTS",
+      "description": "mediator sostituisce logiche condizionali con polimorfismo",
+      "strength": "strong"
+    },
+    {
+      "source": "chain-of-responsibility",
+      "target": "switch-polymorphism",
+      "relation": "IMPLEMENTS",
+      "description": "chain-of-responsibility sostituisce logiche condizionali con polimorfismo",
+      "strength": "strong"
+    },
+    {
+      "source": "command",
+      "target": "open-closed-principle",
+      "relation": "IMPLEMENTS",
+      "description": "command incapsula comportamenti variabili, permettendo estensioni senza modifiche",
+      "strength": "strong"
+    },
+    {
+      "source": "command",
+      "target": "switch-polymorphism",
+      "relation": "IMPLEMENTS",
+      "description": "command sostituisce logiche condizionali con polimorfismo",
+      "strength": "strong"
+    },
+    {
+      "source": "iterator",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "iterator separa un aspetto specifico del comportamento in una classe dedicata",
+      "strength": "strong"
+    },
+    {
+      "source": "visitor",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "visitor separa un aspetto specifico del comportamento in una classe dedicata",
+      "strength": "strong"
+    },
+    {
+      "source": "interpreter",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "interpreter separa un aspetto specifico del comportamento in una classe dedicata",
+      "strength": "strong"
+    },
+    {
+      "source": "memento",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "memento separa un aspetto specifico del comportamento in una classe dedicata",
+      "strength": "strong"
+    },
+    {
+      "source": "repository",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Repository (DDD) isola la logica di accesso/creazione/query in classi dedicate",
+      "strength": "strong"
+    },
+    {
+      "source": "repository",
+      "target": "domain-model",
+      "relation": "SUPPORTS",
+      "description": "Repository (DDD) lavora con il Domain Model per mantenere il dominio isolato",
+      "strength": "strong"
+    },
+    {
+      "source": "factory",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Factory (DDD) isola la logica di accesso/creazione/query in classi dedicate",
+      "strength": "strong"
+    },
+    {
+      "source": "factory",
+      "target": "domain-model",
+      "relation": "SUPPORTS",
+      "description": "Factory (DDD) lavora con il Domain Model per mantenere il dominio isolato",
+      "strength": "strong"
+    },
+    {
+      "source": "specification",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Specification isola la logica di accesso/creazione/query in classi dedicate",
+      "strength": "strong"
+    },
+    {
+      "source": "specification",
+      "target": "domain-model",
+      "relation": "SUPPORTS",
+      "description": "Specification lavora con il Domain Model per mantenere il dominio isolato",
+      "strength": "strong"
+    },
+    {
+      "source": "cqrs-pattern",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "cqrs-pattern separa nettamente read e write / eventi / transazioni distribuite",
+      "strength": "strong"
+    },
+    {
+      "source": "cqrs-pattern",
+      "target": "microservice-architecture",
+      "relation": "RELATED_TO",
+      "description": "cqrs-pattern è un pattern comune nelle architetture a microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "event-sourcing",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "event-sourcing separa nettamente read e write / eventi / transazioni distribuite",
+      "strength": "strong"
+    },
+    {
+      "source": "event-sourcing",
+      "target": "microservice-architecture",
+      "relation": "RELATED_TO",
+      "description": "event-sourcing è un pattern comune nelle architetture a microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "saga-pattern",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "saga-pattern separa nettamente read e write / eventi / transazioni distribuite",
+      "strength": "strong"
+    },
+    {
+      "source": "saga-pattern",
+      "target": "microservice-architecture",
+      "relation": "RELATED_TO",
+      "description": "saga-pattern è un pattern comune nelle architetture a microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "circuit-breaker",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "circuit-breaker incapsula una responsabilità infrastrutturale specifica",
+      "strength": "strong"
+    },
+    {
+      "source": "service-discovery",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "service-discovery incapsula una responsabilità infrastrutturale specifica",
+      "strength": "strong"
+    },
+    {
+      "source": "api-gateway",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "api-gateway incapsula una responsabilità infrastrutturale specifica",
+      "strength": "strong"
+    },
+    {
+      "source": "strangler-fig",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "strangler-fig incapsula una responsabilità infrastrutturale specifica",
+      "strength": "strong"
+    },
+    {
+      "source": "dependency-injection",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "dependency-injection inietta dipendenze come astrazioni, invertendo il flusso di controllo",
+      "strength": "strong"
+    },
+    {
+      "source": "dependency-injection",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "dependency-injection separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale",
+      "strength": "strong"
+    },
+    {
+      "source": "service-layer",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "service-layer inietta dipendenze come astrazioni, invertendo il flusso di controllo",
+      "strength": "strong"
+    },
+    {
+      "source": "service-layer",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "service-layer separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale",
+      "strength": "strong"
+    },
+    {
+      "source": "unit-of-work",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "unit-of-work inietta dipendenze come astrazioni, invertendo il flusso di controllo",
+      "strength": "strong"
+    },
+    {
+      "source": "unit-of-work",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "unit-of-work separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "active-record incapsula la logica di persistenza in una classe con responsabilità unica",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "data-mapper",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "identity-map",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "lazy-load",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "row-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "table-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "data-mapper",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "data-mapper incapsula la logica di persistenza in una classe con responsabilità unica",
+      "strength": "strong"
+    },
+    {
+      "source": "data-mapper",
+      "target": "identity-map",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "data-mapper",
+      "target": "lazy-load",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "data-mapper",
+      "target": "row-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "data-mapper",
+      "target": "table-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "identity-map",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "identity-map incapsula la logica di persistenza in una classe con responsabilità unica",
+      "strength": "strong"
+    },
+    {
+      "source": "identity-map",
+      "target": "lazy-load",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "identity-map",
+      "target": "row-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "identity-map",
+      "target": "table-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "lazy-load",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "lazy-load incapsula la logica di persistenza in una classe con responsabilità unica",
+      "strength": "strong"
+    },
+    {
+      "source": "lazy-load",
+      "target": "row-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "lazy-load",
+      "target": "table-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "row-data-gateway",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "row-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica",
+      "strength": "strong"
+    },
+    {
+      "source": "row-data-gateway",
+      "target": "table-data-gateway",
+      "relation": "RELATED_TO",
+      "description": "Entrambi sono pattern di accesso ai dati (PoEAA)",
+      "strength": "strong"
+    },
+    {
+      "source": "table-data-gateway",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "table-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica",
+      "strength": "strong"
+    },
+    {
+      "source": "humble-object-pattern",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "humble-object-pattern separa comportamento testabile da dettagli infrastrutturali, applicando DIP",
+      "strength": "strong"
+    },
+    {
+      "source": "presenter-view",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "presenter-view separa comportamento testabile da dettagli infrastrutturali, applicando DIP",
+      "strength": "strong"
+    },
+    {
+      "source": "database-gateway",
+      "target": "dependency-inversion-principle",
+      "relation": "IMPLEMENTS",
+      "description": "database-gateway separa comportamento testabile da dettagli infrastrutturali, applicando DIP",
+      "strength": "strong"
+    },
+    {
+      "source": "special-case-pattern",
+      "target": "exceptions-over-error-codes",
+      "relation": "IMPLEMENTS",
+      "description": "Special Case restituisce un oggetto neutro invece di lanciare eccezioni o restituire null",
+      "strength": "strong"
+    },
+    {
+      "source": "special-case-pattern",
+      "target": "error-handling",
+      "relation": "RELATED_TO",
+      "description": "Special Case è una strategia alternativa di gestione degli errori",
+      "strength": "strong"
+    },
+    {
+      "source": "domain-model",
+      "target": "transaction-script",
+      "relation": "ALTERNATIVE_TO",
+      "description": "domain-model e transaction-script sono pattern architetturali alternativi per la business logic",
+      "strength": "strong"
+    },
+    {
+      "source": "domain-model",
+      "target": "table-module",
+      "relation": "ALTERNATIVE_TO",
+      "description": "domain-model e table-module sono pattern architetturali alternativi per la business logic",
+      "strength": "strong"
+    },
+    {
+      "source": "transaction-script",
+      "target": "table-module",
+      "relation": "ALTERNATIVE_TO",
+      "description": "transaction-script e table-module sono pattern architetturali alternativi per la business logic",
+      "strength": "strong"
+    },
+    {
+      "source": "abstract-factory",
+      "target": "factory-method",
+      "relation": "RELATED_TO",
+      "description": "Abstract Factory usa spesso Factory Method per creare i prodotti",
+      "strength": "strong"
+    },
+    {
+      "source": "factory-method",
+      "target": "factory-pattern",
+      "relation": "RELATED_TO",
+      "description": "Factory Method è una specializzazione del Factory Pattern",
+      "strength": "strong"
+    },
+    {
+      "source": "abstract-factory",
+      "target": "singleton",
+      "relation": "RELATED_TO",
+      "description": "Abstract Factory è spesso implementato come Singleton",
+      "strength": "strong"
+    },
+    {
+      "source": "builder",
+      "target": "composite",
+      "relation": "RELATED_TO",
+      "description": "Builder costruisce strutture complesse come Composite",
+      "strength": "strong"
+    },
+    {
+      "source": "adapter-pattern",
+      "target": "bridge",
+      "relation": "RELATED_TO",
+      "description": "Adapter e Bridge sono entrambi pattern strutturali che disaccoppiano interfacce",
+      "strength": "strong"
+    },
+    {
+      "source": "decorator",
+      "target": "proxy",
+      "relation": "RELATED_TO",
+      "description": "Decorator e Proxy hanno struttura simile ma intenti diversi",
+      "strength": "strong"
+    },
+    {
+      "source": "composite",
+      "target": "iterator",
+      "relation": "RELATED_TO",
+      "description": "Iterator è spesso usato per attraversare strutture Composite",
+      "strength": "strong"
+    },
+    {
+      "source": "composite",
+      "target": "visitor",
+      "relation": "RELATED_TO",
+      "description": "Visitor opera su strutture Composite per aggiungere operazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "strategy",
+      "target": "state",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Strategy cambia algoritmo dall'esterno, State cambia comportamento in base allo stato interno",
+      "strength": "strong"
+    },
+    {
+      "source": "observer",
+      "target": "mediator",
+      "relation": "RELATED_TO",
+      "description": "Mediator può usare Observer per notificare i Colleague",
+      "strength": "strong"
+    },
+    {
+      "source": "template-method",
+      "target": "strategy",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Template Method usa ereditarietà, Strategy usa composizione per variare il comportamento",
+      "strength": "strong"
+    },
+    {
+      "source": "command",
+      "target": "memento",
+      "relation": "RELATED_TO",
+      "description": "Command può usare Memento per implementare undo",
+      "strength": "strong"
+    },
+    {
+      "source": "repository",
+      "target": "unit-of-work",
+      "relation": "RELATED_TO",
+      "description": "Unit of Work coordina le operazioni su più Repository",
+      "strength": "strong"
+    },
+    {
+      "source": "repository",
+      "target": "data-mapper",
+      "relation": "RELATED_TO",
+      "description": "Repository usa spesso Data Mapper per mappare oggetti",
+      "strength": "strong"
+    },
+    {
+      "source": "factory",
+      "target": "abstract-factory",
+      "relation": "RELATED_TO",
+      "description": "Factory (DDD) è concettualmente simile ad Abstract Factory",
+      "strength": "strong"
+    },
+    {
+      "source": "saga-pattern",
+      "target": "event-sourcing",
+      "relation": "RELATED_TO",
+      "description": "Saga può usare eventi per coordinare transazioni distribuite",
+      "strength": "strong"
+    },
+    {
+      "source": "circuit-breaker",
+      "target": "service-discovery",
+      "relation": "RELATED_TO",
+      "description": "circuit-breaker e service-discovery sono pattern infrastrutturali per microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "circuit-breaker",
+      "target": "strangler-fig",
+      "relation": "RELATED_TO",
+      "description": "circuit-breaker e strangler-fig sono pattern infrastrutturali per microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "service-discovery",
+      "target": "strangler-fig",
+      "relation": "RELATED_TO",
+      "description": "service-discovery e strangler-fig sono pattern infrastrutturali per microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "api-gateway",
+      "target": "circuit-breaker",
+      "relation": "RELATED_TO",
+      "description": "api-gateway e circuit-breaker sono pattern infrastrutturali per microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "api-gateway",
+      "target": "service-discovery",
+      "relation": "RELATED_TO",
+      "description": "api-gateway e service-discovery sono pattern infrastrutturali per microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "api-gateway",
+      "target": "strangler-fig",
+      "relation": "RELATED_TO",
+      "description": "api-gateway e strangler-fig sono pattern infrastrutturali per microservizi",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "domain-model",
+      "relation": "RELATED_TO",
+      "description": "Active Record accoppia il modello al database, a differenza di Data Mapper",
+      "strength": "strong"
+    },
+    {
+      "source": "active-record",
+      "target": "data-mapper",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Active Record vs Data Mapper: due approcci opposti alla persistenza",
+      "strength": "strong"
+    },
+    {
+      "source": "humble-object-pattern",
+      "target": "presenter-view",
+      "relation": "RELATED_TO",
+      "description": "Presenter-View applica l'Humble Object Pattern al UI layer",
+      "strength": "strong"
+    },
+    {
+      "source": "humble-object-pattern",
+      "target": "database-gateway",
+      "relation": "RELATED_TO",
+      "description": "Database Gateway applica l'Humble Object Pattern al data layer",
+      "strength": "strong"
+    },
+    {
+      "source": "service-layer",
+      "target": "domain-model",
+      "relation": "SUPPORTS",
+      "description": "Service Layer definisce il confine dell'applicazione sopra il Domain Model",
+      "strength": "strong"
+    },
+    {
+      "source": "service-layer",
+      "target": "transaction-script",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Service Layer con Domain Model vs Transaction Script: due approcci alla business logic",
+      "strength": "strong"
+    },
+    {
+      "source": "data-transfer-object",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "DTO isola la responsabilità del trasferimento dati tra layer",
+      "strength": "strong"
+    },
+    {
+      "source": "data-transfer-object",
+      "target": "data-abstraction",
+      "relation": "RELATED_TO",
+      "description": "DTO rappresenta dati astratti senza logica, supportando il principio di Data Abstraction",
+      "strength": "strong"
+    },
+    {
+      "source": "front-controller",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Front Controller centralizza il routing e la gestione delle richieste in un unico punto",
+      "strength": "strong"
+    },
+    {
+      "source": "front-controller",
+      "target": "command",
+      "relation": "RELATED_TO",
+      "description": "Front Controller può usare il pattern Command per incapsulare le azioni delle richieste",
+      "strength": "strong"
+    },
+    {
+      "source": "page-controller",
+      "target": "front-controller",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Page Controller distribuisce il controllo su più pagine; Front Controller lo centralizza in un solo punto",
+      "strength": "strong"
+    },
+    {
+      "source": "template-view",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Template View separa la logica di rendering dalla business logic",
+      "strength": "strong"
+    },
+    {
+      "source": "template-view",
+      "target": "presenter-view",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Template View accoppia vista al modello; Presenter-View disaccoppia con un intermediario",
+      "strength": "strong"
+    },
+    {
+      "source": "remote-facade",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Remote Facade isola la logica di comunicazione remota dietro un'interfaccia coarse-grained",
+      "strength": "strong"
+    },
+    {
+      "source": "remote-facade",
+      "target": "facade",
+      "relation": "RELATED_TO",
+      "description": "Remote Facade estende Facade per oggetti remoti, riducendo le chiamate di rete",
+      "strength": "strong"
+    },
+    {
+      "source": "optimistic-offline-lock",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Optimistic Offline Lock isola la strategia di rilevamento conflitti in una classe dedicata",
+      "strength": "strong"
+    },
+    {
+      "source": "optimistic-offline-lock",
+      "target": "concurrency",
+      "relation": "RELATED_TO",
+      "description": "Optimistic Offline Lock gestisce la concorrenza senza bloccare risorse tra le transazioni",
+      "strength": "strong"
+    },
+    {
+      "source": "pessimistic-offline-lock",
+      "target": "single-responsibility-principle",
+      "relation": "IMPLEMENTS",
+      "description": "Pessimistic Offline Lock incapsula la logica di lock preventivo per gestire conflitti",
+      "strength": "strong"
+    },
+    {
+      "source": "pessimistic-offline-lock",
+      "target": "concurrency",
+      "relation": "RELATED_TO",
+      "description": "Pessimistic Offline Lock previene conflitti di concorrenza bloccando le risorse",
+      "strength": "strong"
+    },
+    {
+      "source": "pessimistic-offline-lock",
+      "target": "optimistic-offline-lock",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Pessimistic lock blocca prima di accedere; Optimistic lock verifica conflitti solo al commit",
+      "strength": "strong"
+    },
+    {
+      "source": "row-data-gateway",
+      "target": "active-record",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Row Data Gateway è solo accesso dati; Active Record aggiunge logica di dominio alla stessa classe",
+      "strength": "strong"
+    },
+    {
+      "source": "row-data-gateway",
+      "target": "data-mapper",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Row Data Gateway mappa una riga alla volta; Data Mapper gestisce la mappatura completa dell'oggetto",
+      "strength": "strong"
+    },
+    {
+      "source": "class-table-inheritance",
+      "target": "single-table-inheritance",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Class Table Inheritance usa una tabella per classe; Single Table Inheritance usa una tabella unica",
+      "strength": "strong"
+    },
+    {
+      "source": "class-table-inheritance",
+      "target": "concrete-table-inheritance",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Class Table Inheritance usa tabelle per ogni classe; Concrete Table Inheritance solo per classi concrete",
+      "strength": "strong"
+    },
+    {
+      "source": "concrete-table-inheritance",
+      "target": "single-table-inheritance",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Concrete Table Inheritance usa tabelle separate per ogni classe concreta; Single Table Inheritance unifica tutto",
+      "strength": "strong"
+    },
+    {
+      "source": "concrete-table-inheritance",
+      "target": "class-table-inheritance",
+      "relation": "ALTERNATIVE_TO",
+      "description": "Tre strategie ORM alternative per mappare gerarchie di classi a tabelle relazionali",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "data-mapper",
+      "relation": "COMPOSED_OF",
+      "description": "data-mapper è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "active-record",
+      "relation": "COMPOSED_OF",
+      "description": "active-record è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "repository",
+      "relation": "COMPOSED_OF",
+      "description": "repository è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "unit-of-work",
+      "relation": "COMPOSED_OF",
+      "description": "unit-of-work è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "domain-model",
+      "relation": "COMPOSED_OF",
+      "description": "domain-model è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "transaction-script",
+      "relation": "COMPOSED_OF",
+      "description": "transaction-script è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "service-layer",
+      "relation": "COMPOSED_OF",
+      "description": "service-layer è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
+    },
+    {
+      "source": "poeaa-base",
+      "target": "table-module",
+      "relation": "COMPOSED_OF",
+      "description": "table-module è uno dei pattern fondamentali catalogati in PoEAA",
+      "strength": "strong"
     }
   ],
   "books_processed": [

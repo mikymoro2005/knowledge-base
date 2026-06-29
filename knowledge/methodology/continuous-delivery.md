@@ -158,7 +158,7 @@ Pipeline che ricostruisce i binari per ogni ambiente, violando il principio "bui
 | [Configuration Management](configuration-management.md) | prerequisite | La gestione della configurazione abilita la CD |
 | [Blue-Green Deployment](blue-green-deployment.md) | implementa | Pattern di deploy che supporta la CD |
 | [Zero-Downtime Deployment](zero-downtime-deployment.md) | estende | La CD abilita deploy senza interruzione di servizio |
-| [Continuous Deployment](/root/knowledge-base/knowledge/methodology/continuous-deployment.md) | distinto da | CD e readiness al rilascio, Continuous Deployment e rilascio automatico |
+| Continuous Deployment | distinto da | CD e readiness al rilascio, Continuous Deployment e rilascio automatico |
 
 ## Fonti
 

@@ -347,6 +347,8 @@ Cattivo esempio: L'array items e pubblico e la logica di iterazione e duplicata 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | iterator separa un aspetto specifico del comportamento in una classe dedicata |
+| [[composite|Composite]] | RELATED_TO | Iterator è spesso usato per attraversare strutture Composite |
 | [Composite](../structural/composite.md) | si combina | Composite si usa spesso con Iterator per traversare strutture ad albero |
 | [Factory Method](../creational/factory-method.md) | si combina | Factory Method e usato dall'aggregato per creare l'Iterator appropriato |
 | [Visitor](visitor.md) | alternativa | Visitor puo sostituire Iterator quando si vogliono applicare operazioni complesse durante la traversata |

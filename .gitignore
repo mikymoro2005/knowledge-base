@@ -6,8 +6,10 @@
 *.swo
 *~
 
-# PDF dei libri (spesso grandi, gestire con Git LFS o escludere)
-# books/**/*.pdf
+# PDF dei libri — materiale coperto da copyright, non committare
+books/**/*.pdf
+# File estratti grandi
+books/**/*.txt
 
 # File di sistema
 .DS_Store

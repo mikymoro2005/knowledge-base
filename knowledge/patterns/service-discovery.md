@@ -200,6 +200,10 @@ Spiegazione: Tre problemi fatali: (1) gli IP sono hard-coded — se i servizi ve
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | service-discovery incapsula una responsabilità infrastrutturale specifica |
+| [[circuit-breaker|Circuit Breaker]] | RELATED_TO | circuit-breaker e service-discovery sono pattern infrastrutturali per microservizi |
+| [[strangler-fig|Strangler Fig Pattern]] | RELATED_TO | service-discovery e strangler-fig sono pattern infrastrutturali per microservizi |
+| [[api-gateway|API Gateway]] | RELATED_TO | api-gateway e service-discovery sono pattern infrastrutturali per microservizi |
 | [Microservice Architecture](../architecture/microservice-architecture.md) | contesto | Service Discovery abilita la localizzazione dinamica nei microservizi |
 | [API Gateway](../patterns/api-gateway.md) | utilizza | API Gateway usa Service Discovery per instradare ai servizi |
 | [Circuit Breaker](../patterns/circuit-breaker.md) | complementare | Circuit Breaker protegge da istanze non sane scoperte dal registry |

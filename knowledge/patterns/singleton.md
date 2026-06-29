@@ -241,6 +241,9 @@ Questo è un cattivo esempio perché `getInstance()` non è sincronizzato, perme
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | singleton incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | singleton permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente |
+| [[abstract-factory|Abstract Factory]] | RELATED_TO | Abstract Factory è spesso implementato come Singleton |
 | [Abstract Factory](abstract-factory.md) | utilizza | Le concrete factory sono spesso implementate come Singleton |
 | [Prototype](prototype.md) | confronto | Singleton vs Prototype: istanza unica vs cloni multipli |
 | [Dependency Injection](dependency-injection.md) | alternativa | DI è preferibile al Singleton per gestire il ciclo di vita |

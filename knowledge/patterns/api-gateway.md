@@ -205,6 +205,10 @@ Spiegazione: Questo gateway sta implementando la logica business dell'intero che
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | api-gateway incapsula una responsabilità infrastrutturale specifica |
+| [[circuit-breaker|Circuit Breaker]] | RELATED_TO | api-gateway e circuit-breaker sono pattern infrastrutturali per microservizi |
+| [[service-discovery|Service Discovery]] | RELATED_TO | api-gateway e service-discovery sono pattern infrastrutturali per microservizi |
+| [[strangler-fig|Strangler Fig Pattern]] | RELATED_TO | api-gateway e strangler-fig sono pattern infrastrutturali per microservizi |
 | [Microservice Architecture](../architecture/microservice-architecture.md) | implementa | API Gateway e il punto di ingresso dei microservizi |
 | [Circuit Breaker](../patterns/circuit-breaker.md) | utilizza | Circuit Breaker protegge le route gateway → servizi |
 | [Service Discovery](../patterns/service-discovery.md) | utilizza | API Gateway usa Service Discovery per localizzare i servizi |

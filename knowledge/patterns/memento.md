@@ -309,6 +309,8 @@ Cattivo esempio: BadSnapshot ha campi pubblici, violando completamente l'incapsu
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | memento separa un aspetto specifico del comportamento in una classe dedicata |
+| [[command|Command]] | RELATED_TO | Command può usare Memento per implementare undo |
 | [Command](command.md) | collabora | Command usa Memento per salvare lo stato prima dell'esecuzione e supportare undo |
 | [Iterator](iterator.md) | si combina | Memento puo salvare lo stato di un Iterator per checkpoint durante la traversata |
 | [State](state.md) | si combina | Memento puo salvare e ripristinare lo stato corrente in pattern State |

@@ -272,6 +272,7 @@ Cattivo esempio: La valutazione inline mescola parsing e interpretazione in un u
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | interpreter separa un aspetto specifico del comportamento in una classe dedicata |
 | [Composite](../structural/composite.md) | si combina | Composite e la struttura naturale per rappresentare l'albero delle espressioni |
 | [Visitor](visitor.md) | si combina | Visitor permette di aggiungere operazioni all'albero delle espressioni senza modificare le classi |
 | [Flyweight](../structural/flyweight.md) | si combina | Flyweight puo condividere oggetti TerminalExpression per variabili ripetute |

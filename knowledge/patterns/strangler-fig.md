@@ -223,6 +223,10 @@ Spiegazione: Il big bang rewrite e esattamente cio che lo Strangler Fig Pattern 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | strangler-fig incapsula una responsabilità infrastrutturale specifica |
+| [[circuit-breaker|Circuit Breaker]] | RELATED_TO | circuit-breaker e strangler-fig sono pattern infrastrutturali per microservizi |
+| [[service-discovery|Service Discovery]] | RELATED_TO | service-discovery e strangler-fig sono pattern infrastrutturali per microservizi |
+| [[api-gateway|API Gateway]] | RELATED_TO | api-gateway e strangler-fig sono pattern infrastrutturali per microservizi |
 | [Microservice Architecture](../architecture/microservice-architecture.md) | implementa | Lo Strangler Fig realizza la migrazione verso i microservizi |
 | [API Gateway](../patterns/api-gateway.md) | utilizza | API Gateway e il router ideale per lo Strangler Fig |
 | [Service Discovery](../patterns/service-discovery.md) | utilizza | Dopo la migrazione, i servizi usano Service Discovery |

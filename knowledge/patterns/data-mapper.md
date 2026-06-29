@@ -338,3 +338,17 @@ public class OrderController {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 10: Data Source Architectural Patterns (pp. 165-174). ISBN: 978-0321127426.
 - Bauer, Christian & King, Gavin. *Java Persistence with Hibernate*. Manning, 2015. (Implementazione di riferimento del Data Mapper pattern.)
 - Gamma, Erich et al. *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley, 1994. (Mediator pattern.)
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[active-record|Active Record]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | data-mapper incapsula la logica di persistenza in una classe con responsabilità unica |
+| [[identity-map|Identity Map]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[lazy-load|Lazy Load]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[row-data-gateway|Row Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[table-data-gateway|Table Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[repository|Repository (DDD)]] | RELATED_TO | Repository usa spesso Data Mapper per mappare oggetti |
+| [[active-record|Active Record]] | ALTERNATIVE_TO | Active Record vs Data Mapper: due approcci opposti alla persistenza |
+

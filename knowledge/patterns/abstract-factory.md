@@ -325,6 +325,11 @@ Questo è un cattivo esempio perché la logica di creazione è duplicata in ogni
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | abstract-factory incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | abstract-factory permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente |
+| [[factory-method|Factory Method]] | RELATED_TO | Abstract Factory usa spesso Factory Method per creare i prodotti |
+| [[singleton|Singleton]] | RELATED_TO | Abstract Factory è spesso implementato come Singleton |
+| [[factory|Factory (DDD)]] | RELATED_TO | Factory (DDD) è concettualmente simile ad Abstract Factory |
 | [Factory Method](factory-method.md) | complementare | Abstract Factory usa spesso Factory Method per implementare i metodi di creazione |
 | [Prototype](prototype.md) | alternativa | Prototype può sostituire Abstract Factory quando la creazione per copia è più efficiente |
 | [Singleton](singleton.md) | utilizza | Le concrete factory sono spesso implementate come Singleton |

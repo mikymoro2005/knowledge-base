@@ -262,8 +262,11 @@ Cattivo esempio: BadSpreadsheetModel e fortemente accoppiato alle viste concrete
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | observer incapsula comportamenti variabili, permettendo estensioni senza modifiche |
+| [[switch-polymorphism|Switch Statements / Polymorphism]] | IMPLEMENTS | observer sostituisce logiche condizionali con polimorfismo |
+| [[mediator|Mediator]] | RELATED_TO | Mediator può usare Observer per notificare i Colleague |
 | [Mediator](mediator.md) | implementa | Mediator puo usare Observer per gestire le notifiche tra colleghi |
-| [MVC Architecture](../architecture/mvc.md) | fondamento | Observer e il meccanismo alla base del pattern MVC |
+| MVC Architecture | fondamento | Observer e il meccanismo alla base del pattern MVC |
 | [Singleton](../creational/singleton.md) | si combina | ChangeManager (Mediator per Observer) e spesso implementato come Singleton |
 | [Chain of Responsibility](chain-of-responsibility.md) | alternativa | Mentre Observer notifica tutti, Chain of Responsibility passa la richiesta fino al primo handler |
 

@@ -315,6 +315,9 @@ Cattivo esempio: MenuItemBad e fortemente accoppiato alla logica di business del
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | command incapsula comportamenti variabili, permettendo estensioni senza modifiche |
+| [[switch-polymorphism|Switch Statements / Polymorphism]] | IMPLEMENTS | command sostituisce logiche condizionali con polimorfismo |
+| [[memento|Memento]] | RELATED_TO | Command può usare Memento per implementare undo |
 | [Memento](memento.md) | collabora | Memento salva lo stato per undo, Command usa Memento per memorizzare lo stato pre-esecuzione |
 | [Composite](composite.md) | si combina | Composite permette di creare MacroCommand che aggrega piu comandi |
 | [Chain of Responsibility](chain-of-responsibility.md) | si combina | Command incapsula la richiesta, Chain of Responsibility gestisce come propagarla |

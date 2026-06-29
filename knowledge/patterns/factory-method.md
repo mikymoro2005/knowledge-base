@@ -286,6 +286,10 @@ Questo è un cattivo esempio perché la logica di creazione è centralizzata in 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | factory-method incapsula la creazione di oggetti, invertendo la dipendenza verso le astrazioni |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | factory-method permette di estendere il sistema con nuovi prodotti senza modificare il codice esistente |
+| [[abstract-factory|Abstract Factory]] | RELATED_TO | Abstract Factory usa spesso Factory Method per creare i prodotti |
+| [[factory-pattern|Factory Pattern]] | RELATED_TO | Factory Method è una specializzazione del Factory Pattern |
 | [Abstract Factory](abstract-factory.md) | confronto | Factory Method è un singolo metodo; Abstract Factory è una famiglia di factory method |
 | [Builder](builder.md) | complementare | Builder usa spesso Factory Method per i singoli buildPart |
 | [Template Method](template-method.md) | combinato | Factory Method è spesso chiamato all'interno di un Template Method |

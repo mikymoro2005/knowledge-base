@@ -306,6 +306,9 @@ Cattivo esempio: Tutti gli algoritmi sono condensati in un'unica classe con cond
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[switch-polymorphism|Switch Statements / Polymorphism]] | IMPLEMENTS | strategy sostituisce logiche condizionali con polimorfismo |
+| [[state|State]] | ALTERNATIVE_TO | Strategy cambia algoritmo dall'esterno, State cambia comportamento in base allo stato interno |
+| [[template-method|Template Method]] | ALTERNATIVE_TO | Template Method usa ereditarietà, Strategy usa composizione per variare il comportamento |
 | [State](state.md) | simile | State e simile ma gli stati conoscono le transizioni, mentre le strategie no |
 | [Template Method](template-method.md) | alternativa | Template Method usa ereditarieta, Strategy usa composizione |
 | [Flyweight](../structural/flyweight.md) | si combina | Le strategie senza stato possono essere condivise come Flyweight |

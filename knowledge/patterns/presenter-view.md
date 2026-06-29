@@ -279,6 +279,8 @@ Spiegazione: La logica di formattazione e le decisioni UI sono mescolate con il 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | presenter-view separa comportamento testabile da dettagli infrastrutturali, applicando DIP |
+| [[humble-object-pattern|Humble Object Pattern]] | RELATED_TO | Presenter-View applica l'Humble Object Pattern al UI layer |
 | [[humble-object-pattern|Humble Object Pattern]] | fondamento | Il pattern Presenter/View è l'esempio archetipico di Humble Object |
 | [[database-gateway|Database Gateway]] | correlazione | Applicazione dello stesso principio ad altri confini architetturali |
 | [[test-boundary|Test Boundary]] | correlazione | I test sfruttano la separazione Presenter/View per testabilità |

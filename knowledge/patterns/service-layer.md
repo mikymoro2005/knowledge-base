@@ -291,3 +291,13 @@ public class OrderService {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 9: Domain Logic Patterns (pp. 95-100). ISBN: 978-0321127426.
 - Evans, Eric. *Domain-Driven Design*. Addison-Wesley, 2003. (Service Layer come application boundary.)
 - Gamma, Erich et al. *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley, 1994. (Facade pattern.)
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | service-layer inietta dipendenze come astrazioni, invertendo il flusso di controllo |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | service-layer separa la configurazione delle dipendenze / logica applicativa / coordinamento transazionale |
+| [[domain-model|Domain Model]] | SUPPORTS | Service Layer definisce il confine dell'applicazione sopra il Domain Model |
+| [[transaction-script|Transaction Script]] | ALTERNATIVE_TO | Service Layer con Domain Model vs Transaction Script: due approcci alla business logic |
+

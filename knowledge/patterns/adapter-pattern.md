@@ -180,6 +180,9 @@ public class CheckoutService {
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | adapter-pattern separa le responsabilità in classi distinte con interfacce chiare |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | adapter-pattern permette di aggiungere comportamenti senza modificare il codice cliente |
+| [[bridge|Bridge]] | RELATED_TO | Adapter e Bridge sono entrambi pattern strutturali che disaccoppiano interfacce |
 | [[dependency-inversion-principle|Dependency Inversion Principle]] | implementa | Adapter permette di dipendere da astrazioni, non da librerie concrete |
 | [[single-responsibility-principle|Single Responsibility Principle]] | supporta | L'adapter ha la singola responsabilita di tradurre interfacce |
 | [[factory-pattern|Factory Pattern]] | correlato | Factory puo creare l'adapter appropriato a runtime |

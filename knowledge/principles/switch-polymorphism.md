@@ -277,8 +277,8 @@ Tre switch identici in tre metodi diversi. Ogni nuovo tipo richiede modifiche in
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[single-responsibility|SRP]] | violato da | Switch viola SRP perche fa N cose |
-| [[open-closed|OCP]] | violato da | Switch viola OCP perche richiede modifiche per nuove funzionalita |
+| [[single-responsibility-principle|SRP]] | violato da | Switch viola SRP perche fa N cose |
+| [[open-closed-principle|OCP]] | violato da | Switch viola OCP perche richiede modifiche per nuove funzionalita |
 | [[function-arguments|Function Arguments]] | correlato | Polimorfismo elimina flag booleani nei parametri |
 | [[exceptions-over-error-codes|Exceptions Over Error Codes]] | correlato | Eliminare switch riduce anche error code enum |
 | [[data-object-anti-symmetry|Data Object Anti-Symmetry]] | correlato | Polimorfismo e oggetti che espongono comportamento |

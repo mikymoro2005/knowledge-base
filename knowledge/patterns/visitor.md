@@ -307,10 +307,12 @@ Cattivo esempio: Ogni nuova operazione (es. optimize(), formatCode(), countNodes
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | visitor separa un aspetto specifico del comportamento in una classe dedicata |
+| [[composite|Composite]] | RELATED_TO | Visitor opera su strutture Composite per aggiungere operazioni |
 | [Composite](../structural/composite.md) | si combina | Visitor viene spesso usato con Composite per attraversare e operare su strutture ad albero |
 | [Iterator](iterator.md) | alternativa | Iterator attraversa senza operare, Visitor opera attraversando |
 | [Interpreter](interpreter.md) | si combina | Visitor puo essere usato per implementare l'interpretazione di un AST creato con Interpreter |
-| [Double Dispatch](../principles/double-dispatch.md) | fondamento | Visitor si basa sul meccanismo di double dispatch |
+| Double Dispatch | fondamento | Visitor si basa sul meccanismo di double dispatch |
 
 ## Fonti
 

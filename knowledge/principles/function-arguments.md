@@ -191,7 +191,7 @@ Questo viola la Law of Demeter e crea dipendenze su oggetti lontani. La funzione
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[single-responsibility|SRP]] | correlato | Funzioni con troppi argomenti spesso violano SRP |
+| [[single-responsibility-principle|SRP]] | correlato | Funzioni con troppi argomenti spesso violano SRP |
 | [[law-of-demeter|Law of Demeter]] | correlato | Train wreck nei parametri viola Law of Demeter |
 | [[data-abstraction|Data Abstraction]] | correlato | Oggetti nascondono dati, riducendo la necessità di parametri |
 | [[switch-polymorphism|Switch/Polymorphism]] | correlato | Polymorphism elimina flag booleani nei parametri |

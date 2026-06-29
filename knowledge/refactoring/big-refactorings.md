@@ -212,11 +212,11 @@ public class Motorcycle extends Vehicle {
 |----------|-----------|-------------|
 | [[replace-conditional-with-polymorphism|Replace Conditional with Polymorphism]] | building-block | Usato in Extract Hierarchy e Tease Apart Inheritance |
 | [[extract-class|Extract Class]] | building-block | Separa responsabilita in classi distinte |
-| [[separate-domain-from-presentation|Separate Domain from Presentation]] | specific | Pattern architetturale MVC/MVP/MVVM |
-| [[extract-hierarchy|Extract Hierarchy]] | specific | Big refactoring per estrarre gerarchia |
-| [[tease-apart-inheritance|Tease Apart Inheritance]] | specific | Big refactoring per separare gerarchie intrecciate |
-| [[convert-procedural-design-to-objects|Convert Procedural Design to Objects]] | specific | Big refactoring per OO |
-| [[composition-over-inheritance|Composition Over Inheritance]] | related | Principio guida per molte trasformazioni |
+| Separate Domain from Presentation | specific | Pattern architetturale MVC/MVP/MVVM |
+| Extract Hierarchy | specific | Big refactoring per estrarre gerarchia |
+| Tease Apart Inheritance | specific | Big refactoring per separare gerarchie intrecciate |
+| Convert Procedural Design to Objects | specific | Big refactoring per OO |
+| Composition Over Inheritance | related | Principio guida per molte trasformazioni |
 | [[single-responsibility-principle|Single Responsibility Principle]] | related | Principio guida per Separate Domain from Presentation |
 
 ## Fonti

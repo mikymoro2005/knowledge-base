@@ -194,8 +194,8 @@ public class Cliente {
 |----------|-----------|-------------|
 | [[context-map|Context Map]] | dipende da | Le relazioni tra contesti sono rappresentate nel Context Map |
 | [[bounded-context|Bounded Context]] | dipende da | Le relazioni collegano due o più Bounded Context |
-| [[anticorruption-layer|Anticorruption Layer]] | approfondisce | Pattern specifico per isolare modelli di dominio da modelli esterni |
-| [[open-host-service|Open Host Service]] | approfondisce | Pattern per esporre servizi ad altri contesti |
+| Anticorruption Layer | approfondisce | Pattern specifico per isolare modelli di dominio da modelli esterni |
+| Open Host Service | approfondisce | Pattern per esporre servizi ad altri contesti |
 
 ## Fonti
 

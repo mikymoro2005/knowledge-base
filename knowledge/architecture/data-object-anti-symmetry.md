@@ -215,7 +215,7 @@ Qui si tratta un oggetto (`Employee`) come una struttura dati (accedendo a `getT
 |----------|-----------|-------------|
 | [[data-abstraction|Data Abstraction]] | correlato | Oggetti espongono astrazioni, non dati |
 | [[law-of-demeter|Law of Demeter]] | correlato | Train wreck: trattare oggetti come strutture dati |
-| [[single-responsibility|SRP]] | correlato | Oggetti rispettano SRP con comportamento |
+| [[single-responsibility-principle|SRP]] | correlato | Oggetti rispettano SRP con comportamento |
 | [[switch-polymorphism|Switch/Polymorphism]] | correlato | Polimorfismo per oggetti, switch per strutture dati |
 
 ## Fonti

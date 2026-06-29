@@ -272,3 +272,12 @@ public class AllInOneScript {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 9: Domain Logic Patterns (pp. 87-95). ISBN: 978-0321127426.
 - Fowler, Martin. *Refactoring: Improving the Design of Existing Code*. Addison-Wesley, 1999.
 - Evans, Eric. *Domain-Driven Design*. Addison-Wesley, 2003. (Per confronto con Domain Model.)
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[domain-model|Domain Model]] | ALTERNATIVE_TO | domain-model e transaction-script sono pattern architetturali alternativi per la business logic |
+| [[table-module|Table Module]] | ALTERNATIVE_TO | transaction-script e table-module sono pattern architetturali alternativi per la business logic |
+| [[service-layer|Service Layer]] | ALTERNATIVE_TO | Service Layer con Domain Model vs Transaction Script: due approcci alla business logic |
+

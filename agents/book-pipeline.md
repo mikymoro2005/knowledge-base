@@ -37,7 +37,7 @@ E fornisci il percorso del libro come input.
 Per attivare il monitoraggio automatico, esegui:
 
 ```bash
-ls /root/knowledge-base/books/inbox/
+ls books/inbox/
 ```
 
 Se ci sono file, invoca Graphify per ciascuno.
@@ -92,9 +92,9 @@ Quando un libro fallisce, creare `books/failed/<nome-file>-error-report.md`:
 
 | Cartella | Contenuto |
 |----------|-----------|
-| `inbox/` | In attesa del primo libro |
+| `inbox/` | Vuoto (in attesa di nuovi libri) |
 | `processing/` | Vuoto |
-| `processed/` | Vuoto |
+| `processed/` | 13 libri elaborati (PDF + TXT) |
 | `failed/` | Vuoto |
 
 ---

@@ -225,7 +225,7 @@ public class PricingController {
 |----------|-----------|-------------|
 | [[domain-model|Domain Model]] | complementare | Il Domain Model è l'alternativa allo Smart UI per sistemi complessi |
 | [[model-driven-design|Model-Driven Design]] | complementare | Lo Smart UI è mutuamente esclusivo con il Model-Driven Design |
-| [[layered-architecture|Layered Architecture]] | complementare | La Layered Architecture è l'approccio opposto allo Smart UI |
+| Layered Architecture | complementare | La Layered Architecture è l'approccio opposto allo Smart UI |
 | [[service-layer|Service Layer]] | relazionato | Lo Smart UI salta il service layer mettendo la logica nell'UI |
 
 ## Fonti

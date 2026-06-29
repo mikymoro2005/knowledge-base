@@ -321,8 +321,11 @@ Questo è un cattivo esempio perché l'uso esclusivo dell'ereditarietà per este
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | decorator separa le responsabilità in classi distinte con interfacce chiare |
+| [[open-closed-principle|Open Closed Principle]] | IMPLEMENTS | decorator permette di aggiungere comportamenti senza modificare il codice cliente |
+| [[proxy|Proxy]] | RELATED_TO | Decorator e Proxy hanno struttura simile ma intenti diversi |
 | [Composite](composite.md) | confronto | Decorator aggiunge responsabilità (involucro); Composite aggrega oggetti (contenitore) |
-| [Adapter](adapter.md) | confronto | Decorator modifica l'interfaccia restando trasparente; Adapter cambia l'interfaccia |
+| [Adapter](adapter-pattern.md) | confronto | Decorator modifica l'interfaccia restando trasparente; Adapter cambia l'interfaccia |
 | [Strategy](strategy.md) | confronto | Decorator cambia l'esterno; Strategy cambia l'interno |
 | [Favor Composition](gof-principles.md) | fondamento | Decorator è un esempio classico di composizione flessibile vs ereditarietà rigida |
 

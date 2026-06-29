@@ -1,0 +1,75 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(grep *)",
+      "Bash(wc *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(git diff *)",
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git branch *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git stash *)",
+      "Bash(mv *)",
+      "Bash(cp *)",
+      "Bash(mkdir *)",
+      "Bash(onda *)",
+      "Bash(claude *)",
+      "Bash(echo *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(git commit*)",
+            "command": ".claude/hooks/pre-commit-check.sh",
+            "timeout": 30,
+            "statusMessage": "🔴 Pre-commit: verifica regole CRITICAL (RULE-001..006)..."
+          },
+          {
+            "type": "command",
+            "if": "Bash(git push*)",
+            "command": ".claude/hooks/pre-commit-check.sh",
+            "timeout": 30,
+            "statusMessage": "🔴 Pre-push: verifica regole CRITICAL (RULE-001..006)..."
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/post-edit-check.sh",
+            "timeout": 15,
+            "statusMessage": "📋 Post-edit: verifica naming, dimensione, SRP..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/stop-check.sh",
+            "timeout": 15,
+            "statusMessage": "⏹️  Stop: verifica finale working tree..."
+          }
+        ]
+      }
+    ]
+  }
+}

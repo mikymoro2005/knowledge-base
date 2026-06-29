@@ -164,9 +164,9 @@ Spiegazione: Due controlli null annidati e duplicazione della logica di default.
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[optional-pattern|Optional Pattern]] | alternativa | Alternativa moderna (Java 8+) ai controlli null |
+| Optional Pattern | alternativa | Alternativa moderna (Java 8+) ai controlli null |
 | [[replace-conditional-with-polymorphism|Replace Conditional with Polymorphism]] | parent | Null Object e un caso particolare di polimorfismo |
-| [[strategy-pattern|Strategy Pattern]] | parent | Null Object e una Strategy con comportamento do-nothing |
+| [[strategy|Strategy Pattern]] | parent | Null Object e una Strategy con comportamento do-nothing |
 | [[special-case-pattern|Special Case Pattern]] | parent | Null Object e un caso specifico del pattern Special Case |
 
 ## Fonti

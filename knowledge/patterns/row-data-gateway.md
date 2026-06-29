@@ -349,3 +349,23 @@ public class ProductGateway {
 - Fowler, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002. Chapter 10: Data Source Architectural Patterns (pp. 152–160). ISBN: 978-0321127426.
 - Gamma, Erich et al. *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley, 1994. (Gateway pattern.)
 - Alur, Deepak et al. *Core J2EE Patterns*. Prentice Hall, 2001. (Data Access Object pattern correlato.)
+
+## Collegamenti
+
+| Concetto | Relazione | Descrizione |
+|----------|-----------|-------------|
+| [[active-record|Active Record]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[data-mapper|Data Mapper]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[identity-map|Identity Map]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[lazy-load|Lazy Load]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | row-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica |
+| [[table-data-gateway|Table Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[active-record|Active Record]] | ALTERNATIVE_TO | Row Data Gateway è solo accesso dati; Active Record aggiunge logica di dominio alla stessa classe |
+| [[data-mapper|Data Mapper]] | ALTERNATIVE_TO | Row Data Gateway mappa una riga alla volta; Data Mapper gestisce la mappatura completa dell'oggetto |
+| [[active-record|Active Record]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[data-mapper|Data Mapper]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[identity-map|Identity Map]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[lazy-load|Lazy Load]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | row-data-gateway incapsula la logica di persistenza in una classe con responsabilità unica |
+| [[table-data-gateway|Table Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+

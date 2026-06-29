@@ -239,6 +239,9 @@ Spiegazione: La logica di business (formattazione, calcolo del totale, decisioni
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | humble-object-pattern separa comportamento testabile da dettagli infrastrutturali, applicando DIP |
+| [[presenter-view|Presenter and View]] | RELATED_TO | Presenter-View applica l'Humble Object Pattern al UI layer |
+| [[database-gateway|Database Gateway]] | RELATED_TO | Database Gateway applica l'Humble Object Pattern al data layer |
 | [[presenter-view|Presenter e View]] | implementazione | Applicazione diretta del pattern Humble Object al confine Presenter/View |
 | [[database-gateway|Database Gateway]] | implementazione | Applicazione del pattern al confine con il database |
 | [[boundary-anatomy|Boundary Anatomy]] | correlazione | Come i confini architetturali attraversano i componenti |

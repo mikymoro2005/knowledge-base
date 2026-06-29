@@ -140,8 +140,8 @@ Spiegazione: Il flusso normale e` sepolto sotto tre livelli di annidamento. La l
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
 | [[replace-conditional-with-polymorphism|Replace Conditional with Polymorphism]] | alternative | Alternativa quando i rami rappresentano varianti di tipo |
-| [[decompose-conditional|Decompose Conditional]] | related | Estrarre parti del condizionale in metodi separati |
-| [[introduce-assertion|Introduce Assertion]] | complements | Usare asserzioni per documentare pre-condizioni dopo le guard clause |
+| Decompose Conditional | related | Estrarre parti del condizionale in metodi separati |
+| Introduce Assertion | complements | Usare asserzioni per documentare pre-condizioni dopo le guard clause |
 | [[separate-query-from-modifier|Separate Query From Modifier]] | related | Separare metodi che mescolano query e comandi |
 
 ## Fonti

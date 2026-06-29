@@ -195,11 +195,11 @@ Spiegazione: La struttura dell'algoritmo (validazione -> arricchimento -> verifi
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
-| [[template-method-pattern|Template Method Pattern]] | parent | Design pattern implementato da questo refactoring |
-| [[pull-up-method|Pull Up Method]] | prerequisite | Usato per spostare il metodo nella superclasse |
+| [[template-method|Template Method Pattern]] | parent | Design pattern implementato da questo refactoring |
+| Pull Up Method | prerequisite | Usato per spostare il metodo nella superclasse |
 | [[extract-method|Extract Method]] | prerequisite | Usato per isolare i singoli passi |
 | [[replace-conditional-with-polymorphism|Replace Conditional with Polymorphism]] | complements | Spesso usato insieme per eliminare condizionali |
-| [[strategy-pattern|Strategy Pattern]] | alternative | Alternativa basata su composizione invece di ereditarieta |
+| [[strategy|Strategy Pattern]] | alternative | Alternativa basata su composizione invece di ereditarieta |
 
 ## Fonti
 

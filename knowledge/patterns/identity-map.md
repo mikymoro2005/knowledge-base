@@ -174,6 +174,12 @@ Spiegazione: Senza Identity Map, ogni chiamata a `findById` carica un nuovo ogge
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[active-record|Active Record]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[data-mapper|Data Mapper]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | identity-map incapsula la logica di persistenza in una classe con responsabilità unica |
+| [[lazy-load|Lazy Load]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[row-data-gateway|Row Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
+| [[table-data-gateway|Table Data Gateway]] | RELATED_TO | Entrambi sono pattern di accesso ai dati (PoEAA) |
 | [Unit of Work](unit-of-work.md) | contiene | L'Identity Map è utilizzata all'interno della Unit of Work per tracciamento e consistenza |
 | [Data Mapper](data-mapper.md) | implementa | Data Mapper implementa Identity Map per garantire unicità per sessione |
 | [Lazy Load](lazy-load.md) | supporta | Lazy Load si integra con Identity Map per caricare una volta sola |

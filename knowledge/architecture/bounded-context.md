@@ -185,7 +185,7 @@ public class Cliente {
 | [[context-relationships|Context Relationships]] | approfondisce | Le relazioni specifiche tra Bounded Context (Shared Kernel, ACL, etc.) |
 | [[core-domain|Core Domain]] | dipende da | Il Core Domain può essere un Bounded Context specifico o un suo sottoinsieme |
 | [[ubiquitous-language|Ubiquitous Language]] | dipende da | Ogni Bounded Context ha la propria Ubiquitous Language |
-| [[subdomain|Subdomain]] | relazionato | I Bounded Context possono corrispondere a subdomini ma non sono la stessa cosa |
+| [[generic-subdomain|Subdomain]] | relazionato | I Bounded Context possono corrispondere a subdomini ma non sono la stessa cosa |
 
 ## Fonti
 

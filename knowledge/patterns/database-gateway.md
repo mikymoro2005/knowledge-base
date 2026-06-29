@@ -249,6 +249,8 @@ Spiegazione: Il gateway generico con `findByCriteria` e `save` costringe il use 
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[dependency-inversion-principle|Dependency Inversion Principle]] | IMPLEMENTS | database-gateway separa comportamento testabile da dettagli infrastrutturali, applicando DIP |
+| [[humble-object-pattern|Humble Object Pattern]] | RELATED_TO | Database Gateway applica l'Humble Object Pattern al data layer |
 | [[humble-object-pattern|Humble Object Pattern]] | fondamento | Il Database Gateway è un'applicazione del pattern Humble Object |
 | [[presenter-view|Presenter e View]] | correlazione | Stesso principio applicato al confine UI |
 | [[boundary-anatomy|Boundary Anatomy]] | correlazione | I gateway come confini architetturali tra strati |

@@ -340,6 +340,10 @@ Questo è un cattivo esempio perché l'interfaccia `Graphic` include molti metod
 
 | Concetto | Relazione | Descrizione |
 |----------|-----------|-------------|
+| [[single-responsibility-principle|Single Responsibility Principle]] | IMPLEMENTS | composite isola responsabilità specifiche in classi separate |
+| [[builder|Builder]] | RELATED_TO | Builder costruisce strutture complesse come Composite |
+| [[iterator|Iterator]] | RELATED_TO | Iterator è spesso usato per attraversare strutture Composite |
+| [[visitor|Visitor]] | RELATED_TO | Visitor opera su strutture Composite per aggiungere operazioni |
 | [Decorator](decorator.md) | confronto | Composite e Decorator hanno strutture simili; Decorator aggiunge responsabilità, Composite aggrega oggetti |
 | [Flyweight](flyweight.md) | combinato | Flyweight può essere usato per condividere foglie in strutture Composite |
 | [Iterator](iterator.md) | combinato | Iterator è spesso usato per attraversare strutture Composite |

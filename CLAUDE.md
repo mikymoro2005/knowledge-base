@@ -20,9 +20,9 @@ Durante ogni sessione di sviluppo, Claude Code DEVE consultare la Knowledge Base
 
 ### Prima di scrivere codice
 
-1. Caricare il grafo: `Read /root/knowledge-base/graph/knowledge-graph.json`
-2. Caricare la checklist: `Read /root/knowledge-base/knowledge/checklists/master-checklist.md`
-3. Caricare le regole: `Read /root/knowledge-base/knowledge/checklists/claude-rules.md`
+1. Caricare il grafo: `Read graph/knowledge-graph.json`
+2. Caricare la checklist: `Read knowledge/checklists/master-checklist.md`
+3. Caricare le regole: `Read knowledge/checklists/claude-rules.md`
 4. Identificare i principi rilevanti per il task corrente
 
 ### Durante lo sviluppo
@@ -42,7 +42,7 @@ Durante ogni sessione di sviluppo, Claude Code DEVE consultare la Knowledge Base
 ## Struttura della Knowledge Base
 
 ```
-/root/knowledge-base/
+./
 ├── graph/knowledge-graph.json    # Grafo completo (nodi + archi)
 ├── knowledge/                    # File Markdown per ogni concetto
 │   ├── principles/               # Principi (SRP, DRY, KISS, ...)

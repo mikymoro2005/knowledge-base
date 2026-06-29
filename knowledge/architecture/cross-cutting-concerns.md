@@ -195,7 +195,7 @@ Logging e gestione transazioni sono mescolati con la logica di business, rendend
 |----------|-----------|-------------|
 | [[decorator|Decorator Pattern]] | alternativa | Alternativa ad AOP per linguaggi senza supporto nativo |
 | [[proxy|Proxy Pattern]] | correlato | Pattern usato per implementare AOP |
-| [[srp|Single Responsibility Principle]] | correlato | Ogni aspetto deve avere una singola responsabilità |
+| [[single-responsibility-principle|Single Responsibility Principle]] | correlato | Ogni aspetto deve avere una singola responsabilità |
 | [[dependency-injection|DI Container]] | correlato | I container DI spesso integrano AOP |
 
 ## Fonti

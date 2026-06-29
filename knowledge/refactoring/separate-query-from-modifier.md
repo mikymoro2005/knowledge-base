@@ -142,7 +142,7 @@ Spiegazione: `addItem()` fa due cose: modifica lo stato e restituisce il contegg
 |----------|-----------|-------------|
 | [[command-query-separation|Command-Query Separation]] | parent | Principio sottostante di Bertrand Meyer |
 | [[rename-method|Rename Method]] | complements | Spesso necessario dopo la separazione |
-| [[remove-setting-method|Remove Setting Method]] | related | Rimuovere setter che non dovrebbero essere pubblici |
+| Remove Setting Method | related | Rimuovere setter che non dovrebbero essere pubblici |
 
 ## Fonti
 

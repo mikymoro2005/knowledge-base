@@ -149,7 +149,7 @@ Nel primo esempio errato, la variabile `temp` non spiega nulla. Nel secondo, le 
 |----------|-----------|-------------|
 | [[extract-method|Extract Method]] | evoluzione | Dopo aver introdotto variabili esplicative, valutarne l'estrazione in metodo |
 | [[replace-temp-with-query|Replace Temp with Query]] | alternativo | Se la variabile esplicativa puo diventare un metodo query riutilizzabile |
-| [[decompose-conditional|Decompose Conditional]] | correlato | Applicare a condizionali complessi lo stesso pattern di scomposizione |
+| Decompose Conditional | correlato | Applicare a condizionali complessi lo stesso pattern di scomposizione |
 
 ## Fonti
 
