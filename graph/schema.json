@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge Graph Schema",
+  "description": "Schema per il Knowledge Graph della Knowledge Base di sviluppo software",
+  "definitions": {
+    "NodeId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Identificatore univoco in kebab-case (es. 'single-responsibility-principle')"
+    },
+    "Category": {
+      "type": "string",
+      "enum": [
+        "principle",
+        "architecture",
+        "security",
+        "testing",
+        "pattern",
+        "anti-pattern",
+        "performance",
+        "refactoring",
+        "language",
+        "framework",
+        "methodology",
+        "tool",
+        "concept"
+      ]
+    },
+    "RelationType": {
+      "type": "string",
+      "enum": [
+        "IMPLEMENTS",
+        "PREVENTS",
+        "IMPROVES",
+        "SUPPORTS",
+        "CONFLICTS_WITH",
+        "RELATED_TO",
+        "DEPENDS_ON",
+        "IS_A",
+        "ALTERNATIVE_TO",
+        "COMPOSED_OF",
+        "MITIGATES",
+        "DERIVES_FROM",
+        "VIOLATES",
+        "REPLACES"
+      ]
+    },
+    "Priority": {
+      "type": "string",
+      "enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW"]
+    },
+    "CodeExample": {
+      "type": "object",
+      "properties": {
+        "language": { "type": "string" },
+        "title": { "type": "string" },
+        "code": { "type": "string" },
+        "explanation": { "type": "string" },
+        "is_good": { "type": "boolean", "description": "true = buon esempio, false = contro-esempio" }
+      },
+      "required": ["language", "title", "code", "is_good"]
+    },
+    "Node": {
+      "type": "object",
+      "required": ["id", "name", "description", "category"],
+      "properties": {
+        "id": { "$ref": "#/definitions/NodeId" },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 10 },
+        "category": { "$ref": "#/definitions/Category" },
+        "definition": { "type": "string", "description": "Definizione formale del concetto" },
+        "when_to_use": { "type": "string", "description": "Quando applicare questo concetto" },
+        "when_not_to_use": { "type": "string", "description": "Quando NON applicare questo concetto" },
+        "advantages": { "type": "array", "items": { "type": "string" } },
+        "disadvantages": { "type": "array", "items": { "type": "string" } },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "description": { "type": "string" },
+              "priority": { "$ref": "#/definitions/Priority" }
+            }
+          }
+        },
+        "examples": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/CodeExample" }
+        },
+        "common_mistakes": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "checklist": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "book": { "type": "string" },
+              "chapter": { "type": "string" },
+              "page": { "type": "string" },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "target": { "$ref": "#/definitions/NodeId" },
+              "relation": { "$ref": "#/definitions/RelationType" },
+              "description": { "type": "string" }
+            },
+            "required": ["target", "relation"]
+          }
+        },
+        "metadata": {
+          "type": "object",
+          "properties": {
+            "created_at": { "type": "string", "format": "date" },
+            "updated_at": { "type": "string", "format": "date" },
+            "version": { "type": "integer" },
+            "books_processed": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "Edge": {
+      "type": "object",
+      "required": ["source", "target", "relation"],
+      "properties": {
+        "source": { "$ref": "#/definitions/NodeId" },
+        "target": { "$ref": "#/definitions/NodeId" },
+        "relation": { "$ref": "#/definitions/RelationType" },
+        "description": { "type": "string" },
+        "strength": {
+          "type": "string",
+          "enum": ["strong", "moderate", "weak"],
+          "description": "Forza della relazione"
+        }
+      }
+    }
+  },
+  "type": "object",
+  "required": ["version", "nodes", "edges"],
+  "properties": {
+    "version": { "type": "string" },
+    "last_updated": { "type": "string", "format": "date-time" },
+    "nodes": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/Node" },
+      "description": "Mappa id → nodo"
+    },
+    "edges": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/Edge" }
+    },
+    "books_processed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "filename": { "type": "string" },
+          "title": { "type": "string" },
+          "author": { "type": "string" },
+          "processed_at": { "type": "string" },
+          "nodes_added": { "type": "integer" },
+          "nodes_enriched": { "type": "integer" },
+          "status": { "type": "string", "enum": ["success", "partial", "failed"] }
+        }
+      }
+    },
+    "rule_index": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "pattern": "^RULE-\\d{3}$" },
+          "description": { "type": "string" },
+          "rationale": { "type": "string" },
+          "exceptions": { "type": "string" },
+          "priority": { "$ref": "#/definitions/Priority" },
+          "derived_from": { "type": "array", "items": { "$ref": "#/definitions/NodeId" } }
+        }
+      }
+    }
+  }
+}
